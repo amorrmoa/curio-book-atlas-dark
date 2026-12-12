@@ -1,9 +1,9 @@
 {
   "meta": {
     "catalog": "Curio Book Atlas",
-    "updated_at": "2026-12-12T01:53:36Z",
+    "updated_at": "2026-12-12T02:03:45Z",
     "source": "curio_catalog.xlsx",
-    "count": 190,
+    "count": 211,
     "notice": "月別書誌リストと14テーマを掲載。ISBNの未確認項目は空欄とし、取得根拠は各書籍の詳細に記載。"
   },
   "books": [
@@ -14,7 +14,7 @@
       "publisher": "Dario Cimorelli Editore",
       "year": 2026,
       "month": 1,
-      "source_url": "",
+      "source_url": "https://www.uffizi.it/eventi/cera-una-volta",
       "isbn": "9791255612056",
       "isbn_source_url": "https://www.libreriauniversitaria.it/cera-volta-medici-arti-ceroplastica/libro/9791255612056",
       "isbn_method": "外部書誌照合 (print)",
@@ -108,7 +108,9 @@
       "isbn_source_url": "https://www.psupress.org/books/titles/978-0-271-10021-0.html",
       "isbn_method": "版元・書誌URL記載 (版種別未確認)",
       "theme": "society",
-      "related": [],
+      "related": [
+        "body"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -118,7 +120,7 @@
       "publisher": "University of Chicago Press",
       "year": 2026,
       "month": 1,
-      "source_url": "",
+      "source_url": "https://www.bibliovault.org/BV.book.epl?ISBN=9780226155821",
       "isbn": "9780226155821",
       "isbn_source_url": "https://bibliovault.org/book/9780226155821",
       "isbn_method": "外部書誌照合 (cloth)",
@@ -140,7 +142,9 @@
       "isbn_source_url": "https://fordhampress.com/blur-hb-9781531511746.html",
       "isbn_method": "版元・書誌URL記載 (版種別未確認)",
       "theme": "optics",
-      "related": [],
+      "related": [
+        "body"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -204,10 +208,10 @@
       "publisher": "RMN-Grand Palais",
       "year": 2026,
       "month": 2,
-      "source_url": "",
+      "source_url": "https://catalogue.bnf.fr/ark%3A/12148/cb48808231q",
       "isbn": "9782711881789",
-      "isbn_source_url": "https://catalogue.bnf.fr/ark:/12148/cb48808231q",
-      "isbn_method": "外部書誌照合 (hardback/French)",
+      "isbn_source_url": "https://mediatheque.macon.fr/Default/doc/SYRACUSE/1102135/licornes-sous-la-direction-de-beatrice-de-chancel-bardelot-et-michael-philipp",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "nature",
@@ -258,10 +262,10 @@
       "publisher": "Les presses du réel / mudac",
       "year": 2026,
       "month": 3,
-      "source_url": "",
+      "source_url": "https://www.librarystack.org/witches-of-design-ann-lee-design-trance-and-feminism/",
       "isbn": "9782378966805",
-      "isbn_source_url": "https://lespressesdureel.com/ouvrage.php?id=13090&menu=3",
-      "isbn_method": "外部書誌照合 (English edition)",
+      "isbn_source_url": "https://www.librarystack.org/witches-of-design-ann-lee-design-trance-and-feminism/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "magic",
       "related": [
         "art",
@@ -277,9 +281,9 @@
       "year": 2026,
       "month": 3,
       "source_url": "https://jawbonepress.com/space-age-batchelor-pad-music/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781916829329",
+      "isbn_source_url": "https://jawbonepress.com/space-age-batchelor-pad-music/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
       "related": [
         "media"
@@ -311,9 +315,9 @@
       "year": 2026,
       "month": 3,
       "source_url": "https://www.penguinrandomhouse.com/books/817608/no-new-york-by-adele-bertei/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9780807024881",
+      "isbn_source_url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780807024881",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
       "related": [
         "society"
@@ -332,7 +336,9 @@
       "isbn_source_url": "https://www.bloomsbury.com/us/mazzy-stars-so-tonight-that-i-might-see-9798765133552/",
       "isbn_method": "版元・書誌URL記載 (版種別未確認)",
       "theme": "music",
-      "related": [],
+      "related": [
+        "surreal"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -376,10 +382,10 @@
       "publisher": "University of Chicago Press",
       "year": 2026,
       "month": 3,
-      "source_url": "",
+      "source_url": "https://bibliovault.org/book/9780226644608",
       "isbn": "9780226644608",
-      "isbn_source_url": "https://wrap.warwick.ac.uk/id/eprint/200411/",
-      "isbn_method": "外部書誌照合 (book)",
+      "isbn_source_url": "https://www.bibliovault.org/BV.book.epl?ISBN=9780226825984",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "science",
       "related": [
         "wunder",
@@ -395,9 +401,9 @@
       "year": 2026,
       "month": 3,
       "source_url": "https://www.wienand-verlag.de/Programm/Dandys-Dekadenz-Moderne.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783868328585",
+      "isbn_source_url": "https://www.wienand-verlag.de/Programm/Neue-Buecher/Dandys-Dekadenz-Moderne.html",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
       "related": [
         "society"
@@ -411,10 +417,10 @@
       "publisher": "Hannibal Books",
       "year": 2026,
       "month": 3,
-      "source_url": "",
+      "source_url": "https://metadata.isbn.nl/2051011/metamorphoses-ovid-s-art.html",
       "isbn": "9789493416543",
-      "isbn_source_url": "https://books.rakuten.co.jp/rb/18637659/",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://opac.kunsthaus.ch/libero/WebOpac.cls?ACTION=DISPLAY&DATA=ZUR&RSN=232371&SET=52&TOKEN=ZgpRdmtf8j9619&VERSION=2&Z=1",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "art",
@@ -431,12 +437,29 @@
       "month": 3,
       "source_url": "https://hatjecantz.com/collections/art-basel-2026/products/84057-divine-presence",
       "isbn": "9783775762090",
-      "isbn_source_url": "https://hatjecantz.de/products/84057-divine-presence",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://hatjecantz.com/collections/art-basel-2026/products/84057-divine-presence",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "magic",
       "related": [
         "optics",
         "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-192",
+      "title": "Spellbound: A Gothic Rock Compendium",
+      "author": "Wesley Doyle",
+      "publisher": "Ruffian Books",
+      "year": 2026,
+      "month": 3,
+      "source_url": "https://ruffianbooks.com/products/spellbound-a-gothic-rock-compendium-hardcover-and-limited-edition-slipcase",
+      "isbn": "9798991281331",
+      "isbn_source_url": "https://ruffianbooks.com/products/spellbound-a-gothic-rock-compendium-hardcover-and-limited-edition-slipcase",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "music",
+      "related": [
+        "surreal"
       ],
       "origin": "manual_excel"
     },
@@ -448,9 +471,9 @@
       "year": 2026,
       "month": 4,
       "source_url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo264591260.html",
-      "isbn": "9780226847214",
+      "isbn": "9780226847238",
       "isbn_source_url": "https://www.bibliovault.org/BV.book.epl?ISBN=9780226847238",
-      "isbn_method": "外部書誌照合 (cloth)",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "body",
       "related": [
         "society"
@@ -469,7 +492,9 @@
       "isbn_source_url": "https://www.simonandschuster.co.uk/books/Failure-is-Always-An-Option/Steve-Mason/9781917923576",
       "isbn_method": "版元・書誌URL記載 (版種別未確認)",
       "theme": "music",
-      "related": [],
+      "related": [
+        "society"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -481,8 +506,8 @@
       "month": 4,
       "source_url": "https://itatti.harvard.edu/publications/trading-edge-empires-francesco-carlettis-world-c-1600",
       "isbn": "9780674296183",
-      "isbn_source_url": "https://www.kyokuto-bk.co.jp/pdf/2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E6%9C%9F%E7%B5%8C%E6%B8%88%E5%AD%A6%E3%83%BB%E7%B5%8C%E5%96%B6%E5%AD%A6%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0.pdf",
-      "isbn_method": "外部書誌照合 (paper/Harvard edition)",
+      "isbn_source_url": "https://www.kyokuto-bk.co.jp/pdf/2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E6%9C%9F%E7%B5%8C%E6%B8%88%E5%AD%A6%E3%83%BB%E7%B5%8C%E5%96%B6%E5%AD%A6%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0.pdf#page=47",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "society",
       "related": [
         "wunder"
@@ -498,8 +523,8 @@
       "month": 4,
       "source_url": "https://www.hirmerverlag.de/eu/titel-87-2/facing_the_elements-2789/",
       "isbn": "9783777446622",
-      "isbn_source_url": "https://www.hirmerverlag.de/eu/titel-87-2/facing_the_elements-2789/",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://draw-down.com/collections/books/products/facing-the-elements-visualizing-weather-then-and-now",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "nature",
       "related": [
         "optics",
@@ -549,9 +574,9 @@
       "year": 2026,
       "month": 5,
       "source_url": "https://www.peterlang.com/document/1453170",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783034349840",
+      "isbn_source_url": "https://www.peterlang.com/document/1453170",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
       "related": [
         "science"
@@ -584,9 +609,9 @@
       "year": 2026,
       "month": 5,
       "source_url": "https://www.routledge.com/rsc/catalog_pdfs/AM26_Web.pdf",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9789463723749",
+      "isbn_source_url": "https://www.routledge.com/rsc/catalog_pdfs/AM26_Web.pdf#page=33",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "spectacle",
       "related": [
         "society"
@@ -617,12 +642,14 @@
       "publisher": "Omnibus Press",
       "year": 2026,
       "month": 6,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://omnibuspress.com/products/do-what-you-fear-most",
+      "isbn": "9781913172992",
+      "isbn_source_url": "https://omnibuspress.com/products/do-what-you-fear-most",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
-      "related": [],
+      "related": [
+        "art"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -632,10 +659,10 @@
       "publisher": "Source Type",
       "year": 2026,
       "month": 6,
-      "source_url": "",
+      "source_url": "https://www.lespressesdureel.com/ouvrage.php?id=13589&menu=0",
       "isbn": "9798986918716",
-      "isbn_source_url": "https://draw-down.com/products/dictionary-of-the-illegible",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://www.lespressesdureel.com/ouvrage.php?id=13589&menu=0",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "books",
       "related": [
         "media"
@@ -651,8 +678,8 @@
       "month": 6,
       "source_url": "https://reaktionbooks.co.uk/work/the-connoisseur",
       "isbn": "9781836391951",
-      "isbn_source_url": "https://enfilade18thc.com/2026/09/19/new-book-the-connoisseur-a-cultural-history/",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://reaktionbooks.co.uk/work/the-connoisseur",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "wunder",
       "related": [
         "art",
@@ -686,8 +713,8 @@
       "month": 6,
       "source_url": "https://www.uwp.co.uk/book/introducing-the-medieval-snail-pineau/",
       "isbn": "9781837723720",
-      "isbn_source_url": "https://www.uwp.co.uk/app/uploads/SS26-Website-1.pdf",
-      "isbn_method": "外部書誌照合 (paper)",
+      "isbn_source_url": "https://press.uchicago.edu/dam/jcr%3A003c00b4-5eee-4b36-9d9b-60ebf37d4875/MEDREN_25-web.pdf#page=8",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "nature",
       "related": [
         "grotesque",
@@ -724,7 +751,9 @@
       "isbn_source_url": "https://www.hachette.co.uk/titles/simon-reynolds/still-in-a-dream/9781399618403/",
       "isbn_method": "版元・書誌URL記載 (版種別未確認)",
       "theme": "music",
-      "related": [],
+      "related": [
+        "society"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -770,10 +799,10 @@
       "publisher": "Silvana Editoriale",
       "year": 2026,
       "month": 6,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001347939&titre_livre=_Satyres%2C_s%C3%A9rieux_s%27abstenir_%21",
+      "isbn": "9788836663910",
+      "isbn_source_url": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001347939&titre_livre=_Satyres%2C_s%C3%A9rieux_s%27abstenir_%21",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "art",
@@ -807,9 +836,9 @@
       "year": 2026,
       "month": 6,
       "source_url": "https://www.peterlang.com/document/1623269",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783034363556",
+      "isbn_source_url": "https://www.peterlang.com/document/1623269",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "books",
       "related": [
         "science",
@@ -825,9 +854,9 @@
       "year": 2026,
       "month": 6,
       "source_url": "https://ucp-press-web10.uchicago.edu/ucp/books/book/distributed/T/bo265675572.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781851246533",
+      "isbn_source_url": "https://bodleianshop.co.uk/products/too-good-to-waste-recycling-paper-in-the-eighteenth-century",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "books",
       "related": [
         "nature"
@@ -842,9 +871,9 @@
       "year": 2026,
       "month": 6,
       "source_url": "https://edinburghuniversitypress.com/book-performing-worlds-at-the-baroque-court-of-christine-of-france.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781399558129",
+      "isbn_source_url": "https://edinburghuniversitypress.com/media/wysiwyg/Documents/Information/Sales_FY26_Spring_Summer_Catalogue.pdf#page=39",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "spectacle",
       "related": [
         "art",
@@ -860,12 +889,29 @@
       "year": 2026,
       "month": 6,
       "source_url": "https://www.cambridge.org/core/books/dance-embodied-politics-and-court-culture-in-early-modern-spain/3463CCB56C00A7DEF1B73166B06BB63F",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781855664067",
+      "isbn_source_url": "https://www.cambridge.org/core/books/dance-embodied-politics-and-court-culture-in-early-modern-spain/3463CCB56C00A7DEF1B73166B06BB63F",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "spectacle",
       "related": [
         "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-185",
+      "title": "Cutting Up Books: A Writing Method in Critical Thinking",
+      "author": "Ania Malinowska",
+      "publisher": "Intellect Books",
+      "year": 2026,
+      "month": 6,
+      "source_url": "https://www.intellectbooks.com/cutting-up-books",
+      "isbn": "9781835953785",
+      "isbn_source_url": "https://www.intellectbooks.com/cutting-up-books",
+      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
+      "theme": "books",
+      "related": [
+        "surreal"
       ],
       "origin": "manual_excel"
     },
@@ -877,9 +923,9 @@
       "year": 2026,
       "month": 7,
       "source_url": "https://www.cambridge.org/core/books/calvin-and-perception-in-early-modern-visual-culture/42B0760DB870A08343B50AB4B5D75E56",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781009562041",
+      "isbn_source_url": "https://www.cambridge.org/core/books/calvin-and-perception-in-early-modern-visual-culture/42B0760DB870A08343B50AB4B5D75E56",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "optics",
       "related": [
         "magic",
@@ -911,10 +957,10 @@
       "publisher": "Brill",
       "year": 2026,
       "month": 7,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://longfellowbooks.com/book/9789004765498",
+      "isbn": "9789004765498",
+      "isbn_source_url": "https://www.indigo.ca/products/word-eaters-graphophagy-in-the-early-and-high-middle-ages",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "body",
       "related": [
         "magic",
@@ -967,8 +1013,8 @@
       "month": 7,
       "source_url": "https://en.unipress.dk/udgivelser/c/celebrations-at-court/",
       "isbn": "9788772196732",
-      "isbn_source_url": "https://researchprofiles.ku.dk/da/publications/celebrations-at-court-ephemeral-objects-materials-and-machinery-i/",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://en.unipress.dk/udgivelser/c/celebrations-at-court/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "spectacle",
       "related": [
         "art"
@@ -982,7 +1028,7 @@
       "publisher": "Park Books",
       "year": 2026,
       "month": 7,
-      "source_url": "",
+      "source_url": "https://store.studiomuseum.org/products/black-architect",
       "isbn": "9783038603825",
       "isbn_source_url": "https://www.foyles.co.uk/book/black-architect/sekou-cooke/9783038603825",
       "isbn_method": "外部書誌照合 (paperback)",
@@ -1035,8 +1081,8 @@
       "month": 7,
       "source_url": "https://press.uchicago.edu/ucp/books/book/distributed/M/bo266710098.html",
       "isbn": "9781836391852",
-      "isbn_source_url": "https://imaginaryinstruments.org/mimi-the-book/",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://reaktionbooks.co.uk/wp-content/uploads/2025/10/Reaktion-Spring-26-catalogue.pdf#page=21",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
       "related": [
         "wunder",
@@ -1051,7 +1097,7 @@
       "publisher": "Harvey Miller / Brepols",
       "year": 2026,
       "month": 7,
-      "source_url": "",
+      "source_url": "https://www.brepols.net/products/978-1-915487-52-0",
       "isbn": "9781915487520",
       "isbn_source_url": "https://www.brepols.net/products/978-1-915487-52-0",
       "isbn_method": "外部書誌照合 (hardback)",
@@ -1086,10 +1132,10 @@
       "publisher": "De Gruyter",
       "year": 2026,
       "month": 7,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://www.imaginarien-der-kraft.uni-hamburg.de/kolleg/news/20260714-neuerscheinung-aus-mangel-an-licht.html",
+      "isbn": "9783689241193",
+      "isbn_source_url": "https://www.imaginarien-der-kraft.uni-hamburg.de/kolleg/news/20260714-neuerscheinung-aus-mangel-an-licht.html",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "optics",
       "related": [
         "art"
@@ -1104,9 +1150,9 @@
       "year": 2026,
       "month": 7,
       "source_url": "https://www.carocci.it/prodotto/san-sebastiano",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9788829035212",
+      "isbn_source_url": "https://www.carocci.it/prodotto/san-sebastiano",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
       "related": [
         "body"
@@ -1185,16 +1231,33 @@
       "origin": "manual_excel"
     },
     {
+      "id": "curio-182",
+      "title": "The Sounds of Lost Futures: British Musical Hauntology",
+      "author": "Jamie Sexton",
+      "publisher": "Reaktion Books",
+      "year": 2026,
+      "month": 7,
+      "source_url": "https://reaktionbooks.co.uk/work/the-sounds-of-lost-futures",
+      "isbn": "9781836392477",
+      "isbn_source_url": "https://reaktionbooks.co.uk/wp-content/uploads/2026/02/Reaktion-Autumn-26-catalogue.pdf#page=22",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "music",
+      "related": [
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
       "id": "curio-069",
       "title": "Le Géant, la Licorne et la Tulipe. Les cabinets de curiosités en France au XVIIe siècle",
       "author": "Antoine Schnapper",
       "publisher": "Flammarion",
       "year": 2026,
       "month": 8,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://www.decitre.fr/livres/histoire-et-histoire-naturelle-9782080173928.html",
+      "isbn": "9782080173928",
+      "isbn_source_url": "https://mediatheques.agglo-larochelle.fr/Default/doc/SYRACUSE/3264756/le-geant-la-licorne-et-la-tulipe-histoire-et-histoire-naturelle-antoine-schnapper?_lg=fr-FR",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "wunder",
       "related": [
         "grotesque",
@@ -1210,9 +1273,9 @@
       "year": 2026,
       "month": 8,
       "source_url": "https://uclpress.co.uk/book/cold-war-toys/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781806551224",
+      "isbn_source_url": "https://www.bibliovault.org/BV.book.epl?ISBN=9781806551224",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "spectacle",
       "related": [
         "art",
@@ -1228,9 +1291,9 @@
       "year": 2026,
       "month": 8,
       "source_url": "https://www.intellectbooks.com/in-search-of-titos-punks-is-out-in-paperback",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781835953686",
+      "isbn_source_url": "https://intellectdiscover.com/content/books/9781835953686",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
       "related": [
         "society"
@@ -1263,9 +1326,9 @@
       "year": 2026,
       "month": 8,
       "source_url": "https://mitpress.mit.edu/publisher/strange-attractor-press/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781913689896",
+      "isbn_source_url": "https://www.shakespeareandcompany.com/books/dark-indeed-sorell",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "surreal",
       "related": [
         "magic",
@@ -1281,9 +1344,9 @@
       "year": 2026,
       "month": 8,
       "source_url": "https://www.brepols.net/products/978-1-915487-21-6",
-      "isbn": "9781915487209",
-      "isbn_source_url": "https://www.brepols.net/series/HMSBA",
-      "isbn_method": "外部書誌照合 (hardback)",
+      "isbn": "9781915487216",
+      "isbn_source_url": "https://www.brepols.net/products/978-1-915487-21-6",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "science",
       "related": [
         "art",
@@ -1317,11 +1380,13 @@
       "year": 2026,
       "month": 9,
       "source_url": "https://www.wagenbach.de/buecher/titel/die-kuenstlerische-intelligenz-von-pilzen-korallen-und-bakterien.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783803137722",
+      "isbn_source_url": "https://www.wagenbach.de/buecher/titel/die-kuenstlerische-intelligenz-von-pilzen-korallen-und-bakterien.html",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "nature",
-      "related": [],
+      "related": [
+        "art"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -1345,14 +1410,14 @@
     {
       "id": "curio-078",
       "title": "Boutiques Magnifiques: Shop Sign Designs of Belle Époque Paris",
-      "author": "",
+      "author": "Laura Serra / Marc Bordère / E. Mulier (ill.)",
       "publisher": "Letterform Archive Books",
       "year": 2026,
       "month": 9,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://books.google.com/books/about/Boutiques_Magnifiques_Shop_Sign_Designs.html?id=1oQB0gEACAAJ",
+      "isbn": "9798903069965",
+      "isbn_source_url": "https://books.google.com/books/about/Boutiques_Magnifiques_Shop_Sign_Designs.html?id=1oQB0gEACAAJ",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "books",
       "related": [
         "art",
@@ -1386,9 +1451,9 @@
       "year": 2026,
       "month": 9,
       "source_url": "https://www.dukeupress.edu/the-afric-american-picture-gallery",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781478034124",
+      "isbn_source_url": "https://bibliovault.org/BV.book.epl?ISBN=9781478034124",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
       "related": [
         "wunder",
@@ -1405,8 +1470,8 @@
       "month": 9,
       "source_url": "https://reaktionbooks.co.uk/work/impossible-nature",
       "isbn": "9781836392606",
-      "isbn_source_url": "https://www.knihydobrovsky.cz/kniha/impossible-nature-803666583",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://reaktionbooks.co.uk/wp-content/uploads/2026/02/Reaktion-Autumn-26-catalogue.pdf#page=53",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "nature",
@@ -1423,8 +1488,8 @@
       "month": 9,
       "source_url": "https://reaktionbooks.co.uk/work/creatures-of-story-and-song",
       "isbn": "9781836392729",
-      "isbn_source_url": "https://research.bangor.ac.uk/en/publications/creatures-of-story-and-song-tracing-britians-lost-species/",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://reaktionbooks.co.uk/wp-content/uploads/2026/02/Reaktion-Autumn-26-catalogue.pdf#page=8",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "nature",
       "related": [
         "surreal",
@@ -1513,7 +1578,9 @@
       "isbn_source_url": "https://www.thamesandhudsonusa.com/books/magick-decoding-the-visual-culture-of-spells-illusions-and-psychic-powers-hardcover",
       "isbn_method": "外部書誌照合 (hardcover)",
       "theme": "magic",
-      "related": [],
+      "related": [
+        "art"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -1561,8 +1628,8 @@
       "month": 9,
       "source_url": "https://www.thamesandhudson.com/products/the-surrealist-menagerie",
       "isbn": "9780500030578",
-      "isbn_source_url": "https://www.thamesandhudsonusa.com/books/the-surrealist-menagerie-strange-beasts-and-fantastic-visions-hardcover",
-      "isbn_method": "外部書誌照合 (hardcover)",
+      "isbn_source_url": "https://store.philamuseum.org/the-surrealist-menagerie-strange-beasts-fantastic-visions/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "surreal",
       "related": [
         "nature",
@@ -1596,9 +1663,9 @@
       "year": 2026,
       "month": 9,
       "source_url": "https://press.uchicago.edu/ucp/books/book/distributed/I/bo265675860.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781803096261",
+      "isbn_source_url": "https://www.bibliovault.org/BV.book.epl?ISBN=9781803096261",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "society",
       "related": [
         "body"
@@ -1614,8 +1681,8 @@
       "month": 9,
       "source_url": "https://www.cambridge.org/core/books/visual-culture-of-revelation/C69C56556BCF5B705EE4F9AC0914F422",
       "isbn": "9781009728485",
-      "isbn_source_url": "https://www.kyokuto-bk.co.jp/books/1778541421-963753/",
-      "isbn_method": "外部書誌照合 (hardcover)",
+      "isbn_source_url": "https://www.cambridge.org/core/books/the-visual-culture-of-revelation/C69C56556BCF5B705EE4F9AC0914F422",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "optics",
       "related": [
         "art"
@@ -1630,9 +1697,9 @@
       "year": 2026,
       "month": 9,
       "source_url": "https://www.ucpress.edu/books/underground-networks/hardcover",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9780520402225",
+      "isbn_source_url": "https://www.ucpress.edu/books/underground-networks/hardcover",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "media",
       "related": [
         "optics",
@@ -1647,10 +1714,10 @@
       "publisher": "Brill",
       "year": 2026,
       "month": 9,
-      "source_url": "",
-      "isbn": "9789004766525",
-      "isbn_source_url": "https://www.spr.ac.uk/node/19919",
-      "isbn_method": "外部書誌照合 (print)",
+      "source_url": "https://www.kyokuto-bk.co.jp/books/1784601379-405533/",
+      "isbn": "9789004766518",
+      "isbn_source_url": "https://books.google.com/books?id=GIYA0gEACAAJ",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "magic",
       "related": [
         "surreal"
@@ -1665,13 +1732,31 @@
       "year": 2026,
       "month": 9,
       "source_url": "https://www.routledge.com/humanities/history/early-modern-history-1500-1750",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9789462988989",
+      "isbn_source_url": "https://www.routledge.com/At-Home-in-the-Early-Modern-Dutch-Dollhouse-Gender-Materiality-and-C/Moseley-Christian/p/book/9789462988989",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "wunder",
       "related": [
         "society",
         "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-201",
+      "title": "Solid Pictures: Photosculpture and the Making of Modern Likeness",
+      "author": "Patrick R. Crowley (ed.)",
+      "publisher": "Gregory R. Miller & Co.",
+      "year": 2026,
+      "month": 9,
+      "source_url": "https://www.grmandco.com/titles/solid-pictures-photosculpture-and-the-making-of-modern-likeness",
+      "isbn": "9781941366899",
+      "isbn_source_url": "https://www.grmandco.com/titles/solid-pictures-photosculpture-and-the-making-of-modern-likeness",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "optics",
+      "related": [
+        "art",
+        "body"
       ],
       "origin": "manual_excel"
     },
@@ -1696,7 +1781,7 @@
     {
       "id": "curio-098",
       "title": "Une histoire des mondes et croyances horrifiques",
-      "author": "",
+      "author": "Collectif",
       "publisher": "Larousse",
       "year": 2026,
       "month": 10,
@@ -1718,9 +1803,9 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://www.cambridge.org/core/elements/renaissance-physiognomics/2680B32DF7C46A5B9FCD936DA049FB23",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781009508216",
+      "isbn_source_url": "https://books.google.com/books/about/Renaissance_Physiognomics.html?id=uEv90QEACAAJ",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "body",
       "related": [
         "science",
@@ -1753,10 +1838,10 @@
       "publisher": "Michael Imhof Verlag",
       "year": 2026,
       "month": 10,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://www.kulturkaufhaus.de/de/detail/ISBN-9783731916161/Prinz-Felix/Zu-Fu%C3%9F.-Objekte-auf-Beinen",
+      "isbn": "9783731916161",
+      "isbn_source_url": "https://www.kulturkaufhaus.de/de/detail/ISBN-9783731916161/Prinz-Felix/Zu-Fu%C3%9F.-Objekte-auf-Beinen",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "body",
@@ -1771,10 +1856,10 @@
       "publisher": "Edizioni Efesto",
       "year": 2026,
       "month": 10,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://www.edizioniefesto.it/libri/creature-dellimmaginario-nellillustrazione-libraria-dal-libro-antico-al-fantasy-moderno/",
+      "isbn": "9788833818689",
+      "isbn_source_url": "https://www.libreriauniversitaria.it/creature-immaginario-illustrazione-libraria-libro/libro/9788833818689",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "books",
@@ -1791,8 +1876,8 @@
       "month": 10,
       "source_url": "https://mubieditions.com/products/the-faust-bible-the-making-of-f-w-murnaus-masterpiece",
       "isbn": "9798991658034",
-      "isbn_source_url": "https://thamesandhudson.com.au/products/the-faust-bible",
-      "isbn_method": "外部書誌照合 (hardback)",
+      "isbn_source_url": "https://mubieditions.com/products/the-faust-bible-the-making-of-f-w-murnaus-masterpiece",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "media",
       "related": [
         "magic",
@@ -1864,7 +1949,9 @@
       "isbn_source_url": "https://www.simonandschuster.com/books/The-Last-Temptation-of-Beck/Josephine-Riesman/9781668043547",
       "isbn_method": "版元・書誌URL記載 (版種別未確認)",
       "theme": "music",
-      "related": [],
+      "related": [
+        "society"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -1875,9 +1962,9 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://www.intellectbooks.com/punk-and-the-animal",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781835953396",
+      "isbn_source_url": "https://www.intellectbooks.com/punk-and-the-animal",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
       "related": [
         "nature",
@@ -1897,7 +1984,9 @@
       "isbn_source_url": "https://www.bloomsbury.com/in/cures-disintegration-9798765132982/",
       "isbn_method": "版元・書誌URL記載 (版種別未確認)",
       "theme": "music",
-      "related": [],
+      "related": [
+        "surreal"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -1909,8 +1998,8 @@
       "month": 10,
       "source_url": "https://reaktionbooks.co.uk/work/mikhail-vrubel",
       "isbn": "9781836392620",
-      "isbn_source_url": "https://www.knihydobrovsky.cz/kniha/mikhail-vrubel-803689662",
-      "isbn_method": "外部書誌照合 (hardback)",
+      "isbn_source_url": "https://reaktionbooks.co.uk/work/mikhail-vrubel",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
       "related": [
         "surreal"
@@ -1943,9 +2032,9 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://www.ucpress.edu/books/bridge-to-an-unseen-shore/hardcover",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9780520426238",
+      "isbn_source_url": "https://www.ucpress.edu/books/bridge-to-an-unseen-shore/hardcover",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
       "related": [
         "magic"
@@ -1960,9 +2049,9 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://www.press.jhu.edu/books/title/53744/machining-vote",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781421455990",
+      "isbn_source_url": "https://www.kyokuto-bk.co.jp/books/1782091770-038010/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "media",
       "related": [
         "science",
@@ -2013,9 +2102,9 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://isdistribution.com/work/monster-gestalten/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783412534943",
+      "isbn_source_url": "https://isdistribution.com/work/monster-gestalten/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "art"
@@ -2030,9 +2119,9 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://www.lespressesdureel.com/EN/ouvrage.php?id=13361&menu=41",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9782381620121",
+      "isbn_source_url": "https://www.lespressesdureel.com/ouvrage.php?id=13361&menu=4",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "surreal",
       "related": [
         "magic",
@@ -2048,9 +2137,9 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://www.setmargins.press/books/decoding-dictatorial-statues/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9789083318875",
+      "isbn_source_url": "https://books.google.com/books/about/Decoding_Dictatorial_Statues.html?id=Au600QEACAAJ",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "society",
       "related": [
         "art"
@@ -2066,8 +2155,8 @@
       "month": 10,
       "source_url": "https://press.uchicago.edu/ucp/books/book/distributed/C/bo280184477.html",
       "isbn": "9781851246588",
-      "isbn_source_url": "https://bodleianshop.co.uk/collections/bodleian-publishing-copy/products/cinderella-a-cultural-history",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://books.google.com/books/about/Cinderella.html?hl=en&id=PHjn0QEACAAJ&output=html_text",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "surreal",
       "related": [
         "grotesque",
@@ -2083,9 +2172,9 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://hatjecantz.de/products/52792-aby-warburg-bilderatlas-mnemosyne",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783775746946",
+      "isbn_source_url": "https://hatjecantz.de/products/52792-aby-warburg-bilderatlas-mnemosyne",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "books",
       "related": [
         "art",
@@ -2119,11 +2208,13 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://press.uchicago.edu/ucp/books/author/V/J/au243798392.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9780226848549",
+      "isbn_source_url": "https://press.uchicago.edu/dam/jcr%3Ae71d4195-9486-4b31-84f7-21325a5291d5/2026%20art%20catalog%20web.pdf#page=11",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
-      "related": [],
+      "related": [
+        "society"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -2135,8 +2226,8 @@
       "month": 10,
       "source_url": "https://press.uchicago.edu/ucp/books/book/distributed/S/bo290915807.html",
       "isbn": "9783954768745",
-      "isbn_source_url": "https://www.distanz.de/en/shadow-creatures-from-spirit-photography-to-the-ghosts-of-the-algorithm",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://www.worldofbooks.com/products/shadow-creatures-from-spirit-photography-to-the-ghosts-of-the-algorithm-book-marco-de-mutiis-9783954768745",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "optics",
       "related": [
         "magic",
@@ -2168,7 +2259,7 @@
       "publisher": "Brill",
       "year": 2026,
       "month": 10,
-      "source_url": "",
+      "source_url": "https://cris.unibo.it/handle/11585/1083952",
       "isbn": "9789004755079",
       "isbn_source_url": "https://longfellowbooks.com/book/9789004755079",
       "isbn_method": "外部書誌照合 (book)",
@@ -2204,12 +2295,46 @@
       "year": 2026,
       "month": 10,
       "source_url": "https://www.routledge.com/humanities/history/medieval-history-400-1500",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781041253020",
+      "isbn_source_url": "https://www.kriso.lt/weather-magic-medieval-scandinavia-old-norse-db-9781041253020.html",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "magic",
       "related": [
         "surreal"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-194",
+      "title": "Jan Blažej Santini and His Architectural World",
+      "author": "Richard Biegel / Jiří Kroupa / Petr Macek / Jakub Bachtík (ed.)",
+      "publisher": "Karolinum Press",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://press.uchicago.edu/ucp/books/book/distributed/J/bo266710361.html",
+      "isbn": "9788024660974",
+      "isbn_source_url": "https://kansalliskirjasto.finna.fi/Record/fikka.5948824",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "art",
+      "related": [
+        "magic"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-209",
+      "title": "Holy Laboratory: Altars and Sacred Spaces in Venice ca. 1300–1797",
+      "author": "Lorenzo Buonanno / Gianmario Guidarelli (eds.)",
+      "publisher": "Harvey Miller / Brepols",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://www.brepols.net/products/978-1-915487-223",
+      "isbn": "9781915487223",
+      "isbn_source_url": "https://www.brepols.net/products/978-1-915487-223",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "magic",
+      "related": [
+        "art"
       ],
       "origin": "manual_excel"
     },
@@ -2221,9 +2346,9 @@
       "year": 2026,
       "month": 11,
       "source_url": "https://www.paulholberton.com/product-page/marc-chagall-the-circus",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781917976244",
+      "isbn_source_url": "https://yalebooks.yale.edu/book/9781917976244/marc-chagall-the-circus/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "spectacle",
       "related": [
         "art",
@@ -2257,9 +2382,9 @@
       "year": 2026,
       "month": 11,
       "source_url": "https://moscabiancaedizioni.it/prodotto/monstrorum-historia-nuova-edizione/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9791281703483",
+      "isbn_source_url": "https://moscabiancaedizioni.it/prodotto/monstrorum-historia-nuova-edizione/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "nature",
@@ -2274,10 +2399,10 @@
       "publisher": "DelMonico Books",
       "year": 2026,
       "month": 11,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://delmonicobooks.com/book/home-of-the-future-1925-1985-designing-domestic-utopias/",
+      "isbn": "9781636811710",
+      "isbn_source_url": "https://delmonicobooks.com/book/home-of-the-future-1925-1985-designing-domestic-utopias/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "media",
       "related": [
         "science",
@@ -2311,9 +2436,9 @@
       "year": 2026,
       "month": 11,
       "source_url": "https://press.uchicago.edu/ucp/books/book/chicago/B/bo273716028.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9780226852454",
+      "isbn_source_url": "https://www.bibliovault.org/BV.book.epl?ISBN=9780226852454",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
       "related": [
         "body"
@@ -2349,7 +2474,9 @@
       "isbn_source_url": "https://www.bloomsbury.com/in/moss-icons-lyburnum-wits-end-liberation-fly-9798765133286/",
       "isbn_method": "版元・書誌URL記載 (版種別未確認)",
       "theme": "music",
-      "related": [],
+      "related": [
+        "society"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -2364,7 +2491,9 @@
       "isbn_source_url": "https://yalebooks.yale.edu/book/9780300282306/juste-aurele-meissonnier/",
       "isbn_method": "版元・書誌URL記載 (版種別未確認)",
       "theme": "art",
-      "related": [],
+      "related": [
+        "wunder"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -2392,9 +2521,9 @@
       "year": 2026,
       "month": 11,
       "source_url": "https://www.seemann-henschel.de/produkt/bizarr/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783690010504",
+      "isbn_source_url": "https://www.seemann-henschel.de/wp-content/uploads/2026/11/2026-11-12-SH-Verlagsvorschau_Fruehjahr-2027_ES.pdf#page=29",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "art",
@@ -2410,9 +2539,9 @@
       "year": 2026,
       "month": 11,
       "source_url": "https://v1.berghahnbooks.com/title/Moss-WellingtonBody",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781836956709",
+      "isbn_source_url": "https://v1.berghahnbooks.com/title/Moss-WellingtonBody/recommend",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "media",
       "related": [
         "body",
@@ -2428,9 +2557,9 @@
       "year": 2026,
       "month": 11,
       "source_url": "https://www.intellectbooks.com/a-bakhtinian-approach-to-the-visual-arts",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781835953426",
+      "isbn_source_url": "https://www.intellectbooks.com/a-bakhtinian-approach-to-the-visual-arts",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
       "related": [
         "books",
@@ -2456,6 +2585,94 @@
       "origin": "manual_excel"
     },
     {
+      "id": "curio-184",
+      "title": "Aiming for the Stars: The Life and Times of Odilon Redon",
+      "author": "Ted Gott",
+      "publisher": "Reaktion Books",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://reaktionbooks.co.uk/work/aiming-for-the-stars",
+      "isbn": "9781836392705",
+      "isbn_source_url": "https://reaktionbooks.co.uk/wp-content/uploads/2026/02/Reaktion-Autumn-26-catalogue.pdf#page=29",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "surreal",
+      "related": [
+        "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-191",
+      "title": "Crossroads of Imagination: Czech Fantastic Literature 1831–1945",
+      "author": "Carleton Bulkin (ed.)",
+      "publisher": "Karolinum Press",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://press.uchicago.edu/ucp/books/book/distributed/C/bo279121515.html",
+      "isbn": "9788024662763",
+      "isbn_source_url": "https://www.bibliovault.org/book/9788024662763",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "surreal",
+      "related": [
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-193",
+      "title": "Baroque Architecture in Bohemia",
+      "author": "Petr Macek / Richard Biegel / Jakub Bachtík (eds.)",
+      "publisher": "Karolinum Press",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://www.kriso.ee/baroque-architecture-bohemia-db-9788024655185.html",
+      "isbn": "9788024655185",
+      "isbn_source_url": "https://www.kriso.ee/baroque-architecture-bohemia-db-9788024655185.html",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "art",
+      "related": [
+        "society",
+        "magic"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-202",
+      "title": "The Book of Improvement: Media Landscapes in the Global Enlightenment",
+      "author": "Rachael King",
+      "publisher": "Yale University Press",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://yalebooks.yale.edu/book/9780300304497/the-book-of-improvement/",
+      "isbn": "9780300287714",
+      "isbn_source_url": "https://yalebooks.yale.edu/book/9780300304497/the-book-of-improvement/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "books",
+      "related": [
+        "society",
+        "science"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-208",
+      "title": "The Crystal Heart: Love, Poetry, and Portraiture in Renaissance Italy",
+      "author": "Lina Bolzoni",
+      "publisher": "Harvey Miller / Brepols",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://www.brepols.net/products/IS-9781915487506-1",
+      "isbn": "9781915487506",
+      "isbn_source_url": "https://www.brepols.net/products/IS-9781915487506-1",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "art",
+      "related": [
+        "books",
+        "body"
+      ],
+      "origin": "manual_excel"
+    },
+    {
       "id": "curio-142",
       "title": "Beasts of Legend: Animals in East Asian Art",
       "author": "Yagnaseni Datta (ed.)",
@@ -2463,9 +2680,9 @@
       "year": 2026,
       "month": 12,
       "source_url": "https://gilesltd.com/product/beasts-legend-animals-east-asian-art",
-      "isbn": "9781913875220",
-      "isbn_source_url": "https://gilesltd.com/wp-content/uploads/2026/04/GilesCat26-260330-web.pdf",
-      "isbn_method": "外部書誌照合 (publisher catalogue)",
+      "isbn": "9781917273237",
+      "isbn_source_url": "https://gilesltd.com/product/beasts-legend-animals-east-asian-art",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "nature",
       "related": [
         "grotesque",
@@ -2513,15 +2730,17 @@
       "id": "curio-145",
       "title": "Porcupine",
       "author": "Nick Holdstock",
-      "publisher": "",
+      "publisher": "Sagging Meniscus Press",
       "year": 2026,
       "month": 12,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://www.sanmin.com.tw/product/index/015885007",
+      "isbn": "9781963846614",
+      "isbn_source_url": "https://www.orellfuessli.ch/shop/home/artikeldetails/A1081798452",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "nature",
-      "related": [],
+      "related": [
+        "surreal"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -2531,10 +2750,10 @@
       "publisher": "Farrar, Straus and Giroux / MCD",
       "year": 2026,
       "month": 12,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://academic.macmillan.com/academictrade/9780374605506/weirdera/",
+      "isbn": "9780374605506",
+      "isbn_source_url": "https://academic.macmillan.com/academictrade/9780374605506/weirdera/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
       "related": [
         "society"
@@ -2549,9 +2768,9 @@
       "year": 2026,
       "month": 12,
       "source_url": "https://benbellabooks.com/shop/lost-innocent-world/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9798902680048",
+      "isbn_source_url": "https://benbellabooks.com/shop/lost-innocent-world/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "music",
       "related": [
         "society"
@@ -2576,6 +2795,42 @@
       "origin": "manual_excel"
     },
     {
+      "id": "curio-199",
+      "title": "Paper Marbles: Design, Antiquarianism and Geology in Pier Leone Ghezzi’s Studio di Molte Pietre (1726)",
+      "author": "Adriano Aymonino",
+      "publisher": "The Burlington Press",
+      "year": 2026,
+      "month": 12,
+      "source_url": "https://yalebooks.yale.edu/book/9781916237872/paper-marbles/",
+      "isbn": "9781916237872",
+      "isbn_source_url": "https://yalebooks.yale.edu/book/9781916237872/paper-marbles/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "books",
+      "related": [
+        "art",
+        "nature"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-210",
+      "title": "The Elemental Body: Natural Philosophy and Medicine in Louis Finson’s Four Elements",
+      "author": "Lorenzo Pericolo",
+      "publisher": "Brepols",
+      "year": 2026,
+      "month": 12,
+      "source_url": "https://www.brepols.net/products/IS-9782503627007-1",
+      "isbn": "9782503627007",
+      "isbn_source_url": "https://www.brepols.net/products/IS-9782503627007-1",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "art",
+      "related": [
+        "body",
+        "science"
+      ],
+      "origin": "manual_excel"
+    },
+    {
       "id": "curio-149",
       "title": "Vergnügen durch Verwandlung",
       "author": "Andreas Dietzel / Christiane Holm / Joachim Seng (eds.)",
@@ -2583,9 +2838,9 @@
       "year": 2026,
       "month": null,
       "source_url": "https://www.shop.freies-deutsches-hochstift.de/kataloge/vergnuegen-durch-verwandlung/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783945869376",
+      "isbn_source_url": "https://shop.freies-deutsches-hochstift.de/kataloge/vergnuegen-durch-verwandlung/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "art"
@@ -2599,10 +2854,10 @@
       "publisher": "CASCA Archives",
       "year": 2026,
       "month": null,
-      "source_url": "",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "source_url": "https://draw-down.com/products/visiual-culture-of-northeast-brazil",
+      "isbn": "9781067564506",
+      "isbn_source_url": "https://draw-down.com/products/visiual-culture-of-northeast-brazil",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
       "related": [
         "society"
@@ -2612,18 +2867,36 @@
     {
       "id": "curio-151",
       "title": "Creatures of Myth and Imagination: Europe and the Americas",
-      "author": "Julia Perratore et al.",
+      "author": "Julia Perratore / Laura Filloy Nadal / Joanne Pillsbury",
       "publisher": "Metropolitan Museum of Art",
       "year": 2026,
       "month": null,
       "source_url": "https://www.metmuseum.org/ja/met-publications/creatures-of-myth-and-imagination-europe-and-the-americas",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781588398291",
+      "isbn_source_url": "https://store.metmuseum.org/creatures-of-myth-and-imagination-europe-and-the-americas-80061355",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "grotesque",
       "related": [
         "nature",
         "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-200",
+      "title": "The Strozzi Album: Hardstone, Marble, Art and Wonder in Late Baroque Rome",
+      "author": "Adriano Aymonino / Silvia Davoli",
+      "publisher": "Galerie Kugel",
+      "year": 2026,
+      "month": null,
+      "source_url": "https://heneage.com/books/new-titles/strozzi-album-hardstone-marble-art-and-wonder-late-baroque-rome",
+      "isbn": "",
+      "isbn_source_url": "",
+      "isbn_method": "",
+      "theme": "wunder",
+      "related": [
+        "art",
+        "nature"
       ],
       "origin": "manual_excel"
     },
@@ -2635,9 +2908,9 @@
       "year": 2027,
       "month": 1,
       "source_url": "https://www.chicagodistributioncenter.org/ucp/books/book/distributed/F/bo278103988.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783777447483",
+      "isbn_source_url": "https://opac.kunsthaus.ch/libero/WebopacOpenURL.cls?ACTION=DISPLAY&DATA=ZUR&RSN=232288",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "surreal",
       "related": [
         "body",
@@ -2708,8 +2981,8 @@
       "month": 1,
       "source_url": "https://dukeupress.edu/afromodernism",
       "isbn": "9781478034490",
-      "isbn_source_url": "https://dukeupress.edu/afromodernism",
-      "isbn_method": "外部書誌照合 (hardcover)",
+      "isbn_source_url": "https://www.degruyterbrill.com/document/doi/10.1215/9781478063094-fm/pdf#page=4",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
       "related": [
         "society"
@@ -2731,6 +3004,42 @@
       "related": [
         "grotesque",
         "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-195",
+      "title": "Origins of the Picturesque",
+      "author": "Wilfried Wang (ed.)",
+      "publisher": "Park Books",
+      "year": 2027,
+      "month": 1,
+      "source_url": "https://press.uchicago.edu/ucp/books/book/distributed/O/bo290925944.html",
+      "isbn": "9783038605362",
+      "isbn_source_url": "https://www.foyles.co.uk/book/origins-of-the-picturesque/wilfried-wang/9783038605362",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "art",
+      "related": [
+        "nature",
+        "optics"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-196",
+      "title": "The Three Natures: Gardens and Landscapes of the Italian Renaissance",
+      "author": "Anatole Tchikine (ed.)",
+      "publisher": "Harvey Miller / Brepols",
+      "year": 2027,
+      "month": 1,
+      "source_url": "https://www.brepols.net/products/IS-9781915487230-1",
+      "isbn": "9781915487230",
+      "isbn_source_url": "https://www.brepols.net/products/IS-9781915487230-1",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "art",
+      "related": [
+        "nature",
+        "science"
       ],
       "origin": "manual_excel"
     },
@@ -2778,11 +3087,13 @@
       "year": 2027,
       "month": 2,
       "source_url": "https://www.cambridge.org/core/books/metal-and-literary-production-in-early-modern-england/0C4717287208413D1B0308F9B05BCEC6",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781009864725",
+      "isbn_source_url": "https://www.cambridge.org/core/books/metal-and-literary-production-in-early-modern-england/0C4717287208413D1B0308F9B05BCEC6",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "books",
-      "related": [],
+      "related": [
+        "science"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -2793,9 +3104,9 @@
       "year": 2027,
       "month": 2,
       "source_url": "https://gblab-eup.glassboxx.com/books/cosmic-camera",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781399565684",
+      "isbn_source_url": "https://www.orellfuessli.ch/shop/home/artikeldetails/A1081596964",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "media",
       "related": [
         "surreal",
@@ -2822,6 +3133,24 @@
       "origin": "manual_excel"
     },
     {
+      "id": "curio-198",
+      "title": "John Evelyn’s Experimental Garden: Nature, Spirit, Cosmos",
+      "author": "Juliet Odgers",
+      "publisher": "Routledge",
+      "year": 2027,
+      "month": 2,
+      "source_url": "https://www.routledge.com/John-Evelyns-Experimental-Garden-Nature-Spirit-Cosmos/Odgers/p/book/9781032981161",
+      "isbn": "9781032981161",
+      "isbn_source_url": "https://www.routledge.com/John-Evelyns-Experimental-Garden-Nature-Spirit-Cosmos/Odgers/p/book/9781032981161",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "nature",
+      "related": [
+        "science",
+        "magic"
+      ],
+      "origin": "manual_excel"
+    },
+    {
       "id": "curio-163",
       "title": "American Cosmos: Globes and the Global Imagination in Early America",
       "author": "Tamara Plakins Thornton",
@@ -2829,9 +3158,9 @@
       "year": 2027,
       "month": 3,
       "source_url": "https://www.chicagodistributioncenter.org/ucp/books/book/chicago/A/bo284275435.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9780226837994",
+      "isbn_source_url": "https://www.wiley.com/en-au/shop/general-introductory-history/american-cosmos-globes-and-the-global-imagination-in-early-america-p-9780226837994",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "science",
       "related": [
         "wunder",
@@ -2882,9 +3211,9 @@
       "year": 2027,
       "month": 3,
       "source_url": "https://www.dukeupress.edu/amusement-inc",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781478034810",
+      "isbn_source_url": "https://bibliovault.org/BV.book.epl?ISBN=9781478034810",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "spectacle",
       "related": [
         "media",
@@ -2963,6 +3292,75 @@
       "origin": "manual_excel"
     },
     {
+      "id": "curio-186",
+      "title": "The History of Science in 100 Diagrams: A Visual Tour from Ancient Star Maps to the Double Helix",
+      "author": "Jack Challoner",
+      "publisher": "The MIT Press",
+      "year": 2027,
+      "month": 3,
+      "source_url": "https://mitpress.mit.edu/9780262063678/the-history-of-science-in-100-diagrams/",
+      "isbn": "9780262063678",
+      "isbn_source_url": "https://mitpress.mit.edu/9780262063678/the-history-of-science-in-100-diagrams/",
+      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
+      "theme": "science",
+      "related": [
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-204",
+      "title": "Breath of Life: A World History of Bagpipes",
+      "author": "Cassandre Balosso-Bardin",
+      "publisher": "Reaktion Books",
+      "year": 2027,
+      "month": 3,
+      "source_url": "https://reaktionbooks.co.uk/work/breath-of-life",
+      "isbn": "9781836393474",
+      "isbn_source_url": "https://reaktionbooks.co.uk/work/breath-of-life",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "music",
+      "related": [
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-205",
+      "title": "Celestial Bodies: Astronomy, Astrology and the Story of the Heavens",
+      "author": "Stephen Case",
+      "publisher": "Reaktion Books",
+      "year": 2027,
+      "month": 3,
+      "source_url": "https://reaktionbooks.co.uk/work/celestial-bodies",
+      "isbn": "9781836393443",
+      "isbn_source_url": "https://reaktionbooks.co.uk/work/celestial-bodies",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "science",
+      "related": [
+        "magic"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-207",
+      "title": "American Folk Horrors",
+      "author": "Dawn Keetley (ed.)",
+      "publisher": "University of Wales Press",
+      "year": 2027,
+      "month": 3,
+      "source_url": "https://www.uwp.co.uk/book/american-folk-horrors/",
+      "isbn": "9781837724703",
+      "isbn_source_url": "https://www.uwp.co.uk/book/american-folk-horrors/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "media",
+      "related": [
+        "magic",
+        "surreal"
+      ],
+      "origin": "manual_excel"
+    },
+    {
       "id": "curio-171",
       "title": "The Art of Farting: A Methodical and Physico-Theoretical Essay",
       "author": "Pierre-Thomas-Nicolas Hurtaut",
@@ -2989,8 +3387,8 @@
       "month": 4,
       "source_url": "https://reaktionbooks.co.uk/work/chromocopia",
       "isbn": "9781836393535",
-      "isbn_source_url": "https://www.orellfuessli.ch/shop/home/artikeldetails/A1081659616",
-      "isbn_method": "外部書誌照合 (print)",
+      "isbn_source_url": "https://reaktionbooks.co.uk/wp-content/uploads/2026/09/Reaktion-Spring-2027-catalogue.pdf#page=5",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "optics",
       "related": [
         "art",
@@ -3070,6 +3468,76 @@
       "origin": "manual_excel"
     },
     {
+      "id": "curio-187",
+      "title": "The Wicked Witch: Origins of an Enduring Worldwide Belief",
+      "author": "Gregory Forth",
+      "publisher": "Reaktion Books",
+      "year": 2027,
+      "month": 4,
+      "source_url": "https://reaktionbooks.co.uk/work/the-wicked-witch",
+      "isbn": "9781836393580",
+      "isbn_source_url": "https://reaktionbooks.co.uk/wp-content/uploads/2026/09/Reaktion-Spring-2027-catalogue.pdf#page=11",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "magic",
+      "related": [
+        "grotesque"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-183",
+      "title": "I Came, I Saw, I Collected: A History of the Souvenir",
+      "author": "Maggie Popkin",
+      "publisher": "Reaktion Books",
+      "year": 2027,
+      "month": 5,
+      "source_url": "https://reaktionbooks.co.uk/work/i-came-i-saw-i-collected",
+      "isbn": "9781836393658",
+      "isbn_source_url": "https://reaktionbooks.co.uk/wp-content/uploads/2026/09/Reaktion-Spring-2027-catalogue.pdf#page=25",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "wunder",
+      "related": [
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-203",
+      "title": "Newspaper Verse: The Dark Matter of Eighteenth-Century English Poetry",
+      "author": "John O’Brien",
+      "publisher": "University of Chicago Press",
+      "year": 2027,
+      "month": 5,
+      "source_url": "https://press.uchicago.edu/ucp/books/book/chicago/N/bo289066455.html",
+      "isbn": "9780226856353",
+      "isbn_source_url": "https://www.bibliovault.org/book/9780226856353",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "books",
+      "related": [
+        "media",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-206",
+      "title": "Sound and Mysticism in Late Medieval England",
+      "author": "Tamás Karáth / Denis Renevey (eds.)",
+      "publisher": "University of Wales Press",
+      "year": 2027,
+      "month": 5,
+      "source_url": "https://www.uwp.co.uk/book/sound-and-mysticism-in-late-medieval-england/",
+      "isbn": "9781837724826",
+      "isbn_source_url": "https://www.uwp.co.uk/book/sound-and-mysticism-in-late-medieval-england/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "music",
+      "related": [
+        "magic",
+        "body"
+      ],
+      "origin": "manual_excel"
+    },
+    {
       "id": "curio-177",
       "title": "Peter Fischli and David Weiss—The Point of Least Resistance",
       "author": "Bice Curiger / Jacqueline Burckhardt",
@@ -3077,11 +3545,83 @@
       "year": 2027,
       "month": 6,
       "source_url": "https://press.uchicago.edu/ucp/books/book/distributed/P/bo290931011.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783039423491",
+      "isbn_source_url": "https://nantucketbookpartners.com/book/9783039423491",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
-      "related": [],
+      "related": [
+        "spectacle"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-188",
+      "title": "Gnomes: A Strange History",
+      "author": "Gregory Ariail",
+      "publisher": "Reaktion Books",
+      "year": 2027,
+      "month": 6,
+      "source_url": "https://reaktionbooks.co.uk/work/gnomes",
+      "isbn": "9781836393764",
+      "isbn_source_url": "https://reaktionbooks.co.uk/wp-content/uploads/2026/09/Reaktion-Spring-2027-catalogue.pdf#page=26",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "magic",
+      "related": [
+        "grotesque"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-190",
+      "title": "Book Talk in Early Modern Europe",
+      "author": "Noah Millstone",
+      "publisher": "Princeton University Press",
+      "year": 2027,
+      "month": 6,
+      "source_url": "https://press.princeton.edu/books/hardcover/9780691272764/book-talk-in-early-modern-europe",
+      "isbn": "9780691272764",
+      "isbn_source_url": "https://press.princeton.edu/books/hardcover/9780691272764/book-talk-in-early-modern-europe",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "books",
+      "related": [
+        "wunder",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-197",
+      "title": "Pleasure Gardens and the Problems of Pleasure: From Versailles to Monticello via Strawberry Hill",
+      "author": "Stephen Bending",
+      "publisher": "Paul Mellon Centre",
+      "year": 2027,
+      "month": 6,
+      "source_url": "https://yalebooks.co.uk/book/9781913107574/pleasure-gardens-and-the-problems-of-pleasure/",
+      "isbn": "9781913107574",
+      "isbn_source_url": "https://yalebooks.co.uk/book/9781913107574/pleasure-gardens-and-the-problems-of-pleasure/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "art",
+      "related": [
+        "spectacle",
+        "body"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-211",
+      "title": "A Certain Romance: Arctic Monkeys and the New Yorkshire Wave",
+      "author": "Omar Soliman",
+      "publisher": "Manchester University Press",
+      "year": 2027,
+      "month": 6,
+      "source_url": "https://manchesteruniversitypress.co.uk/9781807077594/",
+      "isbn": "9781807077594",
+      "isbn_source_url": "https://manchesteruniversitypress.co.uk/9781807077594/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "music",
+      "related": [
+        "society"
+      ],
       "origin": "manual_excel"
     },
     {
@@ -3092,12 +3632,29 @@
       "year": 2027,
       "month": 7,
       "source_url": "https://press.uchicago.edu/ucp/books/book/distributed/V/bo290914559.html",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9783035808186",
+      "isbn_source_url": "https://shop.autorenwelt.de/products/vacillating-voices-von-frauke-berndt-ubersetzt-von-anthony-mahler",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "books",
       "related": [
         "surreal"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-189",
+      "title": "Engraving Between Iconoclasm and Revolt: Art History and the Printed Image in Early Modern Europe",
+      "author": "Edward H. Wouk",
+      "publisher": "University of Chicago Press",
+      "year": 2027,
+      "month": 7,
+      "source_url": "https://press.uchicago.edu/ucp/books/book/chicago/E/bo288997650.html",
+      "isbn": "9780226858173",
+      "isbn_source_url": "https://www.thriftbooks.com/w/engraving-between-iconoclasm-and-revolt-art-history-and-the-printed-image-in-early-modern-europe_edward-h-wouk/60473838/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
+      "theme": "books",
+      "related": [
+        "art"
       ],
       "origin": "manual_excel"
     },
@@ -3109,9 +3666,9 @@
       "year": 2027,
       "month": null,
       "source_url": "https://www.lespressesdureel.com/EN/EN/ouvrage.php?id=13087&menu=0",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9782378966119",
+      "isbn_source_url": "https://lespressesdureel.com/EN/EN/EN/ouvrage.php?id=13087&menu=0",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "optics",
       "related": [
         "art",
@@ -3127,9 +3684,9 @@
       "year": 2027,
       "month": null,
       "source_url": "https://lespressesdureel.com/ouvrage.php?id=13303&menu=0",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9782378966850",
+      "isbn_source_url": "https://lespressesdureel.com/ouvrage.php?id=13303&menu=0",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "nature",
       "related": [
         "books"
@@ -3144,164 +3701,10 @@
       "year": 2027,
       "month": null,
       "source_url": "https://baueranddean.com/product/vanderbilt-houses-the-architectural-legacy-of-a-gilded-age-family/",
-      "isbn": "",
-      "isbn_source_url": "",
-      "isbn_method": "",
+      "isbn": "9781735600161",
+      "isbn_source_url": "https://baueranddean.com/product/vanderbilt-houses-the-architectural-legacy-of-a-gilded-age-family/",
+      "isbn_method": "2026-12-12更新CSVより転記（出典URL参照）",
       "theme": "art",
-      "related": [
-        "wunder",
-        "society"
-      ],
-      "origin": "manual_excel"
-    },
-    {
-      "id": "curio-182",
-      "title": "The Sounds of Lost Futures: British Musical Hauntology",
-      "author": "Jamie Sexton",
-      "publisher": "Reaktion Books",
-      "year": 2026,
-      "month": 7,
-      "source_url": "https://reaktionbooks.co.uk/work/the-sounds-of-lost-futures",
-      "isbn": "9781836392477",
-      "isbn_source_url": "https://reaktionbooks.co.uk/work/the-sounds-of-lost-futures",
-      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
-      "theme": "music",
-      "related": [
-        "media"
-      ],
-      "origin": "manual_excel"
-    },
-    {
-      "id": "curio-183",
-      "title": "I Came, I Saw, I Collected: A History of the Souvenir",
-      "author": "Maggie Popkin",
-      "publisher": "Reaktion Books",
-      "year": 2027,
-      "month": 5,
-      "source_url": "https://reaktionbooks.co.uk/work/i-came-i-saw-i-collected",
-      "isbn": "9781836393658",
-      "isbn_source_url": "https://reaktionbooks.co.uk/work/i-came-i-saw-i-collected",
-      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
-      "theme": "wunder",
-      "related": [
-        "books"
-      ],
-      "origin": "manual_excel"
-    },
-    {
-      "id": "curio-184",
-      "title": "Aiming for the Stars: The Life and Times of Odilon Redon",
-      "author": "Ted Gott",
-      "publisher": "Reaktion Books",
-      "year": 2026,
-      "month": 11,
-      "source_url": "https://reaktionbooks.co.uk/work/aiming-for-the-stars",
-      "isbn": "9781836392705",
-      "isbn_source_url": "https://reaktionbooks.co.uk/work/aiming-for-the-stars",
-      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
-      "theme": "surreal",
-      "related": [
-        "art"
-      ],
-      "origin": "manual_excel"
-    },
-    {
-      "id": "curio-185",
-      "title": "Cutting Up Books: A Writing Method in Critical Thinking",
-      "author": "Ania Malinowska",
-      "publisher": "Intellect Books",
-      "year": 2026,
-      "month": null,
-      "source_url": "https://www.intellectbooks.com/cutting-up-books",
-      "isbn": "9781835953785",
-      "isbn_source_url": "https://www.intellectbooks.com/cutting-up-books",
-      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
-      "theme": "books",
-      "related": [
-        "surreal"
-      ],
-      "origin": "manual_excel"
-    },
-    {
-      "id": "curio-186",
-      "title": "The History of Science in 100 Diagrams: A Visual Tour from Ancient Star Maps to the Double Helix",
-      "author": "Jack Challoner",
-      "publisher": "The MIT Press",
-      "year": 2027,
-      "month": 3,
-      "source_url": "https://mitpress.mit.edu/9780262063678/the-history-of-science-in-100-diagrams/",
-      "isbn": "9780262063678",
-      "isbn_source_url": "https://mitpress.mit.edu/9780262063678/the-history-of-science-in-100-diagrams/",
-      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
-      "theme": "science",
-      "related": [
-        "books"
-      ],
-      "origin": "manual_excel"
-    },
-    {
-      "id": "curio-187",
-      "title": "The Wicked Witch: Origins of an Enduring Worldwide Belief",
-      "author": "Gregory Forth",
-      "publisher": "Reaktion Books",
-      "year": 2027,
-      "month": 4,
-      "source_url": "https://reaktionbooks.co.uk/work/the-wicked-witch",
-      "isbn": "9781836393580",
-      "isbn_source_url": "https://reaktionbooks.co.uk/work/the-wicked-witch",
-      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
-      "theme": "magic",
-      "related": [
-        "grotesque"
-      ],
-      "origin": "manual_excel"
-    },
-    {
-      "id": "curio-188",
-      "title": "Gnomes: A Strange History",
-      "author": "Gregory Ariail",
-      "publisher": "Reaktion Books",
-      "year": 2027,
-      "month": 6,
-      "source_url": "https://reaktionbooks.co.uk/work/gnomes",
-      "isbn": "9781836393764",
-      "isbn_source_url": "https://reaktionbooks.co.uk/work/gnomes",
-      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
-      "theme": "magic",
-      "related": [
-        "grotesque"
-      ],
-      "origin": "manual_excel"
-    },
-    {
-      "id": "curio-189",
-      "title": "Engraving Between Iconoclasm and Revolt: Art History and the Printed Image in Early Modern Europe",
-      "author": "Edward H. Wouk",
-      "publisher": "University of Chicago Press",
-      "year": 2027,
-      "month": 7,
-      "source_url": "https://press.uchicago.edu/ucp/books/book/chicago/E/bo288997650.html",
-      "isbn": "9780226858173",
-      "isbn_source_url": "https://press.uchicago.edu/ucp/books/book/chicago/E/bo288997650.html",
-      "isbn_method": "新刊候補リストより転記（刊行情報の再確認推奨）",
-      "theme": "books",
-      "related": [
-        "art"
-      ],
-      "origin": "manual_excel"
-    },
-    {
-      "id": "curio-190",
-      "title": "Book Talk in Early Modern Europe",
-      "author": "Noah Millstone",
-      "publisher": "Princeton University Press",
-      "year": 2027,
-      "month": 6,
-      "source_url": "https://press.princeton.edu/books/hardcover/9780691272764/book-talk-in-early-modern-europe",
-      "isbn": "9780691272764",
-      "isbn_source_url": "https://press.princeton.edu/books/hardcover/9780691272764/book-talk-in-early-modern-europe",
-      "isbn_method": "出版社公式ページ確認（ハードカバー、米国刊行日2027-06-08）",
-      "theme": "books",
       "related": [
         "wunder",
         "society"
