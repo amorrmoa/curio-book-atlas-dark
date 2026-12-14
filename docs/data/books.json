@@ -1,9 +1,9 @@
 {
   "meta": {
     "catalog": "Curio Book Atlas",
-    "updated_at": "2026-12-12T02:06:46Z",
+    "updated_at": "2026-12-14T23:11:55Z",
     "source": "curio_catalog.xlsx",
-    "count": 211,
+    "count": 237,
     "notice": "月別書誌リストと14テーマを掲載。ISBNの未確認項目は空欄とし、取得根拠は各書籍の詳細に記載。"
   },
   "books": [
@@ -3708,6 +3708,465 @@
       "related": [
         "wunder",
         "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-212",
+      "title": "The Magic Circle: Sonic Substance in Psychedelic Music",
+      "author": "Trace Reddell",
+      "publisher": "MIT Press",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://mitpress.mit.edu/9780262551731/the-magic-circle/",
+      "isbn": "9780262551731",
+      "isbn_source_url": "https://mitpress.mit.edu/9780262551731/the-magic-circle/",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "body",
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-213",
+      "title": "Super-Veloz: Joan Trochut’s Modular Modernism and the Dream of Typographic Abundance in Spain, 1930–1955",
+      "author": "Alex Trochut / Andreu Balius",
+      "publisher": "Letterform Archive Books",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://letterformarchive.org/shop/super-veloz/",
+      "isbn": "9798991621274",
+      "isbn_source_url": "https://www.target.com/p/-/A-1010972355",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "books",
+      "related": [
+        "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-214",
+      "title": "Beached Whale Images in Sixteenth-Century Antwerp: Symbols of Humanity’s Dominion over the Earth",
+      "author": "Ryan E. Gregg",
+      "publisher": "Routledge",
+      "year": 2026,
+      "month": 4,
+      "source_url": "https://www.routledge.com/Beached-Whale-Images-in-Sixteenth-Century-Antwerp-Symbols-of-Humanity/Gregg/p/book/9789048566242",
+      "isbn": "9789048566242",
+      "isbn_source_url": "https://www.routledge.com/Beached-Whale-Images-in-Sixteenth-Century-Antwerp-Symbols-of-Humanity/Gregg/p/book/9789048566242",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "art",
+      "related": [
+        "nature",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-215",
+      "title": "Songsters: A Cultural History of Songbirds in Early Modern England",
+      "author": "Duncan Frost",
+      "publisher": "Routledge",
+      "year": 2027,
+      "month": 2,
+      "source_url": "https://www.routledge.com/Songsters-A-Cultural-History-of-Songbirds-in-Early-Modern-England/Frost/p/book/9781032667669",
+      "isbn": "9781032667645",
+      "isbn_source_url": "https://imusic.co/books/9781032667645/ducan-frost-2027-songsters-a-cultural-history-of-songbirds-in-early-modern-england-paperback-book",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "nature",
+      "related": [
+        "music",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-216",
+      "title": "Iconophages: A History of Ingesting Images",
+      "author": "Jérémie Koering",
+      "publisher": "Zone Books",
+      "year": 2026,
+      "month": 1,
+      "source_url": "https://press.princeton.edu/books/paperback/9781945861161/iconophages",
+      "isbn": "9781945861161",
+      "isbn_source_url": "https://press.princeton.edu/books/paperback/9781945861161/iconophages",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "art",
+      "related": [
+        "body",
+        "magic"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-217",
+      "title": "Aaaaw to Zzzzzd: The Words of Birds",
+      "author": "John Bevis",
+      "publisher": "MIT Press",
+      "year": 2027,
+      "month": 3,
+      "source_url": "https://mitpress.mit.edu/9780262057202/aaaaw-to-zzzzzd/",
+      "isbn": "9780262057202",
+      "isbn_source_url": "https://mitpress.mit.edu/9780262057202/aaaaw-to-zzzzzd/",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "nature",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-218",
+      "title": "Early Blues: The First Stars of Blues Guitar",
+      "author": "Jas Obrecht",
+      "publisher": "University of Minnesota Press",
+      "year": 2026,
+      "month": 12,
+      "source_url": "https://www.upress.umn.edu/9780816698059/early-blues/",
+      "isbn": "9780816698059",
+      "isbn_source_url": "https://www.upress.umn.edu/9780816698059/early-blues/",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-219",
+      "title": "Raffaella della Olga: Typescripts",
+      "author": "Robert Wiesenberger (ed.)",
+      "publisher": "Clark Art Institute",
+      "year": 2026,
+      "month": 1,
+      "source_url": "https://yalebooks.yale.edu/book/9780300284157/raffaella-della-olga/",
+      "isbn": "9780300284157",
+      "isbn_source_url": "https://yalebooks.yale.edu/book/9780300284157/raffaella-della-olga/",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "books",
+      "related": [
+        "art",
+        "optics"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-220",
+      "title": "Music and the Figurative Arts in the Baroque Era",
+      "author": "Florence Gétreau / Fulvia Morabito (eds.)",
+      "publisher": "Brepols",
+      "year": 2026,
+      "month": 5,
+      "source_url": "https://www.brepols.net/products/IS-9782503621845-1",
+      "isbn": "9782503621845",
+      "isbn_source_url": "https://www.brepols.net/products/IS-9782503621845-1",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-221",
+      "title": "The Book Everyone Read: The Sphere of Sacrobosco and the Origins of Modern Science",
+      "author": "Kathleen M. Crowther",
+      "publisher": "Princeton University Press",
+      "year": 2027,
+      "month": 1,
+      "source_url": "https://press.princeton.edu/books/hardcover/9780691236476/the-book-everyone-read",
+      "isbn": "9780691236476",
+      "isbn_source_url": "https://press.princeton.edu/books/hardcover/9780691236476/the-book-everyone-read",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "science",
+      "related": [
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-222",
+      "title": "The Masquerade: A History of Extravagance and Intrigue",
+      "author": "Meghan Kobza",
+      "publisher": "Yale University Press",
+      "year": 2026,
+      "month": 5,
+      "source_url": "https://yalebooks.yale.edu/book/9780300276213/the-masquerade/",
+      "isbn": "9780300276213",
+      "isbn_source_url": "https://yalebooks.yale.edu/book/9780300276213/the-masquerade/",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "spectacle",
+      "related": [
+        "society",
+        "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-223",
+      "title": "Midwest Emo",
+      "author": "Will Hagle",
+      "publisher": "Bloomsbury Academic",
+      "year": 2027,
+      "month": 4,
+      "source_url": "https://www.bloomsbury.com/us/midwest-emo-9798765119587/",
+      "isbn": "9798765119587",
+      "isbn_source_url": "https://www.bloomsbury.com/us/midwest-emo-9798765119587/",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-224",
+      "title": "The Mushrooms of Mary Banning: The Lost Work of a Woman in Science",
+      "author": "Mary Banning",
+      "publisher": "Princeton University Press",
+      "year": 2027,
+      "month": 7,
+      "source_url": "https://press.princeton.edu/books/hardcover/9780691289847/the-mushrooms-of-mary-banning",
+      "isbn": "9780691289847",
+      "isbn_source_url": "https://press.princeton.edu/books/hardcover/9780691289847/the-mushrooms-of-mary-banning",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "nature",
+      "related": [
+        "science",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-225",
+      "title": "The Colors of Dinosaurs and the Prehistoric World",
+      "author": "Mark P. Witton",
+      "publisher": "Princeton University Press",
+      "year": 2027,
+      "month": 3,
+      "source_url": "https://press.princeton.edu/books/hardcover/9780691282886/the-colors-of-dinosaurs-and-the-prehistoric-world",
+      "isbn": "9780691282886",
+      "isbn_source_url": "https://press.princeton.edu/books/hardcover/9780691282886/the-colors-of-dinosaurs-and-the-prehistoric-world",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "nature",
+      "related": [
+        "optics",
+        "science"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-226",
+      "title": "Rewriting the World: Isidore Isou and the Lettrist Book",
+      "author": "Frédéric Acquaviva / Bill Kartalopoulos (eds.)",
+      "publisher": "Center for Book Arts",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://shop.centerforbookarts.org/products/rewriting-the-world-isidore-isou-and-the-lettrist-book",
+      "isbn": "9781951163228",
+      "isbn_source_url": "https://shop.centerforbookarts.org/products/rewriting-the-world-isidore-isou-and-the-lettrist-book",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "books",
+      "related": [
+        "art",
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-227",
+      "title": "Botanica Fantastica",
+      "author": "Royal Botanic Gardens, Kew / Alison Flood",
+      "publisher": "Headline Publishing Group",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://hachettegift.co.uk/titles/royal-botanic-gardens-kew/botanica-fantastica/9781035438822/",
+      "isbn": "9781035438822",
+      "isbn_source_url": "https://hachettegift.co.uk/titles/royal-botanic-gardens-kew/botanica-fantastica/9781035438822/",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "surreal",
+      "related": [
+        "nature"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-228",
+      "title": "Emo Revival: Community, DIY, and Rebirth in Post-Hardcore and Emo (2008–2018)",
+      "author": "Andrew Sacher",
+      "publisher": "CLASH Books",
+      "year": 2026,
+      "month": 9,
+      "source_url": "https://www.clashbooks.com/new-products-2/emo-revival-andrew-sacher-signed-preorder",
+      "isbn": "9781968043254",
+      "isbn_source_url": "https://atomicbooks.com/products/emo-revival",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-229",
+      "title": "Beatrix Potter’s Botanical: The Art of Flowers and Fungi",
+      "author": "Marta McDowell",
+      "publisher": "Timber Press",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://www.hachettebookgroup.com/titles/marta-mcdowell/beatrix-potter%E2%80%99s-botanical/9781643264851/",
+      "isbn": "9781643264851",
+      "isbn_source_url": "https://www.hachettebookgroup.com/titles/marta-mcdowell/beatrix-potter%E2%80%99s-botanical/9781643264851/",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "nature",
+      "related": [
+        "art",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-230",
+      "title": "Birds: The Goldfinch, Birds, Art, and Us",
+      "author": "Simon Schama",
+      "publisher": "Hannibal Publishers",
+      "year": 2026,
+      "month": 2,
+      "source_url": "https://www.simonandschuster.com/books/Birds/Simon-Schama/9789493416512",
+      "isbn": "9789493416512",
+      "isbn_source_url": "https://www.simonandschuster.com/books/Birds/Simon-Schama/9789493416512",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "art",
+      "related": [
+        "nature"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-231",
+      "title": "Ma Rainey’s Traveling Blues",
+      "author": "Dick Spottswood",
+      "publisher": "University Press of Mississippi",
+      "year": 2026,
+      "month": 12,
+      "source_url": "https://www.ubcpress.ca/ma-raineys-traveling-blues",
+      "isbn": "9781496865403",
+      "isbn_source_url": "https://www.ubcpress.ca/ma-raineys-traveling-blues",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "spectacle",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-232",
+      "title": "Hildegard von Bingen: The Fountain of Wisdom — Arithmetic, Geometry, Music, Astronomy",
+      "author": "Sara Salvadori",
+      "publisher": "Skira",
+      "year": 2026,
+      "month": 4,
+      "source_url": "https://www.artbook.com/9788857254173.html",
+      "isbn": "9788857254173",
+      "isbn_source_url": "https://www.artbook.com/9788857254173.html",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "magic",
+      "related": [
+        "science",
+        "music"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-233",
+      "title": "Deciphering the Musical Language of Nicolas Obouhow",
+      "author": "Azadeh Atri",
+      "publisher": "Jenny Stanford Publishing",
+      "year": 2026,
+      "month": 6,
+      "source_url": "https://www.routledge.com/Deciphering-the-Musical-Language-of-Nicolas-Obouhow/Atri/p/book/9781003775416",
+      "isbn": "9789815352054",
+      "isbn_source_url": "https://metadata.isbn.nl/2182869/deciphering-the-musical-language-of-nicolas-obouhow.html",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "magic"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-234",
+      "title": "Blues and Gospel Recordings: 1890–1943, Fifth Edition",
+      "author": "John Godrich / Robert M. W. Dixon / Howard Rye / Chris Smith",
+      "publisher": "University Press of Mississippi",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://www.ubcpress.ca/blues-and-gospel-recordings",
+      "isbn": "9781496864987",
+      "isbn_source_url": "https://www.ubcpress.ca/blues-and-gospel-recordings",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "media",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-235",
+      "title": "Houdini's Library: Inside the Spellbinding Collections of the Great Illusionist",
+      "author": "Eric Colleary",
+      "publisher": "Abbeville Press",
+      "year": 2026,
+      "month": 8,
+      "source_url": "https://www.abbeville.com/products/houdinis-library",
+      "isbn": "9780789215390",
+      "isbn_source_url": "https://www.abbeville.com/products/houdinis-library",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "wunder",
+      "related": [
+        "spectacle",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-236",
+      "title": "Magic Lantern Art: The American Screen's First Great Narrative Artist, Joseph Boggs Beale",
+      "author": "Terry Borton",
+      "publisher": "John Libbey Publishing",
+      "year": 2026,
+      "month": 1,
+      "source_url": "https://iupress.org/9780861967582/bmagic-lantern-artb/",
+      "isbn": "9780861967582",
+      "isbn_source_url": "https://iupress.org/9780861967582/bmagic-lantern-artb/",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "media",
+      "related": [
+        "optics",
+        "spectacle"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-237",
+      "title": "Folkways Records: A Visual History of Folkways Records Cover Art",
+      "author": "Stuart Baker",
+      "publisher": "Soul Jazz Records",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://folkways.si.edu/folkways-records-a-visual-history-of-folkways-records-cover-art",
+      "isbn": "9781916359857",
+      "isbn_source_url": "https://www.brownsbfs.co.uk/Product/Folkways-Records-A-Visual-History-of-Folkways-Records-Cover-Art/9781916359857",
+      "isbn_method": "2026-12-15 書誌照合（ISBN出典URL参照）",
+      "theme": "music",
+      "related": [
+        "art",
+        "media"
       ],
       "origin": "manual_excel"
     }
