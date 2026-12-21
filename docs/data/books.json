@@ -1,9 +1,9 @@
 {
   "meta": {
     "catalog": "Curio Book Atlas",
-    "updated_at": "2026-12-14T23:11:55Z",
+    "updated_at": "2026-12-21T09:50:06Z",
     "source": "curio_catalog.xlsx",
-    "count": 237,
+    "count": 283,
     "notice": "月別書誌リストと14テーマを掲載。ISBNの未確認項目は空欄とし、取得根拠は各書籍の詳細に記載。"
   },
   "books": [
@@ -4167,6 +4167,834 @@
       "related": [
         "art",
         "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-238",
+      "title": "Indecomposable Continuum: Topology and the Arts in Japan",
+      "author": "Steven C. Ridgely",
+      "publisher": "University of Minnesota Press",
+      "year": 2027,
+      "month": 3,
+      "source_url": "https://www.upress.umn.edu/9781517920838/indecomposable-continuum/",
+      "isbn": "9781517920838",
+      "isbn_source_url": "https://www.upress.umn.edu/9781517920838/indecomposable-continuum/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "art",
+      "related": [
+        "science",
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-239",
+      "title": "Otto Marseus van Schrieck and the Art of the Butterfly: A Technical Study of Early Modern Lepidochromy",
+      "author": "V. E. Mandrij",
+      "publisher": "Routledge",
+      "year": 2025,
+      "month": 11,
+      "source_url": "https://www.routledge.com/Otto-Marseus-van-Schrieck-and-the-Art-of-the-Butterfly-A-Technical-Study-of-Early-Modern-Lepidochromy/Mandrij/p/book/9781003700944",
+      "isbn": "9789048568833",
+      "isbn_source_url": "https://www.rijksmuseum.nl/en/collection/publication/Otto-Marseus-van-Schrieck-and-the-art-of-the-butterfly-a-technical-study-of-early-modern-lepidochromy--d0f84eae815978da58008b1d0dd27980",
+      "isbn_method": "書誌照合（紙版）",
+      "theme": "art",
+      "related": [
+        "nature",
+        "optics"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-240",
+      "title": "The Horse’s Eye: Animality, Humanity, and the Unconscious in Renaissance Art",
+      "author": "Giuseppe Civitarese",
+      "publisher": "Bloomsbury Academic",
+      "year": 2027,
+      "month": 2,
+      "source_url": "https://www.bloomsbury.com/uk/horses-eye-9798765145234/",
+      "isbn": "9798765145234",
+      "isbn_source_url": "https://www.bloomsbury.com/uk/horses-eye-9798765145234/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "art",
+      "related": [
+        "nature",
+        "body"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-241",
+      "title": "Borromini: The Architect in Society",
+      "author": "Joseph Connors",
+      "publisher": "The Burlington Press",
+      "year": 2027,
+      "month": 3,
+      "source_url": "https://yalebooks.co.uk/book/9781916237834/borromini/",
+      "isbn": "9781916237834",
+      "isbn_source_url": "https://yalebooks.co.uk/book/9781916237834/borromini/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "art",
+      "related": [
+        "society",
+        "magic"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-242",
+      "title": "Theatre and Print Culture in the Manner of Jacques Callot",
+      "author": "Kyna Hamill",
+      "publisher": "Routledge",
+      "year": 2026,
+      "month": 4,
+      "source_url": "https://www.routledge.com/Theatre-and-Print-Culture-in-the-Manner-of-Jacques-Callot/Hamill/p/book/9781003708186",
+      "isbn": "9789048567300",
+      "isbn_source_url": "https://www.harvard.com/book/9789048567300",
+      "isbn_method": "書誌照合（紙版）",
+      "theme": "spectacle",
+      "related": [
+        "art",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-243",
+      "title": "The Late Weather: Art and Climate in Nineteenth-century Britain",
+      "author": "Nicholas Robbins",
+      "publisher": "Paul Mellon Centre",
+      "year": 2027,
+      "month": 7,
+      "source_url": "https://yalebooks.yale.edu/book/9781913107598/the-late-weather/",
+      "isbn": "9781913107598",
+      "isbn_source_url": "https://yalebooks.yale.edu/book/9781913107598/the-late-weather/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "art",
+      "related": [
+        "science",
+        "nature"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-244",
+      "title": "Tactile Sensibilities: Seeing Through Print in American Art",
+      "author": "Juliet Sperling",
+      "publisher": "University of Chicago Press",
+      "year": 2027,
+      "month": 8,
+      "source_url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo285068788.html",
+      "isbn": "9780226856254",
+      "isbn_source_url": "https://bibliovault.org/book/9780226856254",
+      "isbn_method": "書誌照合（紙版）",
+      "theme": "body",
+      "related": [
+        "art",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-245",
+      "title": "Rubens’s Questions: Religion, Paragone, and the Ontology of Painting",
+      "author": "Koenraad Jonckheere",
+      "publisher": "Harvey Miller Publishers",
+      "year": 2026,
+      "month": 7,
+      "source_url": "https://www.brepols.net/products/IS-9781915487704-1",
+      "isbn": "9781915487704",
+      "isbn_source_url": "https://www.brepols.net/products/IS-9781915487704-1",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "art",
+      "related": [
+        "magic",
+        "optics"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-246",
+      "title": "The Sciences of the Senses in Romantic Literature: Sight, Touch, and Vision",
+      "author": "Sophie Musitelli",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "month": 5,
+      "source_url": "https://www.cambridge.org/core/books/sciences-of-the-senses-in-romantic-literature/BD9719B18A4345F76F955944E9C44942",
+      "isbn": "9781009646789",
+      "isbn_source_url": "https://www.cambridge.org/core/books/sciences-of-the-senses-in-romantic-literature/BD9719B18A4345F76F955944E9C44942",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "body",
+      "related": [
+        "optics",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-247",
+      "title": "Comic Enlightenment: Rabelais and English Literature",
+      "author": "Nicholas McDowell",
+      "publisher": "Princeton University Press",
+      "year": 2026,
+      "month": 8,
+      "source_url": "https://press.princeton.edu/books/paperback/9780691285849/comic-enlightenment",
+      "isbn": "9780691285849",
+      "isbn_source_url": "https://press.princeton.edu/books/paperback/9780691285849/comic-enlightenment",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "grotesque",
+        "spectacle"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-248",
+      "title": "Substrate: The Poetics of Paper and the Textility of Literature",
+      "author": "Craig Dworkin",
+      "publisher": "University of Chicago Press",
+      "year": 2027,
+      "month": 5,
+      "source_url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo289003555.html",
+      "isbn": "9780226858203",
+      "isbn_source_url": "https://www.bibliovault.org/BV.book.epl?ISBN=9780226858203",
+      "isbn_method": "書誌照合（紙版）",
+      "theme": "books",
+      "related": [
+        "body",
+        "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-249",
+      "title": "A Perfectionist Impulse: The Art of Stopping Time in the Nineteenth Century",
+      "author": "Ellery E. Foutch",
+      "publisher": "University of Minnesota Press",
+      "year": 2026,
+      "month": 7,
+      "source_url": "https://www.upress.umn.edu/9781517916473/a-perfectionist-impulse/",
+      "isbn": "9781517916473",
+      "isbn_source_url": "https://www.upress.umn.edu/9781517916473/a-perfectionist-impulse/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "optics",
+      "related": [
+        "art",
+        "science"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-250",
+      "title": "Viewing the Asylum: Tourists, Patients and Cultures of Display, 1770–1845",
+      "author": "Anna Jamieson",
+      "publisher": "Manchester University Press",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://manchesteruniversitypress.co.uk/9781526183330/",
+      "isbn": "9781526183330",
+      "isbn_source_url": "https://manchesteruniversitypress.co.uk/9781526183330/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "spectacle",
+      "related": [
+        "body",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-251",
+      "title": "Antiquity Made Whole: The Renaissance Continuation of Ancient Literature",
+      "author": "Leah Whittington",
+      "publisher": "Johns Hopkins University Press",
+      "year": 2026,
+      "month": 9,
+      "source_url": "https://www.press.jhu.edu/books/title/54232/antiquity-made-whole",
+      "isbn": "9781421455013",
+      "isbn_source_url": "https://www.press.jhu.edu/books/title/54232/antiquity-made-whole",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "art",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-252",
+      "title": "The Study: The Inner Life of Renaissance Libraries",
+      "author": "Andrew Hui",
+      "publisher": "Princeton University Press",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://press.princeton.edu/books/paperback/9780691243344/the-study",
+      "isbn": "9780691243344",
+      "isbn_source_url": "https://press.princeton.edu/books/paperback/9780691243344/the-study",
+      "isbn_method": "版元照合（ペーパーバック版）",
+      "theme": "books",
+      "related": [
+        "wunder",
+        "science"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-253",
+      "title": "In the Scholar’s Workshop: Hidden Histories of Collaboration and Authorship",
+      "author": "Ann Blair",
+      "publisher": "Princeton University Press",
+      "year": 2026,
+      "month": 7,
+      "source_url": "https://press.princeton.edu/books/hardcover/9780691279633/in-the-scholars-workshop",
+      "isbn": "9780691279633",
+      "isbn_source_url": "https://press.princeton.edu/books/hardcover/9780691279633/in-the-scholars-workshop",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "science",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-254",
+      "title": "Galileo’s Library: Data, Methods, and the Humanities",
+      "author": "Crystal Hall",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "month": 9,
+      "source_url": "https://academic.oup.com/book/63232",
+      "isbn": "9780197911174",
+      "isbn_source_url": "https://academic.oup.com/book/63232",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "science",
+      "related": [
+        "books",
+        "wunder"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-255",
+      "title": "Thoreau’s Journal Drawings: The Power of the Visual",
+      "author": "Kathleen Coyne Kelly",
+      "publisher": "University of Massachusetts Press",
+      "year": 2026,
+      "month": 6,
+      "source_url": "https://www.umasspress.com/9781625349439/thoreaus-journal-drawings/",
+      "isbn": "9781625349439",
+      "isbn_source_url": "https://www.umasspress.com/9781625349439/thoreaus-journal-drawings/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "nature",
+        "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-256",
+      "title": "Unnatural Evidence: Artifice and Expertise in Pre-Reformation Painting",
+      "author": "Tamara Golan",
+      "publisher": "University of Chicago Press",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://press.uchicago.edu/ucp/books/book/chicago/U/bo274298843.html",
+      "isbn": "9780226851341",
+      "isbn_source_url": "https://press.uchicago.edu/ucp/books/book/chicago/U/bo274298843.html",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "art",
+      "related": [
+        "science",
+        "magic"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-257",
+      "title": "The Phantom Mind: Insights from the Borderlands of Sleep",
+      "author": "Baland Jalal",
+      "publisher": "The MIT Press",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://mitpress.mit.edu/9780262054058/the-phantom-mind/",
+      "isbn": "9780262054058",
+      "isbn_source_url": "https://mitpress.mit.edu/9780262054058/the-phantom-mind/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "surreal",
+      "related": [
+        "body",
+        "science"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-258",
+      "title": "Darwin and the Monsters: The Long History of Cryptozoology",
+      "author": "Brian Regal",
+      "publisher": "Routledge",
+      "year": 2026,
+      "month": 6,
+      "source_url": "https://www.routledge.com/Darwin-and-the-Monsters-The-Long-History-of-Cryptozoology/Regal/p/book/9781032786339",
+      "isbn": "9781032786339",
+      "isbn_source_url": "https://www.routledge.com/Darwin-and-the-Monsters-The-Long-History-of-Cryptozoology/Regal/p/book/9781032786339",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "nature",
+      "related": [
+        "science",
+        "grotesque"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-259",
+      "title": "The Art of the Unknown: A Visual Treasury of the Esoteric, Uncanny and Unexplained",
+      "author": "S. Elizabeth",
+      "publisher": "Frances Lincoln",
+      "year": 2026,
+      "month": 9,
+      "source_url": "https://www.quarto.com/books/9781805701187/The-Art-of-the-Unknown",
+      "isbn": "9781805701187",
+      "isbn_source_url": "https://www.quarto.com/books/9781805701187/The-Art-of-the-Unknown",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "magic",
+      "related": [
+        "surreal",
+        "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-260",
+      "title": "Intermedial Authorship: Photography, Portraiture and Nineteenth-Century Literary Celebrity",
+      "author": "Kathrin Yacavone",
+      "publisher": "Edinburgh University Press",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://edinburghuniversitypress.com/book-intermedial-authorship.html",
+      "isbn": "9781399568876",
+      "isbn_source_url": "https://edinburghuniversitypress.com/book-intermedial-authorship.html",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "optics",
+      "related": [
+        "books",
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-261",
+      "title": "The Forms of Utopia: Paradox, Labyrinth, and Recursion in the Renaissance",
+      "author": "Jenny C. Mann",
+      "publisher": "Princeton University Press",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://press.princeton.edu/zh-hans/node/67625",
+      "isbn": "9780691283661",
+      "isbn_source_url": "https://press.princeton.edu/zh-hans/node/67625",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "surreal",
+        "science"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-262",
+      "title": "Literary Illusions: Performance Magic and Victorian Literature",
+      "author": "Christopher Pittard",
+      "publisher": "Edinburgh University Press",
+      "year": 2026,
+      "month": 7,
+      "source_url": "https://edinburghuniversitypress.com/book-literary-illusions.html",
+      "isbn": "9781474460347",
+      "isbn_source_url": "https://edinburghuniversitypress.com/book-literary-illusions.html",
+      "isbn_method": "版元照合（ペーパーバック版）",
+      "theme": "spectacle",
+      "related": [
+        "magic",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-263",
+      "title": "Unheard Melodies: Apophatic Poetics and Literary Reading",
+      "author": "Eric Weiskott",
+      "publisher": "Fordham University Press",
+      "year": 2027,
+      "month": 1,
+      "source_url": "https://fordhampress.com/unheard-melodies-hb-9781531515195.html",
+      "isbn": "9781531515195",
+      "isbn_source_url": "https://fordhampress.com/unheard-melodies-hb-9781531515195.html",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "music",
+        "body"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-264",
+      "title": "How Color Became a Technology: The Making of Chromatic Capitalism",
+      "author": "Lida Zeitlin-Wu",
+      "publisher": "Duke University Press",
+      "year": 2027,
+      "month": 5,
+      "source_url": "https://www.dukeupress.edu/how-color-became-a-technology",
+      "isbn": "9781478039969",
+      "isbn_source_url": "https://www.dukeupress.edu/how-color-became-a-technology",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "optics",
+      "related": [
+        "science",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-265",
+      "title": "He Disappeared into Complete Silence",
+      "author": "Louise Bourgeois",
+      "publisher": "Éditions Dilecta",
+      "year": 2026,
+      "month": 10,
+      "source_url": "https://editions-dilecta.com/fr/dernieres-parutions/2355-he-disappeared-into-complete-silence.html",
+      "isbn": "9782373722598",
+      "isbn_source_url": "https://nouveautes-editeurs.bnf.fr/accueil?id_declaration=10000001410253&titre_livre=He_Disappeared_Into_Complete_Silence_",
+      "isbn_method": "書誌照合（復刻版）",
+      "theme": "art",
+      "related": [
+        "books",
+        "surreal"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-266",
+      "title": "Sponge",
+      "author": "Jenny Messenger",
+      "publisher": "Bloomsbury Academic",
+      "year": 2027,
+      "month": 8,
+      "source_url": "https://www.bloomsbury.com/uk/sponge-9798216371212/",
+      "isbn": "9798216371212",
+      "isbn_source_url": "https://www.bloomsbury.com/uk/sponge-9798216371212/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "nature",
+      "related": [
+        "body",
+        "wunder"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-267",
+      "title": "Fortune Cookie",
+      "author": "Darien Hsu Gee",
+      "publisher": "Bloomsbury Academic",
+      "year": 2027,
+      "month": 8,
+      "source_url": "https://www.bloomsbury.com/us/fortune-cookie-9798216372042/",
+      "isbn": "9798216372042",
+      "isbn_source_url": "https://www.bloomsbury.com/us/fortune-cookie-9798216372042/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "society",
+      "related": [
+        "magic",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-268",
+      "title": "Roots: A Colorful History of Hair Dye",
+      "author": "Rachael Gibson",
+      "publisher": "Plume",
+      "year": 2027,
+      "month": 8,
+      "source_url": "https://www.penguinrandomhouse.com/books/797322/roots-by-rachael-gibson/",
+      "isbn": "9798217176700",
+      "isbn_source_url": "https://www.penguinrandomhouse.com/books/797322/roots-by-rachael-gibson/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "body",
+      "related": [
+        "society",
+        "optics"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-269",
+      "title": "Literary Edibles: Figuring Food in Modern Cuba and Brazil",
+      "author": "Ali Kulez",
+      "publisher": "Fordham University Press",
+      "year": 2027,
+      "month": 4,
+      "source_url": "https://fordhampress.com/literary-edibles-hb-9781531516086.html",
+      "isbn": "9781531516086",
+      "isbn_source_url": "https://fordhampress.com/literary-edibles-hb-9781531516086.html",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "body",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-270",
+      "title": "On Following: Straight Lines and Infrastructural Sensibilities",
+      "author": "Ina Blom",
+      "publisher": "University of Chicago Press",
+      "year": 2027,
+      "month": 2,
+      "source_url": "https://www.degruyterbrill.com/document/isbn/9780226855967/html",
+      "isbn": "9780226821689",
+      "isbn_source_url": "https://www.degruyterbrill.com/document/doi/10.7208/chicago/9780226855967-fm/pdf#page=4",
+      "isbn_method": "書誌照合（紙版）",
+      "theme": "art",
+      "related": [
+        "society",
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-271",
+      "title": "Practices of Screenshotting: Theorizing Movable Images with Stills of Video Games and Google Street View",
+      "author": "Kevin Pauliks / Jens Ruchatz",
+      "publisher": "transcript publishing",
+      "year": 2027,
+      "month": 6,
+      "source_url": "https://cup.columbia.edu/book/practices-of-screenshotting/9783837683882/",
+      "isbn": "9783837683882",
+      "isbn_source_url": "https://cup.columbia.edu/book/practices-of-screenshotting/9783837683882/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "media",
+      "related": [
+        "optics",
+        "spectacle"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-272",
+      "title": "Words Folded In: Artists’ Books and the Expressive Form",
+      "author": "Marcia Reed",
+      "publisher": "Getty Research Institute",
+      "year": 2027,
+      "month": 7,
+      "source_url": "https://shop.getty.edu/collections/getty-publications/products/words-folded-in-artists-books-and-the-expressive-form-979-8887121208",
+      "isbn": "9798887121208",
+      "isbn_source_url": "https://shop.getty.edu/collections/getty-publications/products/words-folded-in-artists-books-and-the-expressive-form-979-8887121208",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "art",
+        "wunder"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-273",
+      "title": "The Modern Tempo: Postcards and the Avant-Garde, 1910–1940",
+      "author": "Anna Jozefacka / Lynda Klich / Benjamin Weiss (eds.)",
+      "publisher": "MFA Publications, Museum of Fine Arts, Boston",
+      "year": 2027,
+      "month": 6,
+      "source_url": "https://www.artbook.com/9780878469147.html",
+      "isbn": "9780878469147",
+      "isbn_source_url": "https://www.artbook.com/9780878469147.html",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "art",
+      "related": [
+        "books",
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-274",
+      "title": "Morbid Cravings: Appetite and Addiction in the Nineteenth Century",
+      "author": "Hannah Markley",
+      "publisher": "The Ohio State University Press",
+      "year": 2027,
+      "month": 1,
+      "source_url": "https://ohiostatepress.org/books/titles/9780814216286.html",
+      "isbn": "9780814216286",
+      "isbn_source_url": "https://ohiostatepress.org/books/titles/9780814216286.html",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "body",
+      "related": [
+        "books",
+        "society"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-275",
+      "title": "Immersive Encounters with Mars: Science, Art, and Imagination in Rover Images",
+      "author": "Luci Eldridge",
+      "publisher": "The MIT Press",
+      "year": 2027,
+      "month": 5,
+      "source_url": "https://www.penguinrandomhouse.com/books/852188/immersive-encounters-with-mars-by-luci-eldridge/",
+      "isbn": "9780262057875",
+      "isbn_source_url": "https://www.penguinrandomhouse.com/books/852188/immersive-encounters-with-mars-by-luci-eldridge/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "optics",
+      "related": [
+        "science",
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-276",
+      "title": "Six-Word Stories: Narrative Economy in Action",
+      "author": "David Fishelov",
+      "publisher": "The Ohio State University Press",
+      "year": 2027,
+      "month": 3,
+      "source_url": "https://ohiostatepress.org/books/titles/9780814216347.html",
+      "isbn": "9780814216347",
+      "isbn_source_url": "https://ohiostatepress.org/books/titles/9780814216347.html",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "spectacle",
+        "media"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-277",
+      "title": "From Nonsense to the Avant-Garde: The Artistic Visions of Nikolai Gogol, Edward Lear, and Lewis Carroll",
+      "author": "Nikolai Firtich",
+      "publisher": "Academic Studies Press",
+      "year": 2026,
+      "month": 12,
+      "source_url": "https://www.academicstudiespress.com/9798897832156/",
+      "isbn": "9798897832156",
+      "isbn_source_url": "https://www.academicstudiespress.com/9798897832156/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "surreal",
+      "related": [
+        "books",
+        "grotesque"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-278",
+      "title": "Cartesian Imagery: Picturing Philosophy in the Early Modern Age",
+      "author": "Mattia Mantovani / Davide Cellamare (eds.)",
+      "publisher": "Brill",
+      "year": 2026,
+      "month": 2,
+      "source_url": "https://www.degruyterbrill.com/document/isbn/9789004732254/html",
+      "isbn": "9789004539969",
+      "isbn_source_url": "https://www.donner.nl/en/products/cartesian-imagery-9789004539969/",
+      "isbn_method": "書誌照合（紙版）",
+      "theme": "science",
+      "related": [
+        "books",
+        "optics"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-279",
+      "title": "Supernatural Japan: Izumi Kyoka and the Global Fantastic",
+      "author": "Pedro Thiago Ramos Bassoe",
+      "publisher": "University of Michigan Press",
+      "year": 2026,
+      "month": 3,
+      "source_url": "https://press.umich.edu/Books/S/Supernatural-Japan",
+      "isbn": "9780472057993",
+      "isbn_source_url": "https://press.umich.edu/Books/S/Supernatural-Japan",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "surreal",
+      "related": [
+        "magic",
+        "books"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-280",
+      "title": "Sensory Iberia: Exotica in the Material World of Don Juan de Borja",
+      "author": "Bruno A. Martinho",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://academic.oup.com/book/63556",
+      "isbn": "9780197923597",
+      "isbn_source_url": "https://academic.oup.com/book/63556",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "wunder",
+      "related": [
+        "body",
+        "art"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-281",
+      "title": "Willful Listeners: Reading Aloud and the Politics of Attention from Austen to Audiobooks",
+      "author": "Kate Nesbit",
+      "publisher": "University of Virginia Press",
+      "year": 2026,
+      "month": 11,
+      "source_url": "https://www.upress.virginia.edu/title/10237/",
+      "isbn": "9780813955568",
+      "isbn_source_url": "https://www.upress.virginia.edu/title/10237/",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "music",
+      "related": [
+        "books",
+        "body"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-282",
+      "title": "Minuscule Texts and the Transmission of Practical Knowledge in the Early Middle Ages: Edition, Translation, and Commentary",
+      "author": "Philipp Nothaft / Ildar H. Garipzanov",
+      "publisher": "Brepols",
+      "year": 2027,
+      "month": 1,
+      "source_url": "https://www.brepols.net/products/IS-9782503624921-1",
+      "isbn": "9782503624921",
+      "isbn_source_url": "https://www.brepols.net/products/IS-9782503624921-1",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "books",
+      "related": [
+        "science",
+        "magic"
+      ],
+      "origin": "manual_excel"
+    },
+    {
+      "id": "curio-283",
+      "title": "“Stanzas on the Stars and Sunspots” by Vincenzo Figliucci: Advancing Galileo’s Discoveries in Early Modern Italy",
+      "author": "Beatrice Fazio",
+      "publisher": "Palgrave Macmillan",
+      "year": 2026,
+      "month": 5,
+      "source_url": "https://link.springer.com/book/10.1007/978-3-032-15888-8",
+      "isbn": "9783032158871",
+      "isbn_source_url": "https://link.springer.com/book/10.1007/978-3-032-15888-8",
+      "isbn_method": "版元・書誌情報（紙版）",
+      "theme": "science",
+      "related": [
+        "books",
+        "optics"
       ],
       "origin": "manual_excel"
     }
