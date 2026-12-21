@@ -1,21 +1,21 @@
 {
   "meta": {
-    "books": 237,
-    "concepts": 118,
+    "books": 283,
+    "concepts": 141,
     "method": "semantic",
     "layout": "multilingual-semantic-umap",
     "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     "map_version": 3,
     "seed": 42,
     "source": "curio_catalog.xlsx",
-    "edges": 251
+    "edges": 310
   },
   "concepts": [
     {
       "id": "music",
       "label": "Music",
-      "x": 662.5,
-      "y": 430.8,
+      "x": 664.4,
+      "y": 417.5,
       "count": 13,
       "color": "#a4d9ed",
       "major": true,
@@ -37,10 +37,94 @@
       "theme": "音楽・音響・サブカルチャー"
     },
     {
+      "id": "renaissance",
+      "label": "Renaissance",
+      "x": 952.5,
+      "y": 194.1,
+      "count": 11,
+      "color": "#c9d8f7",
+      "major": true,
+      "books": [
+        "curio-034",
+        "curio-089",
+        "curio-099",
+        "curio-208",
+        "curio-157",
+        "curio-196",
+        "curio-158",
+        "curio-240",
+        "curio-251",
+        "curio-252",
+        "curio-261"
+      ],
+      "theme": "絵画・装飾・美術史"
+    },
+    {
+      "id": "literature",
+      "label": "Literature",
+      "x": 700.5,
+      "y": 474.8,
+      "count": 9,
+      "color": "#bce7dc",
+      "major": true,
+      "books": [
+        "curio-083",
+        "curio-191",
+        "curio-148",
+        "curio-157",
+        "curio-246",
+        "curio-247",
+        "curio-248",
+        "curio-251",
+        "curio-262"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
+      "id": "science",
+      "label": "Science",
+      "x": 841.1,
+      "y": 519.2,
+      "count": 9,
+      "color": "#c7ecf5",
+      "major": true,
+      "books": [
+        "curio-022",
+        "curio-033",
+        "curio-088",
+        "curio-164",
+        "curio-186",
+        "curio-221",
+        "curio-224",
+        "curio-246",
+        "curio-275"
+      ],
+      "theme": "科学史・知の装置"
+    },
+    {
+      "id": "imagination",
+      "label": "Imagination",
+      "x": 765.1,
+      "y": 546.7,
+      "count": 7,
+      "color": "#d2e8b8",
+      "major": true,
+      "books": [
+        "curio-059",
+        "curio-191",
+        "curio-148",
+        "curio-151",
+        "curio-163",
+        "curio-164",
+        "curio-275"
+      ],
+      "theme": "都市・社会・政治文化"
+    },
+    {
       "id": "body",
       "label": "Body",
-      "x": 943.0,
-      "y": 546.0,
+      "x": 921.6,
+      "y": 546.4,
       "count": 7,
       "color": "#d8d1f6",
       "major": true,
@@ -56,85 +140,11 @@
       "theme": "身体・解剖・感覚"
     },
     {
-      "id": "imagination",
-      "label": "Imagination",
-      "x": 760.4,
-      "y": 545.9,
-      "count": 6,
-      "color": "#d2e8b8",
-      "major": true,
-      "books": [
-        "curio-059",
-        "curio-191",
-        "curio-148",
-        "curio-151",
-        "curio-163",
-        "curio-164"
-      ],
-      "theme": "都市・社会・政治文化"
-    },
-    {
-      "id": "renaissance",
-      "label": "Renaissance",
-      "x": 936.4,
-      "y": 200.9,
-      "count": 7,
-      "color": "#c9d8f7",
-      "major": true,
-      "books": [
-        "curio-034",
-        "curio-089",
-        "curio-099",
-        "curio-208",
-        "curio-157",
-        "curio-196",
-        "curio-158"
-      ],
-      "theme": "絵画・装飾・美術史"
-    },
-    {
-      "id": "science",
-      "label": "Science",
-      "x": 853.1,
-      "y": 519.8,
-      "count": 7,
-      "color": "#c7ecf5",
-      "major": true,
-      "books": [
-        "curio-022",
-        "curio-033",
-        "curio-088",
-        "curio-164",
-        "curio-186",
-        "curio-221",
-        "curio-224"
-      ],
-      "theme": "科学史・知の装置"
-    },
-    {
-      "id": "american",
-      "label": "American",
-      "x": 740.1,
-      "y": 204.9,
-      "count": 6,
-      "color": "#f0bfc9",
-      "major": true,
-      "books": [
-        "curio-070",
-        "curio-111",
-        "curio-163",
-        "curio-170",
-        "curio-207",
-        "curio-236"
-      ],
-      "theme": "映画・映像・メディア"
-    },
-    {
       "id": "image",
       "label": "Image",
-      "x": 1041.7,
-      "y": 377.8,
-      "count": 6,
+      "x": 1030.8,
+      "y": 390.8,
+      "count": 8,
       "color": "#c9d8f7",
       "major": true,
       "books": [
@@ -143,31 +153,156 @@
         "curio-155",
         "curio-189",
         "curio-214",
-        "curio-216"
+        "curio-216",
+        "curio-271",
+        "curio-275"
       ],
       "theme": "絵画・装飾・美術史"
     },
     {
-      "id": "literature",
-      "label": "Literature",
-      "x": 718.2,
-      "y": 492.5,
+      "id": "painting",
+      "label": "Painting",
+      "x": 919.0,
+      "y": 394.7,
+      "count": 6,
+      "color": "#c9d8f7",
+      "major": true,
+      "books": [
+        "curio-058",
+        "curio-122",
+        "curio-126",
+        "curio-153",
+        "curio-245",
+        "curio-256"
+      ],
+      "theme": "絵画・装飾・美術史"
+    },
+    {
+      "id": "american",
+      "label": "American",
+      "x": 741.8,
+      "y": 204.3,
+      "count": 7,
+      "color": "#f0bfc9",
+      "major": true,
+      "books": [
+        "curio-070",
+        "curio-111",
+        "curio-163",
+        "curio-170",
+        "curio-207",
+        "curio-236",
+        "curio-244"
+      ],
+      "theme": "映画・映像・メディア"
+    },
+    {
+      "id": "literary",
+      "label": "Literary",
+      "x": 692.7,
+      "y": 358.0,
+      "count": 7,
+      "color": "#bce7dc",
+      "major": true,
+      "books": [
+        "curio-124",
+        "curio-137",
+        "curio-160",
+        "curio-260",
+        "curio-262",
+        "curio-263",
+        "curio-269"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
+      "id": "library",
+      "label": "Library",
+      "x": 824.7,
+      "y": 422.8,
+      "count": 5,
+      "color": "#bce7dc",
+      "major": true,
+      "books": [
+        "curio-079",
+        "curio-176",
+        "curio-235",
+        "curio-252",
+        "curio-254"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
+      "id": "magic",
+      "label": "Magic",
+      "x": 859.7,
+      "y": 718.8,
+      "count": 5,
+      "color": "#f5ddae",
+      "major": true,
+      "books": [
+        "curio-127",
+        "curio-154",
+        "curio-212",
+        "curio-236",
+        "curio-262"
+      ],
+      "theme": "魔術・神秘・信仰"
+    },
+    {
+      "id": "material",
+      "label": "Material",
+      "x": 898.7,
+      "y": 338.3,
+      "count": 5,
+      "color": "#c7ecf5",
+      "major": true,
+      "books": [
+        "curio-033",
+        "curio-056",
+        "curio-125",
+        "curio-174",
+        "curio-280"
+      ],
+      "theme": "驚異の部屋・蒐集"
+    },
+    {
+      "id": "photography",
+      "label": "Photography",
+      "x": 986.0,
+      "y": 466.3,
       "count": 4,
       "color": "#c7ecf5",
       "major": true,
       "books": [
-        "curio-083",
-        "curio-191",
-        "curio-148",
-        "curio-157"
+        "curio-123",
+        "curio-132",
+        "curio-141",
+        "curio-260"
       ],
-      "theme": "幻想・夢・シュルレアリスム"
+      "theme": "光学・写真・視覚実験"
+    },
+    {
+      "id": "supernatural",
+      "label": "Supernatural",
+      "x": 922.6,
+      "y": 690.1,
+      "count": 4,
+      "color": "#f5ddae",
+      "major": true,
+      "books": [
+        "curio-073",
+        "curio-085",
+        "curio-097",
+        "curio-279"
+      ],
+      "theme": "魔術・神秘・信仰"
     },
     {
       "id": "creature",
       "label": "Creature",
-      "x": 840.5,
-      "y": 655.0,
+      "x": 854.0,
+      "y": 637.4,
       "count": 4,
       "color": "#ffcbd9",
       "major": true,
@@ -182,8 +317,8 @@
     {
       "id": "garden",
       "label": "Garden",
-      "x": 810.4,
-      "y": 628.8,
+      "x": 792.7,
+      "y": 611.2,
       "count": 4,
       "color": "#c8d5ff",
       "major": true,
@@ -198,8 +333,8 @@
     {
       "id": "machine",
       "label": "Machine",
-      "x": 959.5,
-      "y": 353.2,
+      "x": 951.6,
+      "y": 364.5,
       "count": 4,
       "color": "#f0bfc9",
       "major": true,
@@ -212,42 +347,10 @@
       "theme": "映画・映像・メディア"
     },
     {
-      "id": "magic",
-      "label": "Magic",
-      "x": 853.1,
-      "y": 708.3,
-      "count": 4,
-      "color": "#f5ddae",
-      "major": true,
-      "books": [
-        "curio-127",
-        "curio-154",
-        "curio-212",
-        "curio-236"
-      ],
-      "theme": "魔術・神秘・信仰"
-    },
-    {
-      "id": "material",
-      "label": "Material",
-      "x": 875.8,
-      "y": 328.3,
-      "count": 4,
-      "color": "#c7ecf5",
-      "major": true,
-      "books": [
-        "curio-033",
-        "curio-056",
-        "curio-125",
-        "curio-174"
-      ],
-      "theme": "驚異の部屋・蒐集"
-    },
-    {
       "id": "nature",
       "label": "Nature",
-      "x": 753.0,
-      "y": 601.4,
+      "x": 738.1,
+      "y": 584.9,
       "count": 4,
       "color": "#c8d5ff",
       "major": true,
@@ -260,26 +363,10 @@
       "theme": "博物誌・自然・動物"
     },
     {
-      "id": "painting",
-      "label": "Painting",
-      "x": 942.9,
-      "y": 401.7,
-      "count": 4,
-      "color": "#c9d8f7",
-      "major": true,
-      "books": [
-        "curio-058",
-        "curio-122",
-        "curio-126",
-        "curio-153"
-      ],
-      "theme": "絵画・装飾・美術史"
-    },
-    {
       "id": "18th century",
       "label": "18th Century",
-      "x": 895.7,
-      "y": 281.7,
+      "x": 916.1,
+      "y": 284.8,
       "count": 5,
       "color": "#d2e8b8",
       "major": true,
@@ -295,8 +382,8 @@
     {
       "id": "baroque",
       "label": "Baroque",
-      "x": 960.2,
-      "y": 254.7,
+      "x": 963.3,
+      "y": 257.5,
       "count": 5,
       "color": "#c9d8f7",
       "major": true,
@@ -312,8 +399,8 @@
     {
       "id": "black",
       "label": "Black",
-      "x": 788.6,
-      "y": 430.6,
+      "x": 770.9,
+      "y": 448.3,
       "count": 5,
       "color": "#d2e8b8",
       "major": true,
@@ -329,8 +416,8 @@
     {
       "id": "design",
       "label": "Design",
-      "x": 885.5,
-      "y": 424.6,
+      "x": 902.5,
+      "y": 442.9,
       "count": 5,
       "color": "#f5ddae",
       "major": true,
@@ -344,10 +431,27 @@
       "theme": "魔術・神秘・信仰"
     },
     {
+      "id": "italy",
+      "label": "Italy",
+      "x": 875.7,
+      "y": 180.6,
+      "count": 5,
+      "color": "#bce7dc",
+      "major": true,
+      "books": [
+        "curio-034",
+        "curio-062",
+        "curio-208",
+        "curio-157",
+        "curio-283"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
       "id": "medieval",
       "label": "Medieval",
-      "x": 1046.1,
-      "y": 227.2,
+      "x": 1044.1,
+      "y": 230.9,
       "count": 5,
       "color": "#f5ddae",
       "major": true,
@@ -363,11 +467,11 @@
     {
       "id": "collection",
       "label": "Collection",
-      "x": 857.0,
-      "y": 459.9,
+      "x": 847.1,
+      "y": 458.1,
       "count": 3,
       "color": "#c7ecf5",
-      "major": true,
+      "major": false,
       "books": [
         "curio-096",
         "curio-173",
@@ -376,40 +480,10 @@
       "theme": "驚異の部屋・蒐集"
     },
     {
-      "id": "photography",
-      "label": "Photography",
-      "x": 1000.7,
-      "y": 467.0,
-      "count": 3,
-      "color": "#c7ecf5",
-      "major": true,
-      "books": [
-        "curio-123",
-        "curio-132",
-        "curio-141"
-      ],
-      "theme": "光学・写真・視覚実験"
-    },
-    {
-      "id": "supernatural",
-      "label": "Supernatural",
-      "x": 899.4,
-      "y": 681.5,
-      "count": 3,
-      "color": "#f5ddae",
-      "major": true,
-      "books": [
-        "curio-073",
-        "curio-085",
-        "curio-097"
-      ],
-      "theme": "魔術・神秘・信仰"
-    },
-    {
       "id": "beast",
       "label": "Beast",
-      "x": 807.0,
-      "y": 681.7,
+      "x": 786.5,
+      "y": 694.6,
       "count": 3,
       "color": "#c8d5ff",
       "major": true,
@@ -421,25 +495,40 @@
       "theme": "博物誌・自然・動物"
     },
     {
-      "id": "library",
-      "label": "Library",
-      "x": 819.4,
-      "y": 447.2,
+      "id": "monster",
+      "label": "Monster",
+      "x": 829.9,
+      "y": 666.8,
       "count": 3,
-      "color": "#c7ecf5",
+      "color": "#ffcbd9",
       "major": true,
       "books": [
-        "curio-079",
-        "curio-176",
-        "curio-235"
+        "curio-086",
+        "curio-116",
+        "curio-258"
       ],
-      "theme": "驚異の部屋・蒐集"
+      "theme": "変身・異形・グロテスク"
+    },
+    {
+      "id": "phantom",
+      "label": "Phantom",
+      "x": 927.2,
+      "y": 655.9,
+      "count": 3,
+      "color": "#d8d1f6",
+      "major": false,
+      "books": [
+        "curio-011",
+        "curio-121",
+        "curio-257"
+      ],
+      "theme": "身体・解剖・感覚"
     },
     {
       "id": "shadow",
       "label": "Shadow",
-      "x": 945.4,
-      "y": 639.2,
+      "x": 964.4,
+      "y": 623.4,
       "count": 3,
       "color": "#c7ecf5",
       "major": true,
@@ -453,8 +542,8 @@
     {
       "id": "spirit",
       "label": "Spirit",
-      "x": 926.2,
-      "y": 722.8,
+      "x": 946.5,
+      "y": 726.9,
       "count": 3,
       "color": "#f5ddae",
       "major": true,
@@ -466,10 +555,26 @@
       "theme": "魔術・神秘・信仰"
     },
     {
+      "id": "artist",
+      "label": "Artist",
+      "x": 833.2,
+      "y": 364.3,
+      "count": 4,
+      "color": "#f0bfc9",
+      "major": true,
+      "books": [
+        "curio-010",
+        "curio-094",
+        "curio-236",
+        "curio-272"
+      ],
+      "theme": "映画・映像・メディア"
+    },
+    {
       "id": "court",
       "label": "Court",
-      "x": 867.1,
-      "y": 255.3,
+      "x": 853.8,
+      "y": 258.1,
       "count": 4,
       "color": "#c7ecf5",
       "major": true,
@@ -482,26 +587,26 @@
       "theme": "見世物・舞台・遊戯"
     },
     {
-      "id": "italy",
-      "label": "Italy",
-      "x": 881.1,
-      "y": 173.8,
+      "id": "late",
+      "label": "Late",
+      "x": 696.3,
+      "y": 239.8,
       "count": 4,
       "color": "#c9d8f7",
       "major": true,
       "books": [
-        "curio-034",
-        "curio-062",
-        "curio-208",
-        "curio-157"
+        "curio-200",
+        "curio-154",
+        "curio-206",
+        "curio-243"
       ],
       "theme": "絵画・装飾・美術史"
     },
     {
       "id": "lost",
       "label": "Lost",
-      "x": 637.9,
-      "y": 344.9,
+      "x": 634.5,
+      "y": 331.7,
       "count": 4,
       "color": "#a4d9ed",
       "major": true,
@@ -516,8 +621,8 @@
     {
       "id": "object",
       "label": "Object",
-      "x": 812.5,
-      "y": 303.3,
+      "x": 794.8,
+      "y": 321.0,
       "count": 4,
       "color": "#c9d8f7",
       "major": true,
@@ -530,10 +635,42 @@
       "theme": "絵画・装飾・美術史"
     },
     {
+      "id": "poetic",
+      "label": "Poetic",
+      "x": 768.8,
+      "y": 391.1,
+      "count": 4,
+      "color": "#bce7dc",
+      "major": true,
+      "books": [
+        "curio-026",
+        "curio-050",
+        "curio-248",
+        "curio-263"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
+      "id": "vision",
+      "label": "Vision",
+      "x": 952.5,
+      "y": 572.8,
+      "count": 4,
+      "color": "#c7ecf5",
+      "major": true,
+      "books": [
+        "curio-090",
+        "curio-175",
+        "curio-246",
+        "curio-277"
+      ],
+      "theme": "幻想・夢・シュルレアリスム"
+    },
+    {
       "id": "imaginary",
       "label": "Imaginary",
-      "x": 792.6,
-      "y": 420.3,
+      "x": 794.2,
+      "y": 421.3,
       "count": 2,
       "color": "#bce7dc",
       "major": false,
@@ -546,8 +683,8 @@
     {
       "id": "instrument",
       "label": "Instrument",
-      "x": 659.1,
-      "y": 392.8,
+      "x": 661.3,
+      "y": 386.0,
       "count": 2,
       "color": "#a4d9ed",
       "major": false,
@@ -560,8 +697,8 @@
     {
       "id": "surrealist",
       "label": "Surrealist",
-      "x": 842.4,
-      "y": 645.9,
+      "x": 851.3,
+      "y": 633.0,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -574,8 +711,8 @@
     {
       "id": "cabinet",
       "label": "Cabinet",
-      "x": 855.3,
-      "y": 459.3,
+      "x": 846.6,
+      "y": 457.8,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -588,8 +725,8 @@
     {
       "id": "diagram",
       "label": "Diagram",
-      "x": 935.1,
-      "y": 420.1,
+      "x": 914.0,
+      "y": 414.6,
       "count": 2,
       "color": "#bce7dc",
       "major": false,
@@ -602,8 +739,8 @@
     {
       "id": "ecology",
       "label": "Ecology",
-      "x": 807.5,
-      "y": 608.1,
+      "x": 805.9,
+      "y": 611.3,
       "count": 2,
       "color": "#a4d9ed",
       "major": false,
@@ -616,8 +753,8 @@
     {
       "id": "medicine",
       "label": "Medicine",
-      "x": 893.7,
-      "y": 526.5,
+      "x": 881.6,
+      "y": 531.6,
       "count": 2,
       "color": "#d8d1f6",
       "major": false,
@@ -628,24 +765,10 @@
       "theme": "身体・解剖・感覚"
     },
     {
-      "id": "monster",
-      "label": "Monster",
-      "x": 843.0,
-      "y": 673.0,
-      "count": 2,
-      "color": "#ffcbd9",
-      "major": false,
-      "books": [
-        "curio-086",
-        "curio-116"
-      ],
-      "theme": "変身・異形・グロテスク"
-    },
-    {
       "id": "museum",
       "label": "Museum",
-      "x": 864.9,
-      "y": 411.4,
+      "x": 849.4,
+      "y": 404.6,
       "count": 2,
       "color": "#a4d9ed",
       "major": false,
@@ -656,24 +779,10 @@
       "theme": "音楽・音響・サブカルチャー"
     },
     {
-      "id": "phantom",
-      "label": "Phantom",
-      "x": 917.1,
-      "y": 660.0,
-      "count": 2,
-      "color": "#d8d1f6",
-      "major": false,
-      "books": [
-        "curio-011",
-        "curio-121"
-      ],
-      "theme": "身体・解剖・感覚"
-    },
-    {
       "id": "sound",
       "label": "Sound",
-      "x": 661.5,
-      "y": 397.0,
+      "x": 663.5,
+      "y": 388.8,
       "count": 2,
       "color": "#a4d9ed",
       "major": false,
@@ -684,13 +793,43 @@
       "theme": "音楽・音響・サブカルチャー"
     },
     {
+      "id": "19th century",
+      "label": "19Th Century",
+      "x": 938.3,
+      "y": 248.0,
+      "count": 3,
+      "color": "#bce7dc",
+      "major": false,
+      "books": [
+        "curio-039",
+        "curio-243",
+        "curio-260"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
+      "id": "architect",
+      "label": "Architect",
+      "x": 882.9,
+      "y": 386.3,
+      "count": 3,
+      "color": "#c9d8f7",
+      "major": false,
+      "books": [
+        "curio-057",
+        "curio-136",
+        "curio-241"
+      ],
+      "theme": "絵画・装飾・美術史"
+    },
+    {
       "id": "astronomy",
       "label": "Astronomy",
-      "x": 710.7,
-      "y": 655.6,
+      "x": 732.8,
+      "y": 656.2,
       "count": 3,
       "color": "#c7ecf5",
-      "major": true,
+      "major": false,
       "books": [
         "curio-141",
         "curio-205",
@@ -699,13 +838,43 @@
       "theme": "科学史・知の装置"
     },
     {
+      "id": "avant-garde",
+      "label": "Avant-Garde",
+      "x": 930.6,
+      "y": 294.0,
+      "count": 3,
+      "color": "#c9d8f7",
+      "major": false,
+      "books": [
+        "curio-110",
+        "curio-273",
+        "curio-277"
+      ],
+      "theme": "絵画・装飾・美術史"
+    },
+    {
+      "id": "fantastic",
+      "label": "Fantastic",
+      "x": 757.4,
+      "y": 584.8,
+      "count": 3,
+      "color": "#c7ecf5",
+      "major": false,
+      "books": [
+        "curio-090",
+        "curio-191",
+        "curio-279"
+      ],
+      "theme": "幻想・夢・シュルレアリスム"
+    },
+    {
       "id": "laboratory",
       "label": "Laboratory",
-      "x": 915.4,
-      "y": 493.0,
+      "x": 894.5,
+      "y": 500.0,
       "count": 3,
       "color": "#d8d1f6",
-      "major": true,
+      "major": false,
       "books": [
         "curio-209",
         "curio-152",
@@ -716,11 +885,11 @@
     {
       "id": "landscape",
       "label": "Landscape",
-      "x": 766.8,
-      "y": 397.2,
+      "x": 775.8,
+      "y": 419.7,
       "count": 3,
       "color": "#c7ecf5",
-      "major": true,
+      "major": false,
       "books": [
         "curio-091",
         "curio-202",
@@ -729,10 +898,25 @@
       "theme": "幻想・夢・シュルレアリスム"
     },
     {
+      "id": "portraiture",
+      "label": "Portraiture",
+      "x": 977.1,
+      "y": 310.8,
+      "count": 3,
+      "color": "#bce7dc",
+      "major": false,
+      "books": [
+        "curio-062",
+        "curio-208",
+        "curio-260"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
       "id": "america",
       "label": "America",
-      "x": 705.2,
-      "y": 252.5,
+      "x": 723.1,
+      "y": 269.3,
       "count": 3,
       "color": "#f0bfc9",
       "major": true,
@@ -744,25 +928,10 @@
       "theme": "映画・映像・メディア"
     },
     {
-      "id": "artist",
-      "label": "Artist",
-      "x": 857.4,
-      "y": 370.7,
-      "count": 3,
-      "color": "#f0bfc9",
-      "major": true,
-      "books": [
-        "curio-010",
-        "curio-094",
-        "curio-236"
-      ],
-      "theme": "映画・映像・メディア"
-    },
-    {
       "id": "blues",
       "label": "Blues",
-      "x": 665.6,
-      "y": 294.9,
+      "x": 667.2,
+      "y": 296.4,
       "count": 3,
       "color": "#a4d9ed",
       "major": true,
@@ -776,8 +945,8 @@
     {
       "id": "england",
       "label": "England",
-      "x": 775.1,
-      "y": 231.0,
+      "x": 779.8,
+      "y": 231.6,
       "count": 3,
       "color": "#bce7dc",
       "major": true,
@@ -789,40 +958,25 @@
       "theme": "書物・図像・出版文化"
     },
     {
-      "id": "late",
-      "label": "Late",
-      "x": 679.0,
-      "y": 240.9,
+      "id": "japan",
+      "label": "Japan",
+      "x": 906.8,
+      "y": 476.5,
       "count": 3,
-      "color": "#f5ddae",
+      "color": "#c7ecf5",
       "major": true,
       "books": [
-        "curio-200",
-        "curio-154",
-        "curio-206"
+        "curio-168",
+        "curio-238",
+        "curio-279"
       ],
-      "theme": "魔術・神秘・信仰"
-    },
-    {
-      "id": "literary",
-      "label": "Literary",
-      "x": 693.5,
-      "y": 371.2,
-      "count": 3,
-      "color": "#bce7dc",
-      "major": true,
-      "books": [
-        "curio-124",
-        "curio-137",
-        "curio-160"
-      ],
-      "theme": "書物・図像・出版文化"
+      "theme": "見世物・舞台・遊戯"
     },
     {
       "id": "origin",
       "label": "Origin",
-      "x": 783.5,
-      "y": 473.1,
+      "x": 801.2,
+      "y": 490.8,
       "count": 3,
       "color": "#c9d8f7",
       "major": true,
@@ -834,10 +988,85 @@
       "theme": "絵画・装飾・美術史"
     },
     {
+      "id": "paper",
+      "label": "Paper",
+      "x": 843.7,
+      "y": 312.0,
+      "count": 3,
+      "color": "#bce7dc",
+      "major": true,
+      "books": [
+        "curio-048",
+        "curio-199",
+        "curio-248"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
+      "id": "politic",
+      "label": "Politic",
+      "x": 797.0,
+      "y": 251.2,
+      "count": 3,
+      "color": "#c7ecf5",
+      "major": false,
+      "books": [
+        "curio-050",
+        "curio-106",
+        "curio-281"
+      ],
+      "theme": "見世物・舞台・遊戯"
+    },
+    {
+      "id": "print",
+      "label": "Print",
+      "x": 879.1,
+      "y": 221.0,
+      "count": 3,
+      "color": "#bce7dc",
+      "major": true,
+      "books": [
+        "curio-039",
+        "curio-242",
+        "curio-244"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
+      "id": "stars",
+      "label": "Stars",
+      "x": 955.7,
+      "y": 662.9,
+      "count": 3,
+      "color": "#c7ecf5",
+      "major": true,
+      "books": [
+        "curio-184",
+        "curio-218",
+        "curio-283"
+      ],
+      "theme": "幻想・夢・シュルレアリスム"
+    },
+    {
+      "id": "weather",
+      "label": "Weather",
+      "x": 756.1,
+      "y": 576.6,
+      "count": 3,
+      "color": "#c8d5ff",
+      "major": false,
+      "books": [
+        "curio-029",
+        "curio-127",
+        "curio-243"
+      ],
+      "theme": "博物誌・自然・動物"
+    },
+    {
       "id": "architecture",
       "label": "Architecture",
-      "x": 1014.9,
-      "y": 326.0,
+      "x": 989.9,
+      "y": 326.4,
       "count": 1,
       "color": "#c9d8f7",
       "major": false,
@@ -849,8 +1078,8 @@
     {
       "id": "botanical",
       "label": "Botanical",
-      "x": 982.8,
-      "y": 552.9,
+      "x": 962.8,
+      "y": 562.3,
       "count": 1,
       "color": "#c8d5ff",
       "major": false,
@@ -862,8 +1091,8 @@
     {
       "id": "celestial",
       "label": "Celestial",
-      "x": 732.1,
-      "y": 658.0,
+      "x": 754.2,
+      "y": 658.4,
       "count": 1,
       "color": "#c7ecf5",
       "major": false,
@@ -875,8 +1104,8 @@
     {
       "id": "curiosity",
       "label": "Curiosity",
-      "x": 859.4,
-      "y": 477.9,
+      "x": 850.6,
+      "y": 476.5,
       "count": 1,
       "color": "#c7ecf5",
       "major": false,
@@ -888,8 +1117,8 @@
     {
       "id": "decorative",
       "label": "Decorative",
-      "x": 931.3,
-      "y": 297.7,
+      "x": 921.5,
+      "y": 304.7,
       "count": 1,
       "color": "#c9d8f7",
       "major": false,
@@ -899,10 +1128,23 @@
       "theme": "絵画・装飾・美術史"
     },
     {
+      "id": "labyrinth",
+      "label": "Labyrinth",
+      "x": 837.4,
+      "y": 480.4,
+      "count": 1,
+      "color": "#bce7dc",
+      "major": false,
+      "books": [
+        "curio-261"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
       "id": "miniature",
       "label": "Miniature",
-      "x": 803.2,
-      "y": 326.7,
+      "x": 792.7,
+      "y": 345.5,
       "count": 1,
       "color": "#c7ecf5",
       "major": false,
@@ -912,10 +1154,23 @@
       "theme": "見世物・舞台・遊戯"
     },
     {
+      "id": "performance",
+      "label": "Performance",
+      "x": 887.6,
+      "y": 478.1,
+      "count": 1,
+      "color": "#c7ecf5",
+      "major": false,
+      "books": [
+        "curio-262"
+      ],
+      "theme": "見世物・舞台・遊戯"
+    },
+    {
       "id": "surrealism",
       "label": "Surrealism",
-      "x": 837.6,
-      "y": 626.4,
+      "x": 846.4,
+      "y": 617.1,
       "count": 1,
       "color": "#c7ecf5",
       "major": false,
@@ -925,10 +1180,23 @@
       "theme": "幻想・夢・シュルレアリスム"
     },
     {
+      "id": "technology",
+      "label": "Technology",
+      "x": 670.4,
+      "y": 506.1,
+      "count": 1,
+      "color": "#c7ecf5",
+      "major": false,
+      "books": [
+        "curio-264"
+      ],
+      "theme": "光学・写真・視覚実験"
+    },
+    {
       "id": "cinema",
       "label": "Cinema",
-      "x": 956.7,
-      "y": 466.1,
+      "x": 956.0,
+      "y": 463.9,
       "count": 1,
       "color": "#f0bfc9",
       "major": false,
@@ -940,8 +1208,8 @@
     {
       "id": "death",
       "label": "Death",
-      "x": 872.3,
-      "y": 605.6,
+      "x": 882.2,
+      "y": 607.1,
       "count": 1,
       "color": "#d8d1f6",
       "major": false,
@@ -953,8 +1221,8 @@
     {
       "id": "emblem",
       "label": "Emblem",
-      "x": 950.1,
-      "y": 298.7,
+      "x": 939.7,
+      "y": 303.8,
       "count": 1,
       "color": "#bce7dc",
       "major": false,
@@ -966,8 +1234,8 @@
     {
       "id": "fashion",
       "label": "Fashion",
-      "x": 956.8,
-      "y": 429.2,
+      "x": 956.0,
+      "y": 429.4,
       "count": 1,
       "color": "#f0bfc9",
       "major": false,
@@ -979,8 +1247,8 @@
     {
       "id": "ghost",
       "label": "Ghost",
-      "x": 918.3,
-      "y": 686.2,
+      "x": 928.3,
+      "y": 678.9,
       "count": 1,
       "color": "#c7ecf5",
       "major": false,
@@ -992,8 +1260,8 @@
     {
       "id": "gothic",
       "label": "Gothic",
-      "x": 844.5,
-      "y": 275.7,
+      "x": 851.7,
+      "y": 280.3,
       "count": 1,
       "color": "#a4d9ed",
       "major": false,
@@ -1003,10 +1271,36 @@
       "theme": "音楽・音響・サブカルチャー"
     },
     {
+      "id": "illusion",
+      "label": "Illusion",
+      "x": 928.1,
+      "y": 539.1,
+      "count": 1,
+      "color": "#c7ecf5",
+      "major": false,
+      "books": [
+        "curio-262"
+      ],
+      "theme": "見世物・舞台・遊戯"
+    },
+    {
+      "id": "theater",
+      "label": "Theater",
+      "x": 917.7,
+      "y": 413.2,
+      "count": 1,
+      "color": "#c7ecf5",
+      "major": false,
+      "books": [
+        "curio-242"
+      ],
+      "theme": "見世物・舞台・遊戯"
+    },
+    {
       "id": "wax",
       "label": "Wax / Ceroplastics",
-      "x": 933.8,
-      "y": 491.0,
+      "x": 915.2,
+      "y": 493.8,
       "count": 1,
       "color": "#d8d1f6",
       "major": false,
@@ -1018,8 +1312,8 @@
     {
       "id": "wonder",
       "label": "Wonder",
-      "x": 866.1,
-      "y": 442.1,
+      "x": 859.8,
+      "y": 447.3,
       "count": 1,
       "color": "#c7ecf5",
       "major": false,
@@ -1031,8 +1325,8 @@
     {
       "id": "afterlife",
       "label": "Afterlife",
-      "x": 885.1,
-      "y": 651.2,
+      "x": 893.9,
+      "y": 650.7,
       "count": 2,
       "color": "#f5ddae",
       "major": false,
@@ -1043,24 +1337,10 @@
       "theme": "魔術・神秘・信仰"
     },
     {
-      "id": "architect",
-      "label": "Architect",
-      "x": 895.0,
-      "y": 392.8,
-      "count": 2,
-      "color": "#c9d8f7",
-      "major": false,
-      "books": [
-        "curio-057",
-        "curio-136"
-      ],
-      "theme": "絵画・装飾・美術史"
-    },
-    {
       "id": "architectural",
       "label": "Architectural",
-      "x": 1014.9,
-      "y": 348.1,
+      "x": 989.9,
+      "y": 348.6,
       "count": 2,
       "color": "#c9d8f7",
       "major": false,
@@ -1071,10 +1351,24 @@
       "theme": "絵画・装飾・美術史"
     },
     {
+      "id": "authorship",
+      "label": "Authorship",
+      "x": 844.7,
+      "y": 222.5,
+      "count": 2,
+      "color": "#bce7dc",
+      "major": false,
+      "books": [
+        "curio-253",
+        "curio-260"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
       "id": "compendium",
       "label": "Compendium",
-      "x": 950.1,
-      "y": 411.3,
+      "x": 925.1,
+      "y": 411.0,
       "count": 2,
       "color": "#a4d9ed",
       "major": false,
@@ -1085,24 +1379,24 @@
       "theme": "音楽・音響・サブカルチャー"
     },
     {
-      "id": "fantastic",
-      "label": "Fantastic",
-      "x": 735.1,
-      "y": 596.1,
+      "id": "enlightenment",
+      "label": "Enlightenment",
+      "x": 876.9,
+      "y": 263.7,
       "count": 2,
-      "color": "#c7ecf5",
+      "color": "#bce7dc",
       "major": false,
       "books": [
-        "curio-090",
-        "curio-191"
+        "curio-202",
+        "curio-247"
       ],
-      "theme": "幻想・夢・シュルレアリスム"
+      "theme": "書物・図像・出版文化"
     },
     {
       "id": "impossible",
       "label": "Impossible",
-      "x": 751.4,
-      "y": 344.2,
+      "x": 750.3,
+      "y": 362.8,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -1113,10 +1407,38 @@
       "theme": "見世物・舞台・遊戯"
     },
     {
+      "id": "knowledge",
+      "label": "Knowledge",
+      "x": 706.6,
+      "y": 522.1,
+      "count": 2,
+      "color": "#f0bfc9",
+      "major": false,
+      "books": [
+        "curio-088",
+        "curio-282"
+      ],
+      "theme": "映画・映像・メディア"
+    },
+    {
+      "id": "narrative",
+      "label": "Narrative",
+      "x": 824.9,
+      "y": 232.4,
+      "count": 2,
+      "color": "#f0bfc9",
+      "major": false,
+      "books": [
+        "curio-236",
+        "curio-276"
+      ],
+      "theme": "映画・映像・メディア"
+    },
+    {
       "id": "performing",
       "label": "Performing",
-      "x": 807.7,
-      "y": 245.6,
+      "x": 816.2,
+      "y": 264.8,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -1127,24 +1449,24 @@
       "theme": "見世物・舞台・遊戯"
     },
     {
-      "id": "portraiture",
-      "label": "Portraiture",
-      "x": 1002.0,
-      "y": 312.9,
+      "id": "philosophy",
+      "label": "Philosophy",
+      "x": 776.0,
+      "y": 584.6,
       "count": 2,
-      "color": "#bce7dc",
+      "color": "#c7ecf5",
       "major": false,
       "books": [
-        "curio-062",
-        "curio-208"
+        "curio-210",
+        "curio-278"
       ],
-      "theme": "書物・図像・出版文化"
+      "theme": "科学史・知の装置"
     },
     {
       "id": "production",
       "label": "Production",
-      "x": 950.4,
-      "y": 377.4,
+      "x": 925.6,
+      "y": 380.4,
       "count": 2,
       "color": "#d8d1f6",
       "major": false,
@@ -1157,8 +1479,8 @@
     {
       "id": "psychedelic",
       "label": "Psychedelic",
-      "x": 652.1,
-      "y": 626.8,
+      "x": 676.8,
+      "y": 622.9,
       "count": 2,
       "color": "#f0bfc9",
       "major": false,
@@ -1169,10 +1491,38 @@
       "theme": "映画・映像・メディア"
     },
     {
+      "id": "sensibility",
+      "label": "Sensibility",
+      "x": 742.2,
+      "y": 436.0,
+      "count": 2,
+      "color": "#c9d8f7",
+      "major": false,
+      "books": [
+        "curio-244",
+        "curio-270"
+      ],
+      "theme": "絵画・装飾・美術史"
+    },
+    {
+      "id": "unconscious",
+      "label": "Unconscious",
+      "x": 986.2,
+      "y": 606.8,
+      "count": 2,
+      "color": "#f0bfc9",
+      "major": false,
+      "books": [
+        "curio-161",
+        "curio-240"
+      ],
+      "theme": "映画・映像・メディア"
+    },
+    {
       "id": "underground",
       "label": "Underground",
-      "x": 704.0,
-      "y": 328.0,
+      "x": 715.1,
+      "y": 324.6,
       "count": 2,
       "color": "#a4d9ed",
       "major": false,
@@ -1183,10 +1533,24 @@
       "theme": "音楽・音響・サブカルチャー"
     },
     {
+      "id": "victorian",
+      "label": "Victorian",
+      "x": 933.8,
+      "y": 258.4,
+      "count": 2,
+      "color": "#d2e8b8",
+      "major": false,
+      "books": [
+        "curio-148",
+        "curio-262"
+      ],
+      "theme": "都市・社会・政治文化"
+    },
+    {
       "id": "visionary",
       "label": "Visionary",
-      "x": 834.4,
-      "y": 396.8,
+      "x": 837.7,
+      "y": 400.3,
       "count": 2,
       "color": "#c9d8f7",
       "major": false,
@@ -1199,7 +1563,7 @@
     {
       "id": "animal",
       "label": "Animal",
-      "x": 784.0,
+      "x": 781.1,
       "y": 655.1,
       "count": 2,
       "color": "#c8d5ff",
@@ -1213,11 +1577,11 @@
     {
       "id": "band",
       "label": "Band",
-      "x": 645.4,
-      "y": 403.2,
+      "x": 649.4,
+      "y": 391.8,
       "count": 2,
       "color": "#a4d9ed",
-      "major": true,
+      "major": false,
       "books": [
         "curio-027",
         "curio-120"
@@ -1227,8 +1591,8 @@
     {
       "id": "birds",
       "label": "Birds",
-      "x": 970.4,
-      "y": 617.0,
+      "x": 947.0,
+      "y": 621.6,
       "count": 2,
       "color": "#a4d9ed",
       "major": false,
@@ -1241,8 +1605,8 @@
     {
       "id": "block",
       "label": "Block",
-      "x": 785.5,
-      "y": 282.9,
+      "x": 775.6,
+      "y": 305.9,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -1253,13 +1617,27 @@
       "theme": "見世物・舞台・遊戯"
     },
     {
+      "id": "brazil",
+      "label": "Brazil",
+      "x": 1011.3,
+      "y": 400.1,
+      "count": 2,
+      "color": "#c9d8f7",
+      "major": false,
+      "books": [
+        "curio-150",
+        "curio-269"
+      ],
+      "theme": "絵画・装飾・美術史"
+    },
+    {
       "id": "city",
       "label": "City",
-      "x": 737.6,
-      "y": 338.2,
+      "x": 750.2,
+      "y": 334.9,
       "count": 2,
       "color": "#d2e8b8",
-      "major": true,
+      "major": false,
       "books": [
         "curio-043",
         "curio-094"
@@ -1267,10 +1645,24 @@
       "theme": "都市・社会・政治文化"
     },
     {
+      "id": "color",
+      "label": "Color",
+      "x": 676.0,
+      "y": 383.6,
+      "count": 2,
+      "color": "#c7ecf5",
+      "major": false,
+      "books": [
+        "curio-225",
+        "curio-264"
+      ],
+      "theme": "光学・写真・視覚実験"
+    },
+    {
       "id": "cosmo",
       "label": "Cosmo",
-      "x": 718.3,
-      "y": 642.0,
+      "x": 738.0,
+      "y": 644.2,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -1283,8 +1675,8 @@
     {
       "id": "critical",
       "label": "Critical",
-      "x": 752.0,
-      "y": 424.3,
+      "x": 759.6,
+      "y": 400.5,
       "count": 2,
       "color": "#bce7dc",
       "major": false,
@@ -1297,11 +1689,11 @@
     {
       "id": "dark",
       "label": "Dark",
-      "x": 772.5,
-      "y": 278.0,
+      "x": 773.3,
+      "y": 272.8,
       "count": 2,
       "color": "#bce7dc",
-      "major": true,
+      "major": false,
       "books": [
         "curio-073",
         "curio-203"
@@ -1311,8 +1703,8 @@
     {
       "id": "dinosaur",
       "label": "Dinosaur",
-      "x": 969.2,
-      "y": 664.2,
+      "x": 944.2,
+      "y": 663.1,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -1323,10 +1715,24 @@
       "theme": "科学史・知の装置"
     },
     {
+      "id": "display",
+      "label": "Display",
+      "x": 821.9,
+      "y": 357.1,
+      "count": 2,
+      "color": "#d2e8b8",
+      "major": false,
+      "books": [
+        "curio-167",
+        "curio-250"
+      ],
+      "theme": "都市・社会・政治文化"
+    },
+    {
       "id": "divine",
       "label": "Divine",
-      "x": 882.4,
-      "y": 691.2,
+      "x": 895.8,
+      "y": 679.3,
       "count": 2,
       "color": "#f5ddae",
       "major": false,
@@ -1339,8 +1745,8 @@
     {
       "id": "dream",
       "label": "Dream",
-      "x": 769.3,
-      "y": 541.5,
+      "x": 782.8,
+      "y": 535.6,
       "count": 2,
       "color": "#a4d9ed",
       "major": false,
@@ -1351,10 +1757,24 @@
       "theme": "音楽・音響・サブカルチャー"
     },
     {
+      "id": "edward",
+      "label": "Edward",
+      "x": 957.4,
+      "y": 274.5,
+      "count": 2,
+      "color": "#c9d8f7",
+      "major": false,
+      "books": [
+        "curio-023",
+        "curio-277"
+      ],
+      "theme": "絵画・装飾・美術史"
+    },
+    {
       "id": "element",
       "label": "Element",
-      "x": 945.5,
-      "y": 523.0,
+      "x": 920.9,
+      "y": 524.7,
       "count": 2,
       "color": "#c8d5ff",
       "major": false,
@@ -1365,10 +1785,38 @@
       "theme": "博物誌・自然・動物"
     },
     {
+      "id": "english",
+      "label": "English",
+      "x": 900.0,
+      "y": 224.9,
+      "count": 2,
+      "color": "#bce7dc",
+      "major": false,
+      "books": [
+        "curio-203",
+        "curio-247"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
+      "id": "eye",
+      "label": "Eye",
+      "x": 960.7,
+      "y": 568.3,
+      "count": 2,
+      "color": "#f5ddae",
+      "major": false,
+      "books": [
+        "curio-052",
+        "curio-240"
+      ],
+      "theme": "魔術・神秘・信仰"
+    },
+    {
       "id": "film",
       "label": "Film",
-      "x": 937.5,
-      "y": 461.1,
+      "x": 939.8,
+      "y": 457.5,
       "count": 2,
       "color": "#f0bfc9",
       "major": false,
@@ -1379,10 +1827,24 @@
       "theme": "映画・映像・メディア"
     },
     {
+      "id": "forms",
+      "label": "Forms",
+      "x": 874.7,
+      "y": 226.7,
+      "count": 2,
+      "color": "#bce7dc",
+      "major": false,
+      "books": [
+        "curio-174",
+        "curio-261"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
       "id": "france",
       "label": "France",
-      "x": 929.0,
-      "y": 199.8,
+      "x": 934.3,
+      "y": 216.5,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -1395,8 +1857,8 @@
     {
       "id": "french",
       "label": "French",
-      "x": 950.3,
-      "y": 203.3,
+      "x": 953.8,
+      "y": 217.0,
       "count": 2,
       "color": "#c9d8f7",
       "major": false,
@@ -1409,8 +1871,8 @@
     {
       "id": "future",
       "label": "Future",
-      "x": 731.7,
-      "y": 495.3,
+      "x": 745.6,
+      "y": 489.7,
       "count": 2,
       "color": "#f0bfc9",
       "major": false,
@@ -1421,10 +1883,38 @@
       "theme": "映画・映像・メディア"
     },
     {
+      "id": "galileo’",
+      "label": "Galileo’",
+      "x": 852.6,
+      "y": 658.9,
+      "count": 2,
+      "color": "#c7ecf5",
+      "major": false,
+      "books": [
+        "curio-254",
+        "curio-283"
+      ],
+      "theme": "科学史・知の装置"
+    },
+    {
+      "id": "games",
+      "label": "Games",
+      "x": 710.8,
+      "y": 479.5,
+      "count": 2,
+      "color": "#c7ecf5",
+      "major": false,
+      "books": [
+        "curio-034",
+        "curio-271"
+      ],
+      "theme": "見世物・舞台・遊戯"
+    },
+    {
       "id": "great",
       "label": "Great",
-      "x": 759.0,
-      "y": 581.2,
+      "x": 778.7,
+      "y": 569.8,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -1437,8 +1927,8 @@
     {
       "id": "guitar",
       "label": "Guitar",
-      "x": 665.2,
-      "y": 306.5,
+      "x": 666.9,
+      "y": 306.0,
       "count": 2,
       "color": "#a4d9ed",
       "major": false,
@@ -1451,8 +1941,8 @@
     {
       "id": "heaven",
       "label": "Heaven",
-      "x": 754.0,
-      "y": 677.4,
+      "x": 778.2,
+      "y": 673.5,
       "count": 2,
       "color": "#c9d8f7",
       "major": false,
@@ -1465,8 +1955,8 @@
     {
       "id": "home",
       "label": "Home",
-      "x": 733.6,
-      "y": 487.7,
+      "x": 743.4,
+      "y": 478.7,
       "count": 2,
       "color": "#c7ecf5",
       "major": false,
@@ -1479,8 +1969,8 @@
     {
       "id": "human",
       "label": "Human",
-      "x": 886.9,
-      "y": 563.2,
+      "x": 876.2,
+      "y": 560.8,
       "count": 2,
       "color": "#d8d1f6",
       "major": false,
@@ -1491,10 +1981,24 @@
       "theme": "身体・解剖・感覚"
     },
     {
+      "id": "humanity",
+      "label": "Humanity",
+      "x": 787.1,
+      "y": 592.1,
+      "count": 2,
+      "color": "#c9d8f7",
+      "major": false,
+      "books": [
+        "curio-240",
+        "curio-254"
+      ],
+      "theme": "絵画・装飾・美術史"
+    },
+    {
       "id": "latin",
       "label": "Latin",
-      "x": 817.4,
-      "y": 177.2,
+      "x": 833.6,
+      "y": 196.2,
       "count": 2,
       "color": "#f0bfc9",
       "major": false,
@@ -1507,8 +2011,8 @@
     {
       "id": "licorne",
       "label": "Licorne",
-      "x": 927.6,
-      "y": 205.2,
+      "x": 932.0,
+      "y": 222.6,
       "count": 2,
       "color": "#ffcbd9",
       "major": false,
@@ -1519,10 +2023,24 @@
       "theme": "変身・異形・グロテスク"
     },
     {
+      "id": "long",
+      "label": "Long",
+      "x": 668.0,
+      "y": 563.1,
+      "count": 2,
+      "color": "#f0bfc9",
+      "major": false,
+      "books": [
+        "curio-021",
+        "curio-258"
+      ],
+      "theme": "映画・映像・メディア"
+    },
+    {
       "id": "magical",
       "label": "Magical",
-      "x": 864.5,
-      "y": 684.2,
+      "x": 880.1,
+      "y": 667.4,
       "count": 2,
       "color": "#f5ddae",
       "major": false,
@@ -1535,8 +2053,8 @@
     {
       "id": "marble",
       "label": "Marble",
-      "x": 875.8,
-      "y": 269.7,
+      "x": 879.0,
+      "y": 277.2,
       "count": 2,
       "color": "#bce7dc",
       "major": false,
@@ -1549,8 +2067,8 @@
     {
       "id": "media",
       "label": "Media",
-      "x": 1051.4,
-      "y": 382.7,
+      "x": 1036.2,
+      "y": 384.0,
       "count": 2,
       "color": "#f0bfc9",
       "major": false,
@@ -1561,10 +2079,24 @@
       "theme": "映画・映像・メディア"
     },
     {
+      "id": "method",
+      "label": "Method",
+      "x": 809.0,
+      "y": 221.0,
+      "count": 2,
+      "color": "#bce7dc",
+      "major": false,
+      "books": [
+        "curio-185",
+        "curio-254"
+      ],
+      "theme": "書物・図像・出版文化"
+    },
+    {
       "id": "myth",
       "label": "Myth",
-      "x": 823.5,
-      "y": 590.0,
+      "x": 827.4,
+      "y": 583.6,
       "count": 2,
       "color": "#ffcbd9",
       "major": false,
@@ -1573,177 +2105,17 @@
         "curio-157"
       ],
       "theme": "変身・異形・グロテスク"
-    },
-    {
-      "id": "paper",
-      "label": "Paper",
-      "x": 826.0,
-      "y": 329.7,
-      "count": 2,
-      "color": "#bce7dc",
-      "major": false,
-      "books": [
-        "curio-048",
-        "curio-199"
-      ],
-      "theme": "書物・図像・出版文化"
-    },
-    {
-      "id": "picture",
-      "label": "Picture",
-      "x": 1017.9,
-      "y": 327.0,
-      "count": 2,
-      "color": "#c9d8f7",
-      "major": false,
-      "books": [
-        "curio-080",
-        "curio-201"
-      ],
-      "theme": "絵画・装飾・美術史"
-    },
-    {
-      "id": "play",
-      "label": "Play",
-      "x": 810.3,
-      "y": 227.2,
-      "count": 2,
-      "color": "#c7ecf5",
-      "major": false,
-      "books": [
-        "curio-013",
-        "curio-034"
-      ],
-      "theme": "見世物・舞台・遊戯"
-    },
-    {
-      "id": "poetic",
-      "label": "Poetic",
-      "x": 752.8,
-      "y": 381.6,
-      "count": 2,
-      "color": "#d8d1f6",
-      "major": false,
-      "books": [
-        "curio-026",
-        "curio-050"
-      ],
-      "theme": "身体・解剖・感覚"
-    },
-    {
-      "id": "poetry",
-      "label": "Poetry",
-      "x": 775.8,
-      "y": 334.3,
-      "count": 2,
-      "color": "#bce7dc",
-      "major": false,
-      "books": [
-        "curio-208",
-        "curio-203"
-      ],
-      "theme": "書物・図像・出版文化"
-    },
-    {
-      "id": "politic",
-      "label": "Politic",
-      "x": 775.8,
-      "y": 237.9,
-      "count": 2,
-      "color": "#c7ecf5",
-      "major": false,
-      "books": [
-        "curio-050",
-        "curio-106"
-      ],
-      "theme": "見世物・舞台・遊戯"
-    },
-    {
-      "id": "presence",
-      "label": "Presence",
-      "x": 893.7,
-      "y": 689.9,
-      "count": 2,
-      "color": "#f5ddae",
-      "major": false,
-      "books": [
-        "curio-025",
-        "curio-155"
-      ],
-      "theme": "魔術・神秘・信仰"
-    },
-    {
-      "id": "punk",
-      "label": "Punk",
-      "x": 662.1,
-      "y": 380.8,
-      "count": 2,
-      "color": "#a4d9ed",
-      "major": false,
-      "books": [
-        "curio-108",
-        "curio-147"
-      ],
-      "theme": "音楽・音響・サブカルチャー"
-    },
-    {
-      "id": "read",
-      "label": "Read",
-      "x": 810.5,
-      "y": 369.0,
-      "count": 2,
-      "color": "#c7ecf5",
-      "major": false,
-      "books": [
-        "curio-117",
-        "curio-221"
-      ],
-      "theme": "幻想・夢・シュルレアリスム"
-    },
-    {
-      "id": "rock",
-      "label": "Rock",
-      "x": 665.4,
-      "y": 301.5,
-      "count": 2,
-      "color": "#a4d9ed",
-      "major": false,
-      "books": [
-        "curio-192",
-        "curio-042"
-      ],
-      "theme": "音楽・音響・サブカルチャー"
-    },
-    {
-      "id": "scale",
-      "label": "Scale",
-      "x": 865.1,
-      "y": 491.4,
-      "count": 2,
-      "color": "#d2e8b8",
-      "major": false,
-      "books": [
-        "curio-039",
-        "curio-148"
-      ],
-      "theme": "都市・社会・政治文化"
-    },
-    {
-      "id": "space",
-      "label": "Space",
-      "x": 697.8,
-      "y": 314.9,
-      "count": 2,
-      "color": "#a4d9ed",
-      "major": false,
-      "books": [
-        "curio-016",
-        "curio-209"
-      ],
-      "theme": "音楽・音響・サブカルチャー"
     }
   ],
   "edges": [
+    {
+      "a": "music",
+      "b": "black",
+      "weight": 0.54,
+      "similarity": 0.4994,
+      "sharedBooks": 2,
+      "relation": "shared-books"
+    },
     {
       "a": "music",
       "b": "lost",
@@ -1801,19 +2173,347 @@
       "relation": "semantic"
     },
     {
-      "a": "music",
-      "b": "punk",
-      "weight": 0.505,
-      "similarity": 0.601,
+      "a": "renaissance",
+      "b": "literature",
+      "weight": 0.718,
+      "similarity": 0.7114,
+      "sharedBooks": 2,
+      "relation": "shared-books"
+    },
+    {
+      "a": "renaissance",
+      "b": "baroque",
+      "weight": 0.703,
+      "similarity": 0.8369,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
-      "a": "music",
-      "b": "space",
-      "weight": 0.63,
-      "similarity": 0.6543,
+      "a": "renaissance",
+      "b": "italy",
+      "weight": 0.719,
+      "similarity": 0.6892,
+      "sharedBooks": 3,
+      "relation": "shared-books"
+    },
+    {
+      "a": "renaissance",
+      "b": "medieval",
+      "weight": 0.717,
+      "similarity": 0.854,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "renaissance",
+      "b": "ecology",
+      "weight": 0.608,
+      "similarity": 0.6284,
       "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "renaissance",
+      "b": "avant-garde",
+      "weight": 0.688,
+      "similarity": 0.819,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "renaissance",
+      "b": "landscape",
+      "weight": 0.677,
+      "similarity": 0.7099,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "renaissance",
+      "b": "origin",
+      "weight": 0.609,
+      "similarity": 0.7251,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "renaissance",
+      "b": "labyrinth",
+      "weight": 0.702,
+      "similarity": 0.7399,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "renaissance",
+      "b": "emblem",
+      "weight": 0.549,
+      "similarity": 0.6536,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "renaissance",
+      "b": "edward",
+      "weight": 0.603,
+      "similarity": 0.7177,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "renaissance",
+      "b": "forms",
+      "weight": 0.649,
+      "similarity": 0.6763,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "renaissance",
+      "b": "humanity",
+      "weight": 0.687,
+      "similarity": 0.7223,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "renaissance",
+      "b": "myth",
+      "weight": 0.722,
+      "similarity": 0.7633,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literature",
+      "b": "imagination",
+      "weight": 0.724,
+      "similarity": 0.7187,
+      "sharedBooks": 2,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literature",
+      "b": "literary",
+      "weight": 0.88,
+      "similarity": 0.9519,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literature",
+      "b": "library",
+      "weight": 0.622,
+      "similarity": 0.741,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "literature",
+      "b": "poetic",
+      "weight": 0.77,
+      "similarity": 0.8206,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literature",
+      "b": "paper",
+      "weight": 0.733,
+      "similarity": 0.7768,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literature",
+      "b": "authorship",
+      "weight": 0.668,
+      "similarity": 0.7958,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "literature",
+      "b": "enlightenment",
+      "weight": 0.707,
+      "similarity": 0.7458,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literature",
+      "b": "narrative",
+      "weight": 0.644,
+      "similarity": 0.7664,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "literature",
+      "b": "victorian",
+      "weight": 0.736,
+      "similarity": 0.7324,
+      "sharedBooks": 2,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literature",
+      "b": "critical",
+      "weight": 0.704,
+      "similarity": 0.7422,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literature",
+      "b": "english",
+      "weight": 0.733,
+      "similarity": 0.7768,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "science",
+      "b": "imagination",
+      "weight": 0.665,
+      "similarity": 0.6476,
+      "sharedBooks": 2,
+      "relation": "shared-books"
+    },
+    {
+      "a": "science",
+      "b": "material",
+      "weight": 0.64,
+      "similarity": 0.6655,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "science",
+      "b": "diagram",
+      "weight": 0.638,
+      "similarity": 0.6637,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "science",
+      "b": "laboratory",
+      "weight": 0.635,
+      "similarity": 0.7558,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "science",
+      "b": "technology",
+      "weight": 0.567,
+      "similarity": 0.6755,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "science",
+      "b": "knowledge",
+      "weight": 0.637,
+      "similarity": 0.6624,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "science",
+      "b": "dinosaur",
+      "weight": 0.539,
+      "similarity": 0.5459,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "imagination",
+      "b": "image",
+      "weight": 0.66,
+      "similarity": 0.6894,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "imagination",
+      "b": "american",
+      "weight": 0.62,
+      "similarity": 0.6428,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "imagination",
+      "b": "black",
+      "weight": 0.549,
+      "similarity": 0.558,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "imagination",
+      "b": "imaginary",
+      "weight": 0.719,
+      "similarity": 0.8555,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "imagination",
+      "b": "fantastic",
+      "weight": 0.679,
+      "similarity": 0.7126,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "imagination",
+      "b": "america",
+      "weight": 0.702,
+      "similarity": 0.6921,
+      "sharedBooks": 2,
+      "relation": "shared-books"
+    },
+    {
+      "a": "imagination",
+      "b": "surrealism",
+      "weight": 0.642,
+      "similarity": 0.7645,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "imagination",
+      "b": "cosmo",
+      "weight": 0.623,
+      "similarity": 0.646,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "imagination",
+      "b": "human",
+      "weight": 0.714,
+      "similarity": 0.7546,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "imagination",
+      "b": "myth",
+      "weight": 0.762,
+      "similarity": 0.8112,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "body",
+      "b": "literary",
+      "weight": 0.597,
+      "similarity": 0.5677,
+      "sharedBooks": 2,
       "relation": "shared-books"
     },
     {
@@ -1822,14 +2522,6 @@
       "weight": 0.587,
       "similarity": 0.6033,
       "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "body",
-      "b": "literary",
-      "weight": 0.625,
-      "similarity": 0.6009,
-      "sharedBooks": 2,
       "relation": "shared-books"
     },
     {
@@ -1857,218 +2549,106 @@
       "relation": "shared-books"
     },
     {
-      "a": "imagination",
-      "b": "american",
-      "weight": 0.626,
-      "similarity": 0.6489,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "imagination",
-      "b": "literature",
-      "weight": 0.78,
-      "similarity": 0.7855,
-      "sharedBooks": 2,
-      "relation": "shared-books"
-    },
-    {
-      "a": "imagination",
-      "b": "black",
-      "weight": 0.553,
-      "similarity": 0.5624,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "imagination",
-      "b": "imaginary",
-      "weight": 0.72,
-      "similarity": 0.8568,
+      "a": "image",
+      "b": "painting",
+      "weight": 0.608,
+      "similarity": 0.7243,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
-      "a": "imagination",
-      "b": "surrealist",
-      "weight": 0.67,
-      "similarity": 0.7978,
+      "a": "image",
+      "b": "photography",
+      "weight": 0.674,
+      "similarity": 0.8025,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
-      "a": "imagination",
-      "b": "america",
-      "weight": 0.711,
-      "similarity": 0.7027,
-      "sharedBooks": 2,
-      "relation": "shared-books"
-    },
-    {
-      "a": "imagination",
-      "b": "surrealism",
-      "weight": 0.645,
-      "similarity": 0.7679,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "imagination",
-      "b": "fantastic",
-      "weight": 0.698,
-      "similarity": 0.7352,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "imagination",
-      "b": "cosmo",
-      "weight": 0.622,
-      "similarity": 0.6447,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "imagination",
-      "b": "future",
-      "weight": 0.553,
-      "similarity": 0.6582,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "imagination",
-      "b": "human",
-      "weight": 0.715,
-      "similarity": 0.7555,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "imagination",
-      "b": "myth",
-      "weight": 0.768,
-      "similarity": 0.8184,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "imagination",
-      "b": "scale",
-      "weight": 0.613,
-      "similarity": 0.6341,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "renaissance",
-      "b": "18th century",
-      "weight": 0.656,
-      "similarity": 0.7811,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "renaissance",
-      "b": "baroque",
-      "weight": 0.708,
-      "similarity": 0.8432,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "renaissance",
-      "b": "medieval",
-      "weight": 0.706,
-      "similarity": 0.8404,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "renaissance",
-      "b": "italy",
-      "weight": 0.758,
-      "similarity": 0.7351,
-      "sharedBooks": 3,
-      "relation": "shared-books"
-    },
-    {
-      "a": "renaissance",
-      "b": "ecology",
-      "weight": 0.619,
-      "similarity": 0.6411,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "renaissance",
-      "b": "landscape",
-      "weight": 0.676,
-      "similarity": 0.7087,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "renaissance",
-      "b": "origin",
-      "weight": 0.602,
-      "similarity": 0.7162,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "renaissance",
-      "b": "myth",
-      "weight": 0.721,
-      "similarity": 0.763,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "science",
-      "b": "material",
-      "weight": 0.623,
-      "similarity": 0.6454,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "science",
+      "a": "image",
       "b": "diagram",
-      "weight": 0.622,
-      "similarity": 0.6444,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "science",
-      "b": "laboratory",
-      "weight": 0.633,
-      "similarity": 0.7532,
+      "weight": 0.608,
+      "similarity": 0.7244,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
-      "a": "science",
-      "b": "dinosaur",
-      "weight": 0.538,
-      "similarity": 0.5449,
+      "a": "image",
+      "b": "museum",
+      "weight": 0.599,
+      "similarity": 0.7129,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "image",
+      "b": "portraiture",
+      "weight": 0.674,
+      "similarity": 0.8024,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "image",
+      "b": "production",
+      "weight": 0.593,
+      "similarity": 0.6095,
       "sharedBooks": 1,
       "relation": "shared-books"
+    },
+    {
+      "a": "image",
+      "b": "display",
+      "weight": 0.566,
+      "similarity": 0.6744,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "image",
+      "b": "games",
+      "weight": 0.512,
+      "similarity": 0.514,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "painting",
+      "b": "artist",
+      "weight": 0.69,
+      "similarity": 0.8218,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "painting",
+      "b": "portraiture",
+      "weight": 0.66,
+      "similarity": 0.7857,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "american",
       "b": "america",
-      "weight": 0.868,
-      "similarity": 0.9369,
+      "weight": 0.866,
+      "similarity": 0.9355,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
       "a": "american",
       "b": "fashion",
-      "weight": 0.577,
-      "similarity": 0.5907,
+      "weight": 0.586,
+      "similarity": 0.6016,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "american",
+      "b": "sensibility",
+      "weight": 0.527,
+      "similarity": 0.5314,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
@@ -2076,177 +2656,305 @@
       "a": "american",
       "b": "block",
       "weight": 0.561,
-      "similarity": 0.5715,
+      "similarity": 0.5719,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
       "a": "american",
       "b": "film",
-      "weight": 0.59,
-      "similarity": 0.6065,
+      "weight": 0.596,
+      "similarity": 0.6141,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
       "a": "american",
       "b": "latin",
-      "weight": 0.643,
-      "similarity": 0.6701,
+      "weight": 0.644,
+      "similarity": 0.6713,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
-      "a": "image",
-      "b": "photography",
-      "weight": 0.642,
-      "similarity": 0.7641,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "image",
-      "b": "diagram",
-      "weight": 0.609,
-      "similarity": 0.7254,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "image",
-      "b": "artist",
-      "weight": 0.616,
-      "similarity": 0.7337,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "image",
-      "b": "emblem",
-      "weight": 0.568,
-      "similarity": 0.6759,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "image",
-      "b": "portraiture",
-      "weight": 0.681,
-      "similarity": 0.8102,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "image",
-      "b": "production",
-      "weight": 0.605,
-      "similarity": 0.6243,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "image",
-      "b": "element",
-      "weight": 0.544,
-      "similarity": 0.648,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "image",
-      "b": "picture",
-      "weight": 0.77,
-      "similarity": 0.9171,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "image",
-      "b": "presence",
-      "weight": 0.59,
-      "similarity": 0.6064,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "literature",
-      "b": "imaginary",
-      "weight": 0.69,
-      "similarity": 0.8216,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literature",
-      "b": "literary",
-      "weight": 0.768,
-      "similarity": 0.9145,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literature",
-      "b": "critical",
-      "weight": 0.716,
-      "similarity": 0.7564,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "literature",
-      "b": "human",
-      "weight": 0.705,
-      "similarity": 0.7435,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "literature",
-      "b": "myth",
-      "weight": 0.731,
-      "similarity": 0.7746,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "literature",
-      "b": "paper",
-      "weight": 0.593,
-      "similarity": 0.7062,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literature",
+      "a": "literary",
       "b": "poetic",
-      "weight": 0.627,
-      "similarity": 0.7461,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literature",
-      "b": "poetry",
-      "weight": 0.668,
-      "similarity": 0.7958,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literature",
-      "b": "read",
-      "weight": 0.657,
-      "similarity": 0.7817,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literature",
-      "b": "scale",
-      "weight": 0.625,
-      "similarity": 0.6482,
+      "weight": 0.832,
+      "similarity": 0.894,
       "sharedBooks": 1,
       "relation": "shared-books"
+    },
+    {
+      "a": "literary",
+      "b": "19th century",
+      "weight": 0.709,
+      "similarity": 0.748,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literary",
+      "b": "portraiture",
+      "weight": 0.669,
+      "similarity": 0.701,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literary",
+      "b": "england",
+      "weight": 0.618,
+      "similarity": 0.6398,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literary",
+      "b": "print",
+      "weight": 0.643,
+      "similarity": 0.765,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "literary",
+      "b": "authorship",
+      "weight": 0.74,
+      "similarity": 0.7853,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literary",
+      "b": "narrative",
+      "weight": 0.658,
+      "similarity": 0.7833,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "literary",
+      "b": "production",
+      "weight": 0.567,
+      "similarity": 0.5794,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literary",
+      "b": "victorian",
+      "weight": 0.683,
+      "similarity": 0.7175,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literary",
+      "b": "brazil",
+      "weight": 0.498,
+      "similarity": 0.4969,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "literary",
+      "b": "critical",
+      "weight": 0.593,
+      "similarity": 0.7064,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "literary",
+      "b": "dark",
+      "weight": 0.591,
+      "similarity": 0.7041,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "literary",
+      "b": "english",
+      "weight": 0.68,
+      "similarity": 0.809,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "library",
+      "b": "collection",
+      "weight": 0.69,
+      "similarity": 0.7252,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "library",
+      "b": "cabinet",
+      "weight": 0.525,
+      "similarity": 0.6253,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "library",
+      "b": "method",
+      "weight": 0.634,
+      "similarity": 0.6591,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "magic",
+      "b": "supernatural",
+      "weight": 0.689,
+      "similarity": 0.8205,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "magic",
+      "b": "medieval",
+      "weight": 0.722,
+      "similarity": 0.7162,
+      "sharedBooks": 2,
+      "relation": "shared-books"
+    },
+    {
+      "a": "magic",
+      "b": "performance",
+      "weight": 0.632,
+      "similarity": 0.6561,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "magic",
+      "b": "illusion",
+      "weight": 0.716,
+      "similarity": 0.7562,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "magic",
+      "b": "psychedelic",
+      "weight": 0.706,
+      "similarity": 0.7451,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "magic",
+      "b": "great",
+      "weight": 0.657,
+      "similarity": 0.686,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "magic",
+      "b": "magical",
+      "weight": 0.767,
+      "similarity": 0.9132,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "material",
+      "b": "design",
+      "weight": 0.677,
+      "similarity": 0.7105,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "material",
+      "b": "object",
+      "weight": 0.694,
+      "similarity": 0.7307,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "material",
+      "b": "compendium",
+      "weight": 0.618,
+      "similarity": 0.64,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "material",
+      "b": "sensibility",
+      "weight": 0.551,
+      "similarity": 0.6563,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "material",
+      "b": "forms",
+      "weight": 0.595,
+      "similarity": 0.613,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "photography",
+      "b": "shadow",
+      "weight": 0.574,
+      "similarity": 0.5877,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "photography",
+      "b": "vision",
+      "weight": 0.578,
+      "similarity": 0.6883,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "photography",
+      "b": "portraiture",
+      "weight": 0.758,
+      "similarity": 0.8061,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "supernatural",
+      "b": "spirit",
+      "weight": 0.727,
+      "similarity": 0.7697,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "supernatural",
+      "b": "japan",
+      "weight": 0.442,
+      "similarity": 0.4305,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "supernatural",
+      "b": "dark",
+      "weight": 0.668,
+      "similarity": 0.699,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "supernatural",
+      "b": "magical",
+      "weight": 0.723,
+      "similarity": 0.8612,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "creature",
@@ -2259,8 +2967,8 @@
     {
       "a": "creature",
       "b": "monster",
-      "weight": 0.699,
-      "similarity": 0.8325,
+      "weight": 0.706,
+      "similarity": 0.8403,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -2285,6 +2993,14 @@
       "b": "dinosaur",
       "weight": 0.547,
       "similarity": 0.6513,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "creature",
+      "b": "long",
+      "weight": 0.486,
+      "similarity": 0.5784,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -2322,19 +3038,11 @@
     },
     {
       "a": "machine",
-      "b": "supernatural",
-      "weight": 0.503,
-      "similarity": 0.5033,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "machine",
-      "b": "fashion",
-      "weight": 0.527,
-      "similarity": 0.5312,
-      "sharedBooks": 1,
-      "relation": "shared-books"
+      "b": "technology",
+      "weight": 0.567,
+      "similarity": 0.6755,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "machine",
@@ -2345,74 +3053,10 @@
       "relation": "shared-books"
     },
     {
-      "a": "magic",
-      "b": "medieval",
-      "weight": 0.726,
-      "similarity": 0.7206,
-      "sharedBooks": 2,
-      "relation": "shared-books"
-    },
-    {
-      "a": "magic",
-      "b": "supernatural",
-      "weight": 0.683,
-      "similarity": 0.8134,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "magic",
-      "b": "late",
-      "weight": 0.649,
-      "similarity": 0.6772,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "magic",
-      "b": "psychedelic",
-      "weight": 0.706,
-      "similarity": 0.7443,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "magic",
-      "b": "great",
-      "weight": 0.649,
-      "similarity": 0.6766,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "magic",
-      "b": "magical",
-      "weight": 0.761,
-      "similarity": 0.9065,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "material",
-      "b": "design",
-      "weight": 0.671,
-      "similarity": 0.7029,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "material",
-      "b": "object",
-      "weight": 0.688,
-      "similarity": 0.7235,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "material",
-      "b": "compendium",
-      "weight": 0.609,
-      "similarity": 0.6294,
+      "a": "machine",
+      "b": "long",
+      "weight": 0.622,
+      "similarity": 0.6447,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
@@ -2473,42 +3117,10 @@
       "relation": "semantic"
     },
     {
-      "a": "painting",
-      "b": "artist",
-      "weight": 0.68,
-      "similarity": 0.8095,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "painting",
-      "b": "death",
-      "weight": 0.512,
-      "similarity": 0.5136,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "painting",
-      "b": "portraiture",
-      "weight": 0.665,
-      "similarity": 0.7917,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "painting",
-      "b": "picture",
-      "weight": 0.629,
-      "similarity": 0.7486,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
       "a": "18th century",
-      "b": "medieval",
-      "weight": 0.669,
-      "similarity": 0.7963,
+      "b": "19th century",
+      "weight": 0.737,
+      "similarity": 0.877,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -2519,6 +3131,14 @@
       "similarity": 0.7166,
       "sharedBooks": 1,
       "relation": "shared-books"
+    },
+    {
+      "a": "18th century",
+      "b": "victorian",
+      "weight": 0.681,
+      "similarity": 0.8102,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "18th century",
@@ -2535,6 +3155,22 @@
       "similarity": 0.6259,
       "sharedBooks": 1,
       "relation": "shared-books"
+    },
+    {
+      "a": "baroque",
+      "b": "late",
+      "weight": 0.625,
+      "similarity": 0.6479,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "baroque",
+      "b": "avant-garde",
+      "weight": 0.654,
+      "similarity": 0.7791,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "baroque",
@@ -2578,14 +3214,6 @@
     },
     {
       "a": "baroque",
-      "b": "performing",
-      "weight": 0.582,
-      "similarity": 0.5971,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "baroque",
       "b": "france",
       "weight": 0.649,
       "similarity": 0.6762,
@@ -2618,25 +3246,25 @@
     },
     {
       "a": "black",
-      "b": "picture",
-      "weight": 0.593,
-      "similarity": 0.6105,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "design",
-      "b": "wax",
-      "weight": 0.464,
-      "similarity": 0.5522,
+      "b": "color",
+      "weight": 0.504,
+      "similarity": 0.5997,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
       "a": "design",
       "b": "architect",
-      "weight": 0.625,
-      "similarity": 0.7439,
+      "weight": 0.634,
+      "similarity": 0.7546,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "design",
+      "b": "wax",
+      "weight": 0.464,
+      "similarity": 0.5522,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -2649,6 +3277,62 @@
       "relation": "semantic"
     },
     {
+      "a": "design",
+      "b": "compendium",
+      "weight": 0.597,
+      "similarity": 0.6154,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "italy",
+      "b": "portraiture",
+      "weight": 0.643,
+      "similarity": 0.6219,
+      "sharedBooks": 2,
+      "relation": "shared-books"
+    },
+    {
+      "a": "italy",
+      "b": "brazil",
+      "weight": 0.457,
+      "similarity": 0.5435,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "italy",
+      "b": "galileo’",
+      "weight": 0.555,
+      "similarity": 0.5648,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "italy",
+      "b": "games",
+      "weight": 0.537,
+      "similarity": 0.5437,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "italy",
+      "b": "myth",
+      "weight": 0.613,
+      "similarity": 0.6344,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "medieval",
+      "b": "late",
+      "weight": 0.725,
+      "similarity": 0.7199,
+      "sharedBooks": 2,
+      "relation": "shared-books"
+    },
+    {
       "a": "medieval",
       "b": "england",
       "weight": 0.64,
@@ -2658,19 +3342,19 @@
     },
     {
       "a": "medieval",
-      "b": "late",
-      "weight": 0.742,
-      "similarity": 0.7402,
-      "sharedBooks": 2,
-      "relation": "shared-books"
+      "b": "gothic",
+      "weight": 0.61,
+      "similarity": 0.7258,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
-      "a": "collection",
-      "b": "library",
-      "weight": 0.725,
-      "similarity": 0.7668,
-      "sharedBooks": 1,
-      "relation": "shared-books"
+      "a": "medieval",
+      "b": "edward",
+      "weight": 0.593,
+      "similarity": 0.7054,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "collection",
@@ -2697,66 +3381,10 @@
       "relation": "shared-books"
     },
     {
-      "a": "photography",
-      "b": "shadow",
-      "weight": 0.602,
-      "similarity": 0.6212,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "photography",
-      "b": "portraiture",
-      "weight": 0.613,
-      "similarity": 0.73,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "photography",
-      "b": "picture",
-      "weight": 0.69,
-      "similarity": 0.8219,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "supernatural",
-      "b": "spirit",
-      "weight": 0.735,
-      "similarity": 0.7797,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "supernatural",
-      "b": "afterlife",
-      "weight": 0.476,
-      "similarity": 0.5662,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "supernatural",
-      "b": "dark",
-      "weight": 0.669,
-      "similarity": 0.701,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "supernatural",
-      "b": "magical",
-      "weight": 0.719,
-      "similarity": 0.8557,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
       "a": "beast",
       "b": "monster",
-      "weight": 0.674,
-      "similarity": 0.8027,
+      "weight": 0.673,
+      "similarity": 0.8014,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -2777,36 +3405,60 @@
       "relation": "semantic"
     },
     {
-      "a": "library",
-      "b": "cabinet",
-      "weight": 0.547,
-      "similarity": 0.6515,
+      "a": "monster",
+      "b": "dinosaur",
+      "weight": 0.566,
+      "similarity": 0.6733,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
-      "a": "library",
-      "b": "museum",
-      "weight": 0.6,
-      "similarity": 0.7141,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "library",
-      "b": "laboratory",
-      "weight": 0.523,
-      "similarity": 0.6221,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "library",
-      "b": "great",
-      "weight": 0.577,
-      "similarity": 0.5905,
+      "a": "monster",
+      "b": "long",
+      "weight": 0.576,
+      "similarity": 0.5903,
       "sharedBooks": 1,
       "relation": "shared-books"
+    },
+    {
+      "a": "monster",
+      "b": "myth",
+      "weight": 0.605,
+      "similarity": 0.7204,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "phantom",
+      "b": "surrealist",
+      "weight": 0.581,
+      "similarity": 0.6917,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "phantom",
+      "b": "ghost",
+      "weight": 0.656,
+      "similarity": 0.7806,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "phantom",
+      "b": "afterlife",
+      "weight": 0.483,
+      "similarity": 0.5754,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "phantom",
+      "b": "unconscious",
+      "weight": 0.566,
+      "similarity": 0.6739,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "shadow",
@@ -2815,14 +3467,6 @@
       "similarity": 0.6285,
       "sharedBooks": 1,
       "relation": "shared-books"
-    },
-    {
-      "a": "shadow",
-      "b": "phantom",
-      "weight": 0.55,
-      "similarity": 0.6553,
-      "sharedBooks": 0,
-      "relation": "semantic"
     },
     {
       "a": "shadow",
@@ -2841,11 +3485,59 @@
       "relation": "shared-books"
     },
     {
+      "a": "spirit",
+      "b": "divine",
+      "weight": 0.583,
+      "similarity": 0.6937,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "artist",
+      "b": "narrative",
+      "weight": 0.672,
+      "similarity": 0.7041,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "artist",
+      "b": "underground",
+      "weight": 0.57,
+      "similarity": 0.5829,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "artist",
+      "b": "visionary",
+      "weight": 0.745,
+      "similarity": 0.7916,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "artist",
+      "b": "city",
+      "weight": 0.552,
+      "similarity": 0.5612,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
       "a": "court",
       "b": "object",
       "weight": 0.603,
       "similarity": 0.5739,
       "sharedBooks": 2,
+      "relation": "shared-books"
+    },
+    {
+      "a": "court",
+      "b": "politic",
+      "weight": 0.563,
+      "similarity": 0.574,
+      "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
@@ -2865,26 +3557,18 @@
       "relation": "shared-books"
     },
     {
-      "a": "italy",
-      "b": "portraiture",
-      "weight": 0.71,
-      "similarity": 0.7019,
-      "sharedBooks": 2,
-      "relation": "shared-books"
-    },
-    {
-      "a": "italy",
-      "b": "myth",
-      "weight": 0.612,
-      "similarity": 0.6322,
+      "a": "late",
+      "b": "19th century",
+      "weight": 0.647,
+      "similarity": 0.6748,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
-      "a": "italy",
-      "b": "play",
-      "weight": 0.505,
-      "similarity": 0.5054,
+      "a": "late",
+      "b": "weather",
+      "weight": 0.498,
+      "similarity": 0.4975,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
@@ -2909,14 +3593,6 @@
       "b": "future",
       "weight": 0.602,
       "similarity": 0.6206,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "lost",
-      "b": "punk",
-      "weight": 0.508,
-      "similarity": 0.5092,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
@@ -2953,6 +3629,46 @@
       "relation": "semantic"
     },
     {
+      "a": "poetic",
+      "b": "paper",
+      "weight": 0.653,
+      "similarity": 0.6819,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "poetic",
+      "b": "english",
+      "weight": 0.661,
+      "similarity": 0.7869,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "vision",
+      "b": "surrealist",
+      "weight": 0.747,
+      "similarity": 0.7936,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "vision",
+      "b": "illusion",
+      "weight": 0.636,
+      "similarity": 0.7576,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "vision",
+      "b": "eye",
+      "weight": 0.682,
+      "similarity": 0.8124,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
       "a": "imaginary",
       "b": "diagram",
       "weight": 0.6,
@@ -2970,11 +3686,19 @@
     },
     {
       "a": "imaginary",
-      "b": "surrealism",
-      "weight": 0.601,
-      "similarity": 0.7153,
-      "sharedBooks": 0,
-      "relation": "semantic"
+      "b": "19th century",
+      "weight": 0.686,
+      "similarity": 0.7212,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "imaginary",
+      "b": "print",
+      "weight": 0.674,
+      "similarity": 0.7067,
+      "sharedBooks": 1,
+      "relation": "shared-books"
     },
     {
       "a": "imaginary",
@@ -2994,25 +3718,17 @@
     },
     {
       "a": "imaginary",
-      "b": "critical",
-      "weight": 0.542,
-      "similarity": 0.6451,
+      "b": "dream",
+      "weight": 0.606,
+      "similarity": 0.7215,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
       "a": "imaginary",
-      "b": "scale",
-      "weight": 0.635,
-      "similarity": 0.6605,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "imaginary",
-      "b": "space",
-      "weight": 0.545,
-      "similarity": 0.6492,
+      "b": "future",
+      "weight": 0.551,
+      "similarity": 0.6555,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -3042,11 +3758,11 @@
     },
     {
       "a": "surrealist",
-      "b": "phantom",
-      "weight": 0.559,
-      "similarity": 0.6654,
-      "sharedBooks": 0,
-      "relation": "semantic"
+      "b": "fantastic",
+      "weight": 0.7,
+      "similarity": 0.737,
+      "sharedBooks": 1,
+      "relation": "shared-books"
     },
     {
       "a": "surrealist",
@@ -3058,25 +3774,17 @@
     },
     {
       "a": "surrealist",
-      "b": "fantastic",
-      "weight": 0.706,
-      "similarity": 0.7447,
-      "sharedBooks": 1,
-      "relation": "shared-books"
+      "b": "illusion",
+      "weight": 0.7,
+      "similarity": 0.8333,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "surrealist",
       "b": "dream",
       "weight": 0.626,
       "similarity": 0.7457,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "surrealist",
-      "b": "magical",
-      "weight": 0.654,
-      "similarity": 0.7782,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -3100,7 +3808,7 @@
       "a": "ecology",
       "b": "botanical",
       "weight": 0.492,
-      "similarity": 0.5852,
+      "similarity": 0.5853,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -3114,11 +3822,11 @@
     },
     {
       "a": "medicine",
-      "b": "laboratory",
-      "weight": 0.48,
-      "similarity": 0.5709,
-      "sharedBooks": 0,
-      "relation": "semantic"
+      "b": "philosophy",
+      "weight": 0.588,
+      "similarity": 0.6039,
+      "sharedBooks": 1,
+      "relation": "shared-books"
     },
     {
       "a": "medicine",
@@ -3129,34 +3837,18 @@
       "relation": "semantic"
     },
     {
-      "a": "monster",
-      "b": "dinosaur",
-      "weight": 0.549,
-      "similarity": 0.6537,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "monster",
-      "b": "myth",
-      "weight": 0.599,
-      "similarity": 0.7127,
+      "a": "museum",
+      "b": "laboratory",
+      "weight": 0.517,
+      "similarity": 0.615,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
       "a": "museum",
-      "b": "picture",
-      "weight": 0.678,
-      "similarity": 0.7114,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "phantom",
-      "b": "ghost",
-      "weight": 0.65,
-      "similarity": 0.7743,
+      "b": "display",
+      "weight": 0.534,
+      "similarity": 0.6353,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -3167,6 +3859,38 @@
       "similarity": 0.6286,
       "sharedBooks": 1,
       "relation": "shared-books"
+    },
+    {
+      "a": "19th century",
+      "b": "weather",
+      "weight": 0.495,
+      "similarity": 0.4933,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "architect",
+      "b": "architecture",
+      "weight": 0.698,
+      "similarity": 0.8309,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "architect",
+      "b": "architectural",
+      "weight": 0.751,
+      "similarity": 0.8938,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "astronomy",
+      "b": "stars",
+      "weight": 0.631,
+      "similarity": 0.7513,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "astronomy",
@@ -3193,12 +3917,36 @@
       "relation": "shared-books"
     },
     {
-      "a": "laboratory",
-      "b": "space",
-      "weight": 0.556,
-      "similarity": 0.566,
+      "a": "avant-garde",
+      "b": "edward",
+      "weight": 0.719,
+      "similarity": 0.7597,
       "sharedBooks": 1,
       "relation": "shared-books"
+    },
+    {
+      "a": "fantastic",
+      "b": "japan",
+      "weight": 0.538,
+      "similarity": 0.5449,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "fantastic",
+      "b": "great",
+      "weight": 0.74,
+      "similarity": 0.8806,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "laboratory",
+      "b": "curiosity",
+      "weight": 0.509,
+      "similarity": 0.6059,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "landscape",
@@ -3210,9 +3958,41 @@
     },
     {
       "a": "landscape",
+      "b": "labyrinth",
+      "weight": 0.572,
+      "similarity": 0.681,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "landscape",
+      "b": "enlightenment",
+      "weight": 0.659,
+      "similarity": 0.6888,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "landscape",
       "b": "media",
       "weight": 0.516,
       "similarity": 0.5187,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "portraiture",
+      "b": "authorship",
+      "weight": 0.632,
+      "similarity": 0.656,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "america",
+      "b": "politic",
+      "weight": 0.649,
+      "similarity": 0.6768,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
@@ -3221,38 +4001,6 @@
       "b": "latin",
       "weight": 0.682,
       "similarity": 0.716,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "america",
-      "b": "politic",
-      "weight": 0.654,
-      "similarity": 0.6826,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "artist",
-      "b": "underground",
-      "weight": 0.59,
-      "similarity": 0.6063,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "artist",
-      "b": "visionary",
-      "weight": 0.754,
-      "similarity": 0.8013,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "artist",
-      "b": "city",
-      "weight": 0.571,
-      "similarity": 0.5835,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
@@ -3266,73 +4014,17 @@
     },
     {
       "a": "england",
-      "b": "literary",
-      "weight": 0.632,
-      "similarity": 0.656,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "late",
-      "b": "wonder",
-      "weight": 0.605,
-      "similarity": 0.6241,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "literary",
       "b": "production",
-      "weight": 0.592,
-      "similarity": 0.6087,
+      "weight": 0.56,
+      "similarity": 0.5702,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
-      "a": "literary",
-      "b": "critical",
-      "weight": 0.587,
-      "similarity": 0.6984,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literary",
-      "b": "dark",
-      "weight": 0.597,
-      "similarity": 0.7109,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literary",
-      "b": "paper",
-      "weight": 0.596,
-      "similarity": 0.7098,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literary",
-      "b": "poetic",
-      "weight": 0.692,
-      "similarity": 0.8242,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literary",
-      "b": "poetry",
-      "weight": 0.744,
-      "similarity": 0.8854,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "literary",
-      "b": "read",
-      "weight": 0.639,
-      "similarity": 0.7606,
+      "a": "japan",
+      "b": "decorative",
+      "weight": 0.419,
+      "similarity": 0.4992,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -3345,20 +4037,68 @@
       "relation": "semantic"
     },
     {
-      "a": "origin",
-      "b": "read",
-      "weight": 0.568,
-      "similarity": 0.5801,
+      "a": "paper",
+      "b": "print",
+      "weight": 0.661,
+      "similarity": 0.7873,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "paper",
+      "b": "marble",
+      "weight": 0.625,
+      "similarity": 0.6477,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
-      "a": "architecture",
-      "b": "architect",
-      "weight": 0.678,
-      "similarity": 0.8076,
+      "a": "politic",
+      "b": "latin",
+      "weight": 0.628,
+      "similarity": 0.6513,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "print",
+      "b": "theater",
+      "weight": 0.585,
+      "similarity": 0.6003,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "print",
+      "b": "sensibility",
+      "weight": 0.546,
+      "similarity": 0.5544,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "stars",
+      "b": "celestial",
+      "weight": 0.662,
+      "similarity": 0.7886,
       "sharedBooks": 0,
       "relation": "semantic"
+    },
+    {
+      "a": "stars",
+      "b": "heaven",
+      "weight": 0.574,
+      "similarity": 0.6831,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "weather",
+      "b": "element",
+      "weight": 0.552,
+      "similarity": 0.5614,
+      "sharedBooks": 1,
+      "relation": "shared-books"
     },
     {
       "a": "architecture",
@@ -3401,6 +4141,14 @@
       "relation": "semantic"
     },
     {
+      "a": "curiosity",
+      "b": "knowledge",
+      "weight": 0.537,
+      "similarity": 0.6395,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
       "a": "decorative",
       "b": "emblem",
       "weight": 0.597,
@@ -3415,6 +4163,22 @@
       "similarity": 0.6424,
       "sharedBooks": 0,
       "relation": "semantic"
+    },
+    {
+      "a": "decorative",
+      "b": "display",
+      "weight": 0.569,
+      "similarity": 0.6772,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "labyrinth",
+      "b": "forms",
+      "weight": 0.617,
+      "similarity": 0.6389,
+      "sharedBooks": 1,
+      "relation": "shared-books"
     },
     {
       "a": "miniature",
@@ -3433,10 +4197,58 @@
       "relation": "shared-books"
     },
     {
+      "a": "performance",
+      "b": "illusion",
+      "weight": 0.701,
+      "similarity": 0.7391,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "performance",
+      "b": "performing",
+      "weight": 0.629,
+      "similarity": 0.7493,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "surrealism",
+      "b": "illusion",
+      "weight": 0.659,
+      "similarity": 0.7844,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "technology",
+      "b": "color",
+      "weight": 0.647,
+      "similarity": 0.6744,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "cinema",
+      "b": "theater",
+      "weight": 0.644,
+      "similarity": 0.7668,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
       "a": "cinema",
       "b": "psychedelic",
       "weight": 0.66,
       "similarity": 0.6898,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "cinema",
+      "b": "unconscious",
+      "weight": 0.657,
+      "similarity": 0.6864,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
@@ -3466,6 +4278,14 @@
     },
     {
       "a": "death",
+      "b": "unconscious",
+      "weight": 0.502,
+      "similarity": 0.5976,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "death",
       "b": "human",
       "weight": 0.489,
       "similarity": 0.5824,
@@ -3489,18 +4309,26 @@
       "relation": "shared-books"
     },
     {
-      "a": "gothic",
-      "b": "rock",
-      "weight": 0.715,
-      "similarity": 0.755,
-      "sharedBooks": 1,
-      "relation": "shared-books"
+      "a": "theater",
+      "b": "performing",
+      "weight": 0.589,
+      "similarity": 0.7016,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "wax",
       "b": "human",
       "weight": 0.463,
       "similarity": 0.5514,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "wonder",
+      "b": "impossible",
+      "weight": 0.52,
+      "similarity": 0.6189,
       "sharedBooks": 0,
       "relation": "semantic"
     },
@@ -3521,14 +4349,6 @@
       "relation": "semantic"
     },
     {
-      "a": "architect",
-      "b": "architectural",
-      "weight": 0.735,
-      "similarity": 0.8751,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
       "a": "architectural",
       "b": "home",
       "weight": 0.563,
@@ -3537,60 +4357,76 @@
       "relation": "semantic"
     },
     {
-      "a": "compendium",
-      "b": "rock",
-      "weight": 0.612,
-      "similarity": 0.6322,
+      "a": "enlightenment",
+      "b": "english",
+      "weight": 0.662,
+      "similarity": 0.6928,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
-      "a": "fantastic",
-      "b": "great",
-      "weight": 0.737,
-      "similarity": 0.8777,
-      "sharedBooks": 0,
-      "relation": "semantic"
+      "a": "enlightenment",
+      "b": "media",
+      "weight": 0.638,
+      "similarity": 0.6633,
+      "sharedBooks": 1,
+      "relation": "shared-books"
     },
     {
       "a": "impossible",
-      "b": "play",
-      "weight": 0.68,
-      "similarity": 0.7136,
-      "sharedBooks": 1,
-      "relation": "shared-books"
-    },
-    {
-      "a": "performing",
-      "b": "play",
-      "weight": 0.562,
-      "similarity": 0.6696,
+      "b": "games",
+      "weight": 0.486,
+      "similarity": 0.5783,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
-      "a": "portraiture",
-      "b": "picture",
-      "weight": 0.672,
-      "similarity": 0.8005,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "production",
-      "b": "presence",
-      "weight": 0.56,
-      "similarity": 0.5713,
+      "a": "knowledge",
+      "b": "performing",
+      "weight": 0.581,
+      "similarity": 0.5956,
       "sharedBooks": 1,
       "relation": "shared-books"
+    },
+    {
+      "a": "narrative",
+      "b": "great",
+      "weight": 0.641,
+      "similarity": 0.6674,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "philosophy",
+      "b": "element",
+      "weight": 0.591,
+      "similarity": 0.6077,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "philosophy",
+      "b": "humanity",
+      "weight": 0.567,
+      "similarity": 0.6755,
+      "sharedBooks": 0,
+      "relation": "semantic"
     },
     {
       "a": "psychedelic",
-      "b": "punk",
-      "weight": 0.551,
-      "similarity": 0.6561,
-      "sharedBooks": 0,
-      "relation": "semantic"
+      "b": "unconscious",
+      "weight": 0.676,
+      "similarity": 0.7085,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "unconscious",
+      "b": "eye",
+      "weight": 0.636,
+      "similarity": 0.6614,
+      "sharedBooks": 1,
+      "relation": "shared-books"
     },
     {
       "a": "underground",
@@ -3633,10 +4469,34 @@
       "relation": "shared-books"
     },
     {
+      "a": "brazil",
+      "b": "latin",
+      "weight": 0.565,
+      "similarity": 0.6727,
+      "sharedBooks": 0,
+      "relation": "semantic"
+    },
+    {
+      "a": "color",
+      "b": "dinosaur",
+      "weight": 0.499,
+      "similarity": 0.498,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
+      "a": "critical",
+      "b": "method",
+      "weight": 0.631,
+      "similarity": 0.6552,
+      "sharedBooks": 1,
+      "relation": "shared-books"
+    },
+    {
       "a": "dark",
-      "b": "poetry",
-      "weight": 0.659,
-      "similarity": 0.6892,
+      "b": "english",
+      "weight": 0.609,
+      "similarity": 0.6291,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
@@ -3657,28 +4517,12 @@
       "relation": "semantic"
     },
     {
-      "a": "divine",
-      "b": "presence",
-      "weight": 0.827,
-      "similarity": 0.841,
-      "sharedBooks": 2,
-      "relation": "shared-books"
-    },
-    {
-      "a": "dream",
-      "b": "rock",
-      "weight": 0.695,
-      "similarity": 0.7318,
+      "a": "eye",
+      "b": "magical",
+      "weight": 0.687,
+      "similarity": 0.7214,
       "sharedBooks": 1,
       "relation": "shared-books"
-    },
-    {
-      "a": "film",
-      "b": "media",
-      "weight": 0.514,
-      "similarity": 0.612,
-      "sharedBooks": 0,
-      "relation": "semantic"
     },
     {
       "a": "france",
@@ -3705,52 +4549,44 @@
       "relation": "shared-books"
     },
     {
-      "a": "great",
-      "b": "magical",
-      "weight": 0.627,
-      "similarity": 0.7467,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "latin",
-      "b": "politic",
-      "weight": 0.656,
-      "similarity": 0.6856,
+      "a": "galileo’",
+      "b": "humanity",
+      "weight": 0.593,
+      "similarity": 0.61,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
-      "a": "magical",
-      "b": "presence",
-      "weight": 0.573,
-      "similarity": 0.6817,
-      "sharedBooks": 0,
-      "relation": "semantic"
-    },
-    {
-      "a": "marble",
-      "b": "paper",
-      "weight": 0.657,
-      "similarity": 0.6863,
+      "a": "galileo’",
+      "b": "method",
+      "weight": 0.549,
+      "similarity": 0.5571,
       "sharedBooks": 1,
       "relation": "shared-books"
     },
     {
-      "a": "poetic",
-      "b": "poetry",
-      "weight": 0.768,
-      "similarity": 0.9145,
+      "a": "human",
+      "b": "humanity",
+      "weight": 0.694,
+      "similarity": 0.8256,
       "sharedBooks": 0,
       "relation": "semantic"
     },
     {
-      "a": "poetic",
-      "b": "politic",
-      "weight": 0.579,
-      "similarity": 0.5936,
+      "a": "humanity",
+      "b": "method",
+      "weight": 0.576,
+      "similarity": 0.5904,
       "sharedBooks": 1,
       "relation": "shared-books"
+    },
+    {
+      "a": "humanity",
+      "b": "myth",
+      "weight": 0.624,
+      "similarity": 0.7429,
+      "sharedBooks": 0,
+      "relation": "semantic"
     }
   ],
   "books": [
@@ -3903,8 +4739,7 @@
       "theme": "見世物・舞台・遊戯",
       "url": "https://www.upress.umn.edu/9781517916220/the-impossible-reversal/",
       "concepts": [
-        "impossible",
-        "play"
+        "impossible"
       ]
     },
     {
@@ -3940,8 +4775,7 @@
       "theme": "音楽・音響・サブカルチャー",
       "url": "https://jawbonepress.com/space-age-batchelor-pad-music/",
       "concepts": [
-        "music",
-        "space"
+        "music"
       ]
     },
     {
@@ -3998,6 +4832,7 @@
       "theme": "映画・映像・メディア",
       "url": "https://www.upress.umn.edu/9781517917722/techno-negative/",
       "concepts": [
+        "long",
         "machine"
       ]
     },
@@ -4021,7 +4856,9 @@
       "year": "2026",
       "theme": "絵画・装飾・美術史",
       "url": "https://www.wienand-verlag.de/Programm/Dandys-Dekadenz-Moderne.html",
-      "concepts": []
+      "concepts": [
+        "edward"
+      ]
     },
     {
       "id": "curio-024",
@@ -4042,8 +4879,7 @@
       "theme": "魔術・神秘・信仰",
       "url": "https://hatjecantz.com/collections/art-basel-2026/products/84057-divine-presence",
       "concepts": [
-        "divine",
-        "presence"
+        "divine"
       ]
     },
     {
@@ -4056,8 +4892,7 @@
       "url": "https://ruffianbooks.com/products/spellbound-a-gothic-rock-compendium-hardcover-and-limited-edition-slipcase",
       "concepts": [
         "compendium",
-        "gothic",
-        "rock"
+        "gothic"
       ]
     },
     {
@@ -4103,7 +4938,8 @@
       "theme": "博物誌・自然・動物",
       "url": "https://www.hirmerverlag.de/eu/titel-87-2/facing_the_elements-2789/",
       "concepts": [
-        "element"
+        "element",
+        "weather"
       ]
     },
     {
@@ -4162,8 +4998,8 @@
       "theme": "見世物・舞台・遊戯",
       "url": "https://www.routledge.com/rsc/catalog_pdfs/AM26_Web.pdf",
       "concepts": [
+        "games",
         "italy",
-        "play",
         "renaissance"
       ]
     },
@@ -4218,8 +5054,9 @@
       "theme": "書物・図像・出版文化",
       "url": "https://academic.oup.com/book/62508",
       "concepts": [
+        "19th century",
         "imaginary",
-        "scale"
+        "print"
       ]
     },
     {
@@ -4253,8 +5090,7 @@
       "theme": "音楽・音響・サブカルチャー",
       "url": "https://www.hachette.co.uk/titles/simon-reynolds/still-in-a-dream/9781399618403/",
       "concepts": [
-        "dream",
-        "rock"
+        "dream"
       ]
     },
     {
@@ -4366,7 +5202,8 @@
       "theme": "書物・図像・出版文化",
       "url": "https://www.intellectbooks.com/cutting-up-books",
       "concepts": [
-        "critical"
+        "critical",
+        "method"
       ]
     },
     {
@@ -4388,6 +5225,7 @@
       "theme": "魔術・神秘・信仰",
       "url": "https://doi.org/10.1163/9789004768765",
       "concepts": [
+        "eye",
         "magical"
       ]
     },
@@ -4736,8 +5574,7 @@
       "url": "https://www.dukeupress.edu/the-afric-american-picture-gallery",
       "concepts": [
         "black",
-        "museum",
-        "picture"
+        "museum"
       ]
     },
     {
@@ -4832,6 +5669,7 @@
       "theme": "映画・映像・メディア",
       "url": "https://www.brepols.net/products/978-2-503-61664-3",
       "concepts": [
+        "knowledge",
         "performing",
         "science"
       ]
@@ -4859,7 +5697,8 @@
       "concepts": [
         "beast",
         "fantastic",
-        "surrealist"
+        "surrealist",
+        "vision"
       ]
     },
     {
@@ -4943,9 +5782,7 @@
       "year": "2026",
       "theme": "光学・写真・視覚実験",
       "url": "https://www.grmandco.com/titles/solid-pictures-photosculpture-and-the-making-of-modern-likeness",
-      "concepts": [
-        "picture"
-      ]
+      "concepts": []
     },
     {
       "id": "curio-097",
@@ -5083,8 +5920,7 @@
       "theme": "音楽・音響・サブカルチャー",
       "url": "https://www.intellectbooks.com/punk-and-the-animal",
       "concepts": [
-        "animal",
-        "punk"
+        "animal"
       ]
     },
     {
@@ -5105,7 +5941,9 @@
       "year": "2026",
       "theme": "絵画・装飾・美術史",
       "url": "https://reaktionbooks.co.uk/work/mikhail-vrubel",
-      "concepts": []
+      "concepts": [
+        "avant-garde"
+      ]
     },
     {
       "id": "curio-111",
@@ -5185,9 +6023,7 @@
       "year": "2026",
       "theme": "幻想・夢・シュルレアリスム",
       "url": "https://www.lespressesdureel.com/EN/ouvrage.php?id=13361&menu=41",
-      "concepts": [
-        "read"
-      ]
+      "concepts": []
     },
     {
       "id": "curio-118",
@@ -5310,7 +6146,8 @@
       "url": "https://www.routledge.com/humanities/history/medieval-history-400-1500",
       "concepts": [
         "magic",
-        "medieval"
+        "medieval",
+        "weather"
       ]
     },
     {
@@ -5334,8 +6171,7 @@
       "theme": "魔術・神秘・信仰",
       "url": "https://www.brepols.net/products/978-1-915487-223",
       "concepts": [
-        "laboratory",
-        "space"
+        "laboratory"
       ]
     },
     {
@@ -5508,7 +6344,9 @@
       "year": "2026",
       "theme": "幻想・夢・シュルレアリスム",
       "url": "https://reaktionbooks.co.uk/work/aiming-for-the-stars",
-      "concepts": []
+      "concepts": [
+        "stars"
+      ]
     },
     {
       "id": "curio-191",
@@ -5546,6 +6384,7 @@
       "theme": "書物・図像・出版文化",
       "url": "https://yalebooks.yale.edu/book/9780300304497/the-book-of-improvement/",
       "concepts": [
+        "enlightenment",
         "landscape",
         "media"
       ]
@@ -5560,7 +6399,6 @@
       "url": "https://www.brepols.net/products/IS-9781915487506-1",
       "concepts": [
         "italy",
-        "poetry",
         "portraiture",
         "renaissance"
       ]
@@ -5633,8 +6471,7 @@
       "theme": "音楽・音響・サブカルチャー",
       "url": "https://benbellabooks.com/shop/lost-innocent-world/",
       "concepts": [
-        "lost",
-        "punk"
+        "lost"
       ]
     },
     {
@@ -5649,7 +6486,7 @@
         "human",
         "imagination",
         "literature",
-        "scale"
+        "victorian"
       ]
     },
     {
@@ -5677,7 +6514,8 @@
       "concepts": [
         "body",
         "element",
-        "medicine"
+        "medicine",
+        "philosophy"
       ]
     },
     {
@@ -5698,7 +6536,9 @@
       "year": "2026",
       "theme": "絵画・装飾・美術史",
       "url": "https://draw-down.com/products/visiual-culture-of-northeast-brazil",
-      "concepts": []
+      "concepts": [
+        "brazil"
+      ]
     },
     {
       "id": "curio-151",
@@ -5779,7 +6619,6 @@
       "concepts": [
         "divine",
         "image",
-        "presence",
         "production"
       ]
     },
@@ -5884,7 +6723,8 @@
       "url": "https://gblab-eup.glassboxx.com/books/cosmic-camera",
       "concepts": [
         "cinema",
-        "psychedelic"
+        "psychedelic",
+        "unconscious"
       ]
     },
     {
@@ -5974,7 +6814,9 @@
       "year": "2027",
       "theme": "都市・社会・政治文化",
       "url": "https://www.brepols.net/products/IS-9782503597911-1",
-      "concepts": []
+      "concepts": [
+        "display"
+      ]
     },
     {
       "id": "curio-168",
@@ -5984,7 +6826,9 @@
       "year": "2027",
       "theme": "見世物・舞台・遊戯",
       "url": "https://press.uchicago.edu/ucp/books/book/distributed/S/bo289839148.html",
-      "concepts": []
+      "concepts": [
+        "japan"
+      ]
     },
     {
       "id": "curio-169",
@@ -6104,6 +6948,7 @@
       "theme": "書物・図像・出版文化",
       "url": "https://www.brepols.net/products/IS-9782503613505-1",
       "concepts": [
+        "forms",
         "material"
       ]
     },
@@ -6115,7 +6960,9 @@
       "year": "2027",
       "theme": "光学・写真・視覚実験",
       "url": "https://manchesteruniversitypress.co.uk/9781807074258/",
-      "concepts": []
+      "concepts": [
+        "vision"
+      ]
     },
     {
       "id": "curio-176",
@@ -6162,7 +7009,7 @@
       "concepts": [
         "18th century",
         "dark",
-        "poetry"
+        "english"
       ]
     },
     {
@@ -6370,7 +7217,8 @@
       "url": "https://www.upress.umn.edu/9780816698059/early-blues/",
       "concepts": [
         "blues",
-        "guitar"
+        "guitar",
+        "stars"
       ]
     },
     {
@@ -6406,7 +7254,6 @@
       "url": "https://press.princeton.edu/books/hardcover/9780691236476/the-book-everyone-read",
       "concepts": [
         "origin",
-        "read",
         "science"
       ]
     },
@@ -6452,6 +7299,7 @@
       "theme": "博物誌・自然・動物",
       "url": "https://press.princeton.edu/books/hardcover/9780691282886/the-colors-of-dinosaurs-and-the-prehistoric-world",
       "concepts": [
+        "color",
         "dinosaur"
       ]
     },
@@ -6584,7 +7432,8 @@
         "american",
         "artist",
         "great",
-        "magic"
+        "magic",
+        "narrative"
       ]
     },
     {
@@ -6596,6 +7445,583 @@
       "theme": "音楽・音響・サブカルチャー",
       "url": "https://folkways.si.edu/folkways-records-a-visual-history-of-folkways-records-cover-art",
       "concepts": []
+    },
+    {
+      "id": "curio-238",
+      "title": "Indecomposable Continuum: Topology and the Arts in Japan",
+      "author": "Steven C. Ridgely",
+      "publisher": "University of Minnesota Press",
+      "year": "2027",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://www.upress.umn.edu/9781517920838/indecomposable-continuum/",
+      "concepts": [
+        "japan"
+      ]
+    },
+    {
+      "id": "curio-239",
+      "title": "Otto Marseus van Schrieck and the Art of the Butterfly: A Technical Study of Early Modern Lepidochromy",
+      "author": "V. E. Mandrij",
+      "publisher": "Routledge",
+      "year": "2025",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://www.routledge.com/Otto-Marseus-van-Schrieck-and-the-Art-of-the-Butterfly-A-Technical-Study-of-Early-Modern-Lepidochromy/Mandrij/p/book/9781003700944",
+      "concepts": []
+    },
+    {
+      "id": "curio-240",
+      "title": "The Horse’s Eye: Animality, Humanity, and the Unconscious in Renaissance Art",
+      "author": "Giuseppe Civitarese",
+      "publisher": "Bloomsbury Academic",
+      "year": "2027",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://www.bloomsbury.com/uk/horses-eye-9798765145234/",
+      "concepts": [
+        "eye",
+        "humanity",
+        "renaissance",
+        "unconscious"
+      ]
+    },
+    {
+      "id": "curio-241",
+      "title": "Borromini: The Architect in Society",
+      "author": "Joseph Connors",
+      "publisher": "The Burlington Press",
+      "year": "2027",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://yalebooks.co.uk/book/9781916237834/borromini/",
+      "concepts": [
+        "architect"
+      ]
+    },
+    {
+      "id": "curio-242",
+      "title": "Theatre and Print Culture in the Manner of Jacques Callot",
+      "author": "Kyna Hamill",
+      "publisher": "Routledge",
+      "year": "2026",
+      "theme": "見世物・舞台・遊戯",
+      "url": "https://www.routledge.com/Theatre-and-Print-Culture-in-the-Manner-of-Jacques-Callot/Hamill/p/book/9781003708186",
+      "concepts": [
+        "print",
+        "theater"
+      ]
+    },
+    {
+      "id": "curio-243",
+      "title": "The Late Weather: Art and Climate in Nineteenth-century Britain",
+      "author": "Nicholas Robbins",
+      "publisher": "Paul Mellon Centre",
+      "year": "2027",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://yalebooks.yale.edu/book/9781913107598/the-late-weather/",
+      "concepts": [
+        "19th century",
+        "late",
+        "weather"
+      ]
+    },
+    {
+      "id": "curio-244",
+      "title": "Tactile Sensibilities: Seeing Through Print in American Art",
+      "author": "Juliet Sperling",
+      "publisher": "University of Chicago Press",
+      "year": "2027",
+      "theme": "身体・解剖・感覚",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo285068788.html",
+      "concepts": [
+        "american",
+        "print",
+        "sensibility"
+      ]
+    },
+    {
+      "id": "curio-245",
+      "title": "Rubens’s Questions: Religion, Paragone, and the Ontology of Painting",
+      "author": "Koenraad Jonckheere",
+      "publisher": "Harvey Miller Publishers",
+      "year": "2026",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://www.brepols.net/products/IS-9781915487704-1",
+      "concepts": [
+        "painting"
+      ]
+    },
+    {
+      "id": "curio-246",
+      "title": "The Sciences of the Senses in Romantic Literature: Sight, Touch, and Vision",
+      "author": "Sophie Musitelli",
+      "publisher": "Cambridge University Press",
+      "year": "2026",
+      "theme": "身体・解剖・感覚",
+      "url": "https://www.cambridge.org/core/books/sciences-of-the-senses-in-romantic-literature/BD9719B18A4345F76F955944E9C44942",
+      "concepts": [
+        "literature",
+        "science",
+        "vision"
+      ]
+    },
+    {
+      "id": "curio-247",
+      "title": "Comic Enlightenment: Rabelais and English Literature",
+      "author": "Nicholas McDowell",
+      "publisher": "Princeton University Press",
+      "year": "2026",
+      "theme": "書物・図像・出版文化",
+      "url": "https://press.princeton.edu/books/paperback/9780691285849/comic-enlightenment",
+      "concepts": [
+        "english",
+        "enlightenment",
+        "literature"
+      ]
+    },
+    {
+      "id": "curio-248",
+      "title": "Substrate: The Poetics of Paper and the Textility of Literature",
+      "author": "Craig Dworkin",
+      "publisher": "University of Chicago Press",
+      "year": "2027",
+      "theme": "書物・図像・出版文化",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo289003555.html",
+      "concepts": [
+        "literature",
+        "paper",
+        "poetic"
+      ]
+    },
+    {
+      "id": "curio-249",
+      "title": "A Perfectionist Impulse: The Art of Stopping Time in the Nineteenth Century",
+      "author": "Ellery E. Foutch",
+      "publisher": "University of Minnesota Press",
+      "year": "2026",
+      "theme": "光学・写真・視覚実験",
+      "url": "https://www.upress.umn.edu/9781517916473/a-perfectionist-impulse/",
+      "concepts": []
+    },
+    {
+      "id": "curio-250",
+      "title": "Viewing the Asylum: Tourists, Patients and Cultures of Display, 1770–1845",
+      "author": "Anna Jamieson",
+      "publisher": "Manchester University Press",
+      "year": "2026",
+      "theme": "見世物・舞台・遊戯",
+      "url": "https://manchesteruniversitypress.co.uk/9781526183330/",
+      "concepts": [
+        "display"
+      ]
+    },
+    {
+      "id": "curio-251",
+      "title": "Antiquity Made Whole: The Renaissance Continuation of Ancient Literature",
+      "author": "Leah Whittington",
+      "publisher": "Johns Hopkins University Press",
+      "year": "2026",
+      "theme": "書物・図像・出版文化",
+      "url": "https://www.press.jhu.edu/books/title/54232/antiquity-made-whole",
+      "concepts": [
+        "literature",
+        "renaissance"
+      ]
+    },
+    {
+      "id": "curio-252",
+      "title": "The Study: The Inner Life of Renaissance Libraries",
+      "author": "Andrew Hui",
+      "publisher": "Princeton University Press",
+      "year": "2026",
+      "theme": "書物・図像・出版文化",
+      "url": "https://press.princeton.edu/books/paperback/9780691243344/the-study",
+      "concepts": [
+        "library",
+        "renaissance"
+      ]
+    },
+    {
+      "id": "curio-253",
+      "title": "In the Scholar’s Workshop: Hidden Histories of Collaboration and Authorship",
+      "author": "Ann Blair",
+      "publisher": "Princeton University Press",
+      "year": "2026",
+      "theme": "書物・図像・出版文化",
+      "url": "https://press.princeton.edu/books/hardcover/9780691279633/in-the-scholars-workshop",
+      "concepts": [
+        "authorship"
+      ]
+    },
+    {
+      "id": "curio-254",
+      "title": "Galileo’s Library: Data, Methods, and the Humanities",
+      "author": "Crystal Hall",
+      "publisher": "Oxford University Press",
+      "year": "2026",
+      "theme": "科学史・知の装置",
+      "url": "https://academic.oup.com/book/63232",
+      "concepts": [
+        "galileo’",
+        "humanity",
+        "library",
+        "method"
+      ]
+    },
+    {
+      "id": "curio-255",
+      "title": "Thoreau’s Journal Drawings: The Power of the Visual",
+      "author": "Kathleen Coyne Kelly",
+      "publisher": "University of Massachusetts Press",
+      "year": "2026",
+      "theme": "書物・図像・出版文化",
+      "url": "https://www.umasspress.com/9781625349439/thoreaus-journal-drawings/",
+      "concepts": []
+    },
+    {
+      "id": "curio-256",
+      "title": "Unnatural Evidence: Artifice and Expertise in Pre-Reformation Painting",
+      "author": "Tamara Golan",
+      "publisher": "University of Chicago Press",
+      "year": "2026",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/U/bo274298843.html",
+      "concepts": [
+        "painting"
+      ]
+    },
+    {
+      "id": "curio-257",
+      "title": "The Phantom Mind: Insights from the Borderlands of Sleep",
+      "author": "Baland Jalal",
+      "publisher": "The MIT Press",
+      "year": "2026",
+      "theme": "幻想・夢・シュルレアリスム",
+      "url": "https://mitpress.mit.edu/9780262054058/the-phantom-mind/",
+      "concepts": [
+        "phantom"
+      ]
+    },
+    {
+      "id": "curio-258",
+      "title": "Darwin and the Monsters: The Long History of Cryptozoology",
+      "author": "Brian Regal",
+      "publisher": "Routledge",
+      "year": "2026",
+      "theme": "博物誌・自然・動物",
+      "url": "https://www.routledge.com/Darwin-and-the-Monsters-The-Long-History-of-Cryptozoology/Regal/p/book/9781032786339",
+      "concepts": [
+        "long",
+        "monster"
+      ]
+    },
+    {
+      "id": "curio-259",
+      "title": "The Art of the Unknown: A Visual Treasury of the Esoteric, Uncanny and Unexplained",
+      "author": "S. Elizabeth",
+      "publisher": "Frances Lincoln",
+      "year": "2026",
+      "theme": "魔術・神秘・信仰",
+      "url": "https://www.quarto.com/books/9781805701187/The-Art-of-the-Unknown",
+      "concepts": []
+    },
+    {
+      "id": "curio-260",
+      "title": "Intermedial Authorship: Photography, Portraiture and Nineteenth-Century Literary Celebrity",
+      "author": "Kathrin Yacavone",
+      "publisher": "Edinburgh University Press",
+      "year": "2026",
+      "theme": "光学・写真・視覚実験",
+      "url": "https://edinburghuniversitypress.com/book-intermedial-authorship.html",
+      "concepts": [
+        "19th century",
+        "authorship",
+        "literary",
+        "photography",
+        "portraiture"
+      ]
+    },
+    {
+      "id": "curio-261",
+      "title": "The Forms of Utopia: Paradox, Labyrinth, and Recursion in the Renaissance",
+      "author": "Jenny C. Mann",
+      "publisher": "Princeton University Press",
+      "year": "2026",
+      "theme": "書物・図像・出版文化",
+      "url": "https://press.princeton.edu/zh-hans/node/67625",
+      "concepts": [
+        "forms",
+        "labyrinth",
+        "renaissance"
+      ]
+    },
+    {
+      "id": "curio-262",
+      "title": "Literary Illusions: Performance Magic and Victorian Literature",
+      "author": "Christopher Pittard",
+      "publisher": "Edinburgh University Press",
+      "year": "2026",
+      "theme": "見世物・舞台・遊戯",
+      "url": "https://edinburghuniversitypress.com/book-literary-illusions.html",
+      "concepts": [
+        "illusion",
+        "literary",
+        "literature",
+        "magic",
+        "performance",
+        "victorian"
+      ]
+    },
+    {
+      "id": "curio-263",
+      "title": "Unheard Melodies: Apophatic Poetics and Literary Reading",
+      "author": "Eric Weiskott",
+      "publisher": "Fordham University Press",
+      "year": "2027",
+      "theme": "書物・図像・出版文化",
+      "url": "https://fordhampress.com/unheard-melodies-hb-9781531515195.html",
+      "concepts": [
+        "literary",
+        "poetic"
+      ]
+    },
+    {
+      "id": "curio-264",
+      "title": "How Color Became a Technology: The Making of Chromatic Capitalism",
+      "author": "Lida Zeitlin-Wu",
+      "publisher": "Duke University Press",
+      "year": "2027",
+      "theme": "光学・写真・視覚実験",
+      "url": "https://www.dukeupress.edu/how-color-became-a-technology",
+      "concepts": [
+        "color",
+        "technology"
+      ]
+    },
+    {
+      "id": "curio-265",
+      "title": "He Disappeared into Complete Silence",
+      "author": "Louise Bourgeois",
+      "publisher": "Éditions Dilecta",
+      "year": "2026",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://editions-dilecta.com/fr/dernieres-parutions/2355-he-disappeared-into-complete-silence.html",
+      "concepts": []
+    },
+    {
+      "id": "curio-266",
+      "title": "Sponge",
+      "author": "Jenny Messenger",
+      "publisher": "Bloomsbury Academic",
+      "year": "2027",
+      "theme": "博物誌・自然・動物",
+      "url": "https://www.bloomsbury.com/uk/sponge-9798216371212/",
+      "concepts": []
+    },
+    {
+      "id": "curio-267",
+      "title": "Fortune Cookie",
+      "author": "Darien Hsu Gee",
+      "publisher": "Bloomsbury Academic",
+      "year": "2027",
+      "theme": "都市・社会・政治文化",
+      "url": "https://www.bloomsbury.com/us/fortune-cookie-9798216372042/",
+      "concepts": []
+    },
+    {
+      "id": "curio-268",
+      "title": "Roots: A Colorful History of Hair Dye",
+      "author": "Rachael Gibson",
+      "publisher": "Plume",
+      "year": "2027",
+      "theme": "身体・解剖・感覚",
+      "url": "https://www.penguinrandomhouse.com/books/797322/roots-by-rachael-gibson/",
+      "concepts": []
+    },
+    {
+      "id": "curio-269",
+      "title": "Literary Edibles: Figuring Food in Modern Cuba and Brazil",
+      "author": "Ali Kulez",
+      "publisher": "Fordham University Press",
+      "year": "2027",
+      "theme": "書物・図像・出版文化",
+      "url": "https://fordhampress.com/literary-edibles-hb-9781531516086.html",
+      "concepts": [
+        "brazil",
+        "literary"
+      ]
+    },
+    {
+      "id": "curio-270",
+      "title": "On Following: Straight Lines and Infrastructural Sensibilities",
+      "author": "Ina Blom",
+      "publisher": "University of Chicago Press",
+      "year": "2027",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://www.degruyterbrill.com/document/isbn/9780226855967/html",
+      "concepts": [
+        "sensibility"
+      ]
+    },
+    {
+      "id": "curio-271",
+      "title": "Practices of Screenshotting: Theorizing Movable Images with Stills of Video Games and Google Street View",
+      "author": "Kevin Pauliks / Jens Ruchatz",
+      "publisher": "transcript publishing",
+      "year": "2027",
+      "theme": "映画・映像・メディア",
+      "url": "https://cup.columbia.edu/book/practices-of-screenshotting/9783837683882/",
+      "concepts": [
+        "games",
+        "image"
+      ]
+    },
+    {
+      "id": "curio-272",
+      "title": "Words Folded In: Artists’ Books and the Expressive Form",
+      "author": "Marcia Reed",
+      "publisher": "Getty Research Institute",
+      "year": "2027",
+      "theme": "書物・図像・出版文化",
+      "url": "https://shop.getty.edu/collections/getty-publications/products/words-folded-in-artists-books-and-the-expressive-form-979-8887121208",
+      "concepts": [
+        "artist"
+      ]
+    },
+    {
+      "id": "curio-273",
+      "title": "The Modern Tempo: Postcards and the Avant-Garde, 1910–1940",
+      "author": "Anna Jozefacka / Lynda Klich / Benjamin Weiss (eds.)",
+      "publisher": "MFA Publications, Museum of Fine Arts, Boston",
+      "year": "2027",
+      "theme": "絵画・装飾・美術史",
+      "url": "https://www.artbook.com/9780878469147.html",
+      "concepts": [
+        "avant-garde"
+      ]
+    },
+    {
+      "id": "curio-274",
+      "title": "Morbid Cravings: Appetite and Addiction in the Nineteenth Century",
+      "author": "Hannah Markley",
+      "publisher": "The Ohio State University Press",
+      "year": "2027",
+      "theme": "身体・解剖・感覚",
+      "url": "https://ohiostatepress.org/books/titles/9780814216286.html",
+      "concepts": []
+    },
+    {
+      "id": "curio-275",
+      "title": "Immersive Encounters with Mars: Science, Art, and Imagination in Rover Images",
+      "author": "Luci Eldridge",
+      "publisher": "The MIT Press",
+      "year": "2027",
+      "theme": "光学・写真・視覚実験",
+      "url": "https://www.penguinrandomhouse.com/books/852188/immersive-encounters-with-mars-by-luci-eldridge/",
+      "concepts": [
+        "image",
+        "imagination",
+        "science"
+      ]
+    },
+    {
+      "id": "curio-276",
+      "title": "Six-Word Stories: Narrative Economy in Action",
+      "author": "David Fishelov",
+      "publisher": "The Ohio State University Press",
+      "year": "2027",
+      "theme": "書物・図像・出版文化",
+      "url": "https://ohiostatepress.org/books/titles/9780814216347.html",
+      "concepts": [
+        "narrative"
+      ]
+    },
+    {
+      "id": "curio-277",
+      "title": "From Nonsense to the Avant-Garde: The Artistic Visions of Nikolai Gogol, Edward Lear, and Lewis Carroll",
+      "author": "Nikolai Firtich",
+      "publisher": "Academic Studies Press",
+      "year": "2026",
+      "theme": "幻想・夢・シュルレアリスム",
+      "url": "https://www.academicstudiespress.com/9798897832156/",
+      "concepts": [
+        "avant-garde",
+        "edward",
+        "vision"
+      ]
+    },
+    {
+      "id": "curio-278",
+      "title": "Cartesian Imagery: Picturing Philosophy in the Early Modern Age",
+      "author": "Mattia Mantovani / Davide Cellamare (eds.)",
+      "publisher": "Brill",
+      "year": "2026",
+      "theme": "科学史・知の装置",
+      "url": "https://www.degruyterbrill.com/document/isbn/9789004732254/html",
+      "concepts": [
+        "philosophy"
+      ]
+    },
+    {
+      "id": "curio-279",
+      "title": "Supernatural Japan: Izumi Kyoka and the Global Fantastic",
+      "author": "Pedro Thiago Ramos Bassoe",
+      "publisher": "University of Michigan Press",
+      "year": "2026",
+      "theme": "幻想・夢・シュルレアリスム",
+      "url": "https://press.umich.edu/Books/S/Supernatural-Japan",
+      "concepts": [
+        "fantastic",
+        "japan",
+        "supernatural"
+      ]
+    },
+    {
+      "id": "curio-280",
+      "title": "Sensory Iberia: Exotica in the Material World of Don Juan de Borja",
+      "author": "Bruno A. Martinho",
+      "publisher": "Oxford University Press",
+      "year": "2026",
+      "theme": "驚異の部屋・蒐集",
+      "url": "https://academic.oup.com/book/63556",
+      "concepts": [
+        "material"
+      ]
+    },
+    {
+      "id": "curio-281",
+      "title": "Willful Listeners: Reading Aloud and the Politics of Attention from Austen to Audiobooks",
+      "author": "Kate Nesbit",
+      "publisher": "University of Virginia Press",
+      "year": "2026",
+      "theme": "音楽・音響・サブカルチャー",
+      "url": "https://www.upress.virginia.edu/title/10237/",
+      "concepts": [
+        "politic"
+      ]
+    },
+    {
+      "id": "curio-282",
+      "title": "Minuscule Texts and the Transmission of Practical Knowledge in the Early Middle Ages: Edition, Translation, and Commentary",
+      "author": "Philipp Nothaft / Ildar H. Garipzanov",
+      "publisher": "Brepols",
+      "year": "2027",
+      "theme": "書物・図像・出版文化",
+      "url": "https://www.brepols.net/products/IS-9782503624921-1",
+      "concepts": [
+        "knowledge"
+      ]
+    },
+    {
+      "id": "curio-283",
+      "title": "“Stanzas on the Stars and Sunspots” by Vincenzo Figliucci: Advancing Galileo’s Discoveries in Early Modern Italy",
+      "author": "Beatrice Fazio",
+      "publisher": "Palgrave Macmillan",
+      "year": "2026",
+      "theme": "科学史・知の装置",
+      "url": "https://link.springer.com/book/10.1007/978-3-032-15888-8",
+      "concepts": [
+        "galileo’",
+        "italy",
+        "stars"
+      ]
     }
   ]
 }
